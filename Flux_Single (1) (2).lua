@@ -41,12 +41,12 @@ up="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAd
 },
 }
 local UD,UF,Uq=UDim2.new,UDim2.fromOffset,Color3.fromRGB
-local Bj=game:GetService("Players")
+local BZ=game:GetService("Players")
 local UIS=game:GetService("UserInputService")
-local AG=game:GetService("RunService")
-local CX=game:GetService("ReplicatedStorage")
-local Bk=game:GetService("TweenService")
-local AP={
+local AF=game:GetService("RunService")
+local Cm=game:GetService("ReplicatedStorage")
+local Br=game:GetService("TweenService")
+local AU={
 ToolNames={
 "Goldy","Goldie","Golden","Gold","Gold Gun","Gold Revolver","Gold Knife","Gold Blade","Gold Scope","Gold Void",
 "Chroma Goldy","Ancient Goldy","Godly Goldy","Vintage Goldy","Legendary Goldy",
@@ -89,12 +89,12 @@ stroke=Uq(50,50,54),
 text=Uq(255,255,255),
 dim=Uq(150,150,156),
 }
-local Dr=Enum.Font.GothamBold
-local Er={"FFFFFF","1B1B22","FF3B3B","FF9A2E","FFE23B","57E65A","3BD9E8","4F86FF","A24BFF","FF6FC8"}
-local Ef={"Default","Plastic","SmoothPlastic","Neon","Metal","Glass","Ice","Foil","Marble","Granite","DiamondPlate","Wood","Slate","Concrete","ForceField"}
-local GR={"Classic","Laser","Heavy"}
-local CY={Classic=1,Laser=0.4,Heavy=2.4}
-local Fb={
+local Df=Enum.Font.GothamBold
+local FC={"FFFFFF","1B1B22","FF3B3B","FF9A2E","FFE23B","57E65A","3BD9E8","4F86FF","A24BFF","FF6FC8"}
+local Eq={"Default","Plastic","SmoothPlastic","Neon","Metal","Glass","Ice","Foil","Marble","Granite","DiamondPlate","Wood","Slate","Concrete","ForceField"}
+local Ge={"Classic","Laser","Heavy"}
+local Cn={Classic=1,Laser=0.4,Heavy=2.4}
+local Fm={
 {n="Flux",body="FFFFFF",core="9B4DFF"},
 {n="Crimson",body="1B1B22",core="FF3B3B"},
 {n="Toxic",body="26352A",core="5CFF4F"},
@@ -104,8 +104,8 @@ local Fb={
 {n="Chrome",body="C8C8CE",core="33333F",bm="Metal",cm="Metal"},
 {n="Ember",body="2A1510",core="FF8A1F"},
 }
-local Eg={["125806303939871"]="VOIDSCOPE",["115264692533866"]="MATRIXSCOPE"}
-local AD={
+local DK={["125806303939871"]="VOIDSCOPE",["115264692533866"]="MATRIXSCOPE"}
+local AI={
 RED={tex="rbxassetid://79908965595599",color=Uq(255,0,0)},
 DARK_BLUE={tex="rbxassetid://116708828152021",color=Uq(0,45,160)},
 BLUE={tex="rbxassetid://103806035089697",color=Uq(0,120,255)},
@@ -128,11 +128,11 @@ GRAY={tex="rbxassetid://111842080287101",color=Uq(140,140,145)},
 YELLOW={tex="rbxassetid://107472181345417",color=Uq(255,230,0)},
 ORANGE={tex="rbxassetid://74966537090986",color=Uq(255,130,0)},
 }
-local DU={
+local Dg={
 "RED","DARK_BLUE","BLUE","WHITE","AQUAMARINE","MATTE_DARK_BLUE","LIGHT_PINK","LIGHT_BLUE","FOREST_GREEN",
 "PINK","FUCHSIA","VIVID_LIGHT_GREEN","DARK_BURGUNDY","LIGHT_PURPLE","PURPLE","BROWN","LIGHT_BROWN","BLACK","GRAY","YELLOW","ORANGE",
 }
-local AL={}
+local AP={}
 for _,r in ipairs({
 "Celestiscope|111494800218236|0e1678|ebba46|f0be46",
 "Madoka Scope|106970566447032|ecc8ee|684abe|d782eb",
@@ -194,16 +194,16 @@ for _,r in ipairs({
 }) do
 local n,id,a,b,c=r:match("(.-)|(%d+)|(%x+)|(%x+)|(%x+)")
 local function col(h) return Uq(tonumber(h:sub(1,2),16),tonumber(h:sub(3,4),16),tonumber(h:sub(5,6),16)) end
-AL[#AL+1]={n=n,id=id,c1=col(a),c2=col(b),bc=col(c)}
+AP[#AP+1]={n=n,id=id,c1=col(a),c2=col(b),bc=col(c)}
 end
 pcall(function()
 local bad="," .. readfile("FluxBadTextures.txt") .. ","
-for i=#AL,1,-1 do
-if bad:find("," .. AL[i].id .. ",",1,true) then table.remove(AL,i) end
+for i=#AP,1,-1 do
+if bad:find("," .. AP[i].id .. ",",1,true) then table.remove(AP,i) end
 end
 end)
-local Ay={}
-for _,t in ipairs(AL) do Ay[t.id]=t end
+local BG={}
+for _,t in ipairs(AP) do BG[t.id]=t end
 local SET={
 autoSwitch=true,
 displays=false,
@@ -233,284 +233,287 @@ sky="",
 strict=false,
 flingBack=false,
 snow=false,
+rainbow=false,
+rainbowSpeed=3,
+xmas=false,
 trail=false,
 guiJ="{}",
 }
-local Cu,Ba=0.03,0.25
-local AE=game:GetService("HttpService")
-local CB="FluxscopeSettings.json"
-local EH={screenshot=true}
-local function AF()
+local DH,Bf=0.03,0.25
+local V=game:GetService("HttpService")
+local CL="FluxscopeSettings.json"
+local Cd={screenshot=true}
+local function AA()
 pcall(function()
 if not writefile then return end
 local t={}
 for k,v in pairs(SET) do
-if not EH[k] then t[k]=v end
+if not Cd[k] then t[k]=v end
 end
-writefile(CB,AE:JSONEncode(t))
+writefile(CL,V:JSONEncode(t))
 end)
 end
 pcall(function()
-if isfile and readfile and isfile(CB) then
-local t=AE:JSONDecode(readfile(CB))
+if isfile and readfile and isfile(CL) then
+local t=V:JSONDecode(readfile(CL))
 for k,v in pairs(t) do
-if SET[k]~=nil and type(v)==type(SET[k]) and not EH[k] then SET[k]=v end
+if SET[k]~=nil and type(v)==type(SET[k]) and not Cd[k] then SET[k]=v end
 end
 end
 end)
-local K=Bj.LocalPlayer
-local AM=K:WaitForChild("PlayerGui")
+local I=BZ.LocalPlayer
+local AS=I:WaitForChild("PlayerGui")
 do
 local ok,h=pcall(function() return gethui() end)
-if ok and h then AM=h end
+if ok and h then AS=h end
 end
-if AM:FindFirstChild("FluxCustomizer") then AM.FluxCustomizer:Destroy() end
-local function new(Es,AH,Et)
-local o=Instance.new(Es)
-for k,v in pairs(AH or {}) do
+if AS:FindFirstChild("FluxCustomizer") then AS.FluxCustomizer:Destroy() end
+local function new(FD,AK,FE)
+local o=Instance.new(FD)
+for k,v in pairs(AK or {}) do
 if k~="Parent" then o[k]=v end
 end
-for _,c in ipairs(Et or {}) do c.Parent=o end
-if AH and AH.Parent then o.Parent=AH.Parent end
+for _,c in ipairs(FE or {}) do c.Parent=o end
+if AK and AK.Parent then o.Parent=AK.Parent end
 return o
 end
-local function H(p,r) return new("UICorner",{CornerRadius=UDim.new(0,r or 6),Parent=p}) end
-local function N(p,c,t)
+local function E(p,r) return new("UICorner",{CornerRadius=UDim.new(0,r or 6),Parent=p}) end
+local function O(p,c,t)
 return new("UIStroke",{Color=c or C.stroke,Thickness=t or 1,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=p})
 end
-local function I(Ah,CZ,AH)
-AH=AH or {}
+local function K(Aq,CM,AK)
+AK=AK or {}
 local l=new("TextLabel",{
-Text=CZ,Font=Dr,TextSize=AH.TextSize or 13,TextColor3=AH.Color or C.text,
-BackgroundTransparency=1,TextXAlignment=AH.Align or Enum.TextXAlignment.Left,
-Size=AH.Size or UD(1,0,1,0),Position=AH.Position or UD(),
-LayoutOrder=AH.LayoutOrder or 0,TextTruncate=Enum.TextTruncate.AtEnd,Parent=Ah,
+Text=CM,Font=Df,TextSize=AK.TextSize or 13,TextColor3=AK.Color or C.text,
+BackgroundTransparency=1,TextXAlignment=AK.Align or Enum.TextXAlignment.Left,
+Size=AK.Size or UD(1,0,1,0),Position=AK.Position or UD(),
+LayoutOrder=AK.LayoutOrder or 0,TextTruncate=Enum.TextTruncate.AtEnd,Parent=Aq,
 })
 return l
 end
-local function btn(Ah,CZ,AH)
-AH=AH or {}
+local function btn(Aq,CM,AK)
+AK=AK or {}
 local b=new("TextButton",{
-Text=CZ,Font=Dr,TextSize=AH.TextSize or 13,TextColor3=AH.Color or C.text,
-BackgroundColor3=AH.bg or C.field,AutoButtonColor=true,BorderSizePixel=0,
-Size=AH.Size or UF(60,30),Position=AH.Position or UD(),
-LayoutOrder=AH.LayoutOrder or 0,Parent=Ah,
+Text=CM,Font=Df,TextSize=AK.TextSize or 13,TextColor3=AK.Color or C.text,
+BackgroundColor3=AK.bg or C.field,AutoButtonColor=true,BorderSizePixel=0,
+Size=AK.Size or UF(60,30),Position=AK.Position or UD(),
+LayoutOrder=AK.LayoutOrder or 0,Parent=Aq,
 })
-H(b,5)
-N(b)
+E(b,5)
+O(b)
 return b
 end
-local function DV(t)
+local function C_(t)
 local r={}
-for k,v in pairs(t) do r[k]=type(v)=="table" and DV(v) or v end
+for k,v in pairs(t) do r[k]=type(v)=="table" and C_(v) or v end
 return r
 end
 local function sig(s)
-local Fm={string.format("%.1f",s.cooldown),s.beam,tostring(s.scopeColor),tostring(s.plastic),tostring(s.solid)}
+local Fx={string.format("%.1f",s.cooldown),s.beam,tostring(s.scopeColor),tostring(s.plastic),tostring(s.solid)}
 for _,k in ipairs({"body","core"}) do
 local d=s[k]
-table.insert(Fm,tostring(d.colorSet) .. d.color:ToHex() .. d.tex .. d.mat)
+table.insert(Fx,tostring(d.colorSet) .. d.color:ToHex() .. d.tex .. d.mat)
 end
-return table.concat(Fm,"|")
+return table.concat(Fx,"|")
 end
-local function BN(hit,Eu,Ai,Fn)
-local BC=false
+local function BW(hit,FF,Ar,Fy)
+local BL=false
 hit.InputBegan:Connect(function(i)
 if i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch then
-BC=true
-if Ai then Ai.ScrollingEnabled=false end
-Eu(i.Position)
+BL=true
+if Ar then Ar.ScrollingEnabled=false end
+FF(i.Position)
 end
 end)
 UIS.InputChanged:Connect(function(i)
-if BC and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
-Eu(i.Position)
+if BL and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
+FF(i.Position)
 end
 end)
 UIS.InputEnded:Connect(function(i)
-if BC and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
-BC=false
-if Ai then Ai.ScrollingEnabled=true end
-if Fn then Fn() end
+if BL and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
+BL=false
+if Ar then Ar.ScrollingEnabled=true end
+if Fy then Fy() end
 end
 end)
 end
-local Be,EI=Uq(52,199,89),Uq(58,58,64)
-local function Ar(Ah,Fc,DW,AH)
-AH=AH or {}
-local Bl=Fc and true or false
+local Bj,ET=Uq(52,199,89),Uq(58,58,64)
+local function BA(Aq,Fn,Dh,AK)
+AK=AK or {}
+local Bs=Fn and true or false
 local t=new("TextButton",{
 Text="",AutoButtonColor=false,BorderSizePixel=0,Size=UF(52,30),
-Position=AH.Position or UD(1,-52,.5,-15),BackgroundColor3=Bl and Be or EI,
-BackgroundTransparency=0.12,LayoutOrder=AH.LayoutOrder or 0,Parent=Ah,
+Position=AK.Position or UD(1,-52,.5,-15),BackgroundColor3=Bs and Bj or ET,
+BackgroundTransparency=0.12,LayoutOrder=AK.LayoutOrder or 0,Parent=Aq,
 })
-H(t,15)
-local st=N(t,Color3.new(1,1,1),1)
+E(t,15)
+local st=O(t,Color3.new(1,1,1),1)
 st.Transparency=0.72
-local Fo=new("Frame",{BackgroundColor3=Color3.new(1,1,1),BackgroundTransparency=0.75,BorderSizePixel=0,Position=UD(0,4,0,2),Size=UD(1,-8,0.45,0),Parent=t})
-H(Fo,12)
-new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(0.1,1),Parent=Fo})
-local Ds=new("Frame",{AnchorPoint=Vector2.new(0,.5),Size=UF(26,26),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,ZIndex=2,Parent=t})
-H(Ds,13)
-N(Ds,Color3.new(0,0,0),1).Transparency=0.85
+local Fz=new("Frame",{BackgroundColor3=Color3.new(1,1,1),BackgroundTransparency=0.75,BorderSizePixel=0,Position=UD(0,4,0,2),Size=UD(1,-8,0.45,0),Parent=t})
+E(Fz,12)
+new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(0.1,1),Parent=Fz})
+local ED=new("Frame",{AnchorPoint=Vector2.new(0,.5),Size=UF(26,26),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,ZIndex=2,Parent=t})
+E(ED,13)
+O(ED,Color3.new(0,0,0),1).Transparency=0.85
 local ti=TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.EasingDirection.Out)
-local function BO(Fd)
-local pos=UD(0,Bl and 24 or 2,.5,0)
-local col=Bl and Be or EI
-if Fd then
-Bk:Create(Ds,ti,{Position=pos}):Play()
-Bk:Create(t,ti,{BackgroundColor3=col}):Play()
+local function BX(Fo)
+local pos=UD(0,Bs and 24 or 2,.5,0)
+local col=Bs and Bj or ET
+if Fo then
+Br:Create(ED,ti,{Position=pos}):Play()
+Br:Create(t,ti,{BackgroundColor3=col}):Play()
 else
-Ds.Position=pos
+ED.Position=pos
 t.BackgroundColor3=col
 end
 end
-BO(false)
+BX(false)
 t.MouseButton1Click:Connect(function()
-Bl=not Bl
-BO(true)
-if DW then DW(Bl) end
+Bs=not Bs
+BX(true)
+if Dh then Dh(Bs) end
 end)
 return {
 frame=t,
-get=function() return Bl end,
+get=function() return Bs end,
 set=function(v)
 v=v and true or false
-if v~=Bl then Bl=v BO(true) end
+if v~=Bs then Bs=v BX(true) end
 end,
 }
 end
-local function Av(s)
+local function Am(s)
 return (tostring(s):lower():gsub("[^%w]",""))
 end
-local CR,DX={},{}
-for _,n in ipairs(AP.ToolNames) do
-local k=Av(n)
-if k~="" and not CR[k] then
-CR[k]=true
-table.insert(DX,k)
+local Ce,Di={},{}
+for _,n in ipairs(AU.ToolNames) do
+local k=Am(n)
+if k~="" and not Ce[k] then
+Ce[k]=true
+table.insert(Di,k)
 end
 end
-local Fp={}
-for _,b in ipairs(AP.BlockKeywords) do table.insert(Fp,Av(b)) end
-local function Ag(AU)
+local GA={}
+for _,b in ipairs(AU.BlockKeywords) do table.insert(GA,Am(b)) end
+local function Ad(AZ)
 if SET.allowBombs then return false end
-local k=Av(AU)
-for _,b in ipairs(Fp) do
+local k=Am(AZ)
+for _,b in ipairs(GA) do
 if b~="" and k:find(b,1,true) then return true end
 end
 return false
 end
-local C_={}
-local function Ca(AU)
-local Ev=C_[AU]
-if Ev then return Ev end
-local k=Av(AU)
-local EJ=0
+local Co={}
+local function Cp(AZ)
+local FG=Co[AZ]
+if FG then return FG end
+local k=Am(AZ)
+local EU=0
 if k~="" then
-if CR[k] then
-EJ=100
+if Ce[k] then
+EU=100
 else
-for _,n in ipairs(DX) do
-if #n>=5 and k:find(n,1,true) then EJ=50 break end
+for _,n in ipairs(Di) do
+if #n>=5 and k:find(n,1,true) then EU=50 break end
 end
 end
 end
-C_[AU]=EJ
-return EJ
+Co[AZ]=EU
+return EU
 end
-local Bm={Character=3,Equipped=3,Backpack=2,Camera=1,Workspace=0,Display=0}
-local Cy={
+local Bt={Character=3,Equipped=3,Backpack=2,Camera=1,Workspace=0,Display=0}
+local CN={
 head=true,torso=true,uppertorso=true,lowertorso=true,humanoidrootpart=true,
 leftarm=true,rightarm=true,leftleg=true,rightleg=true,
 lefthand=true,righthand=true,leftfoot=true,rightfoot=true,
 leftupperarm=true,rightupperarm=true,leftlowerarm=true,rightlowerarm=true,
 leftupperleg=true,rightupperleg=true,leftlowerleg=true,rightlowerleg=true,
 }
-local function DY(i)
+local function Cq(i)
 return i~=nil and i.Parent~=nil and i:IsDescendantOf(game)
 end
-local function AJ(p)
+local function AB(p)
 if not p:IsA("MeshPart") then return false end
 if p:GetAttribute("FluxScope") then return true end
-local CO=p:GetAttribute("FluxOrigTex")
-local id=tostring(CO~=nil and CO or p.TextureID):match("%d+") or ""
-local AU=Eg[id]
-if AU then
-p:SetAttribute("FluxScope",AU)
+local Ca=p:GetAttribute("FluxOrigTex")
+local id=tostring(Ca~=nil and Ca or p.TextureID):match("%d+") or ""
+local AZ=DK[id]
+if AZ then
+p:SetAttribute("FluxScope",AZ)
 return true
 end
 return false
 end
-local function DF(i)
-local sc=Ca(i.Name)
+local function DQ(i)
+local sc=Cp(i.Name)
 if i:IsA("Tool") then
 local h=i:FindFirstChild("Handle")
-if h and AJ(h) then sc+=100 end
+if h and AB(h) then sc+=100 end
 end
 return sc
 end
-local BD,Cz={},0
-local function DZ()
+local BM,DL={},0
+local function Dj()
 if not SET.displays then return {} end
-if os.clock() - Cz>2 then
-Cz=os.clock()
-table.clear(BD)
-local Ew=workspace:FindFirstChild("WeaponDisplays")
-if Ew then
-for _,d in ipairs(Ew:GetDescendants()) do
-if d.Name=="GunDisplay" and d:IsA("MeshPart") and AJ(d) then
-table.insert(BD,d)
+if os.clock() - DL>2 then
+DL=os.clock()
+table.clear(BM)
+local FH=workspace:FindFirstChild("WeaponDisplays")
+if FH then
+for _,d in ipairs(FH:GetDescendants()) do
+if d.Name=="GunDisplay" and d:IsA("MeshPart") and AB(d) then
+table.insert(BM,d)
 end
 end
 end
 end
 local out={}
-for _,d in ipairs(BD) do
+for _,d in ipairs(BM) do
 if d.Parent then table.insert(out,d) end
 end
 return out
 end
-local function Cb(i)
+local function Cr(i)
 return i:IsA("Tool") or i:IsA("Model") or i:IsA("Accessory")
 end
-local function GC(i)
+local function GO(i)
 if i:IsA("BasePart") then return true end
-if i:IsA("Model") and Bj:GetPlayerFromCharacter(i) then return false end
+if i:IsA("Model") and BZ:GetPlayerFromCharacter(i) then return false end
 return i:FindFirstChildWhichIsA("BasePart",true)~=nil
 end
-local function Bn(Fe,GS)
-local V,Eh={},{}
+local function Bu(Fp,Gf)
+local AC,Er={},{}
 local function add(i,src)
-if Eh[i] or Ag(i.Name) then return end
-if not GS and not GC(i) then return end
-Eh[i]=true
-table.insert(V,{inst=i,src=src,score=(src=="Display") and 60 or DF(i),ord=#V+1})
+if Er[i] or Ad(i.Name) then return end
+if not Gf and not GO(i) then return end
+Er[i]=true
+table.insert(AC,{inst=i,src=src,score=(src=="Display") and 60 or DQ(i),ord=#AC+1})
 end
-local function D_(AA,src)
-for _,d in ipairs(AA:GetDescendants()) do
-if not Eh[d] and (Cb(d) or d:IsA("BasePart")) then
-local sc=Ca(d.Name)
+local function Dk(AE,src)
+for _,d in ipairs(AE:GetDescendants()) do
+if not Er[d] and (Cr(d) or d:IsA("BasePart")) then
+local sc=Cp(d.Name)
 if d:IsA("Accessory") and sc<100 then sc=0 end
-if sc>0 and not Ag(d.Name) then
-local Ex=false
+if sc>0 and not Ad(d.Name) then
+local FI=false
 local a=d.Parent
-while a and a~=AA do
-if Eh[a] then Ex=true break end
+while a and a~=AE do
+if Er[a] then FI=true break end
 a=a.Parent
 end
-if not Ex then add(d,src) end
+if not FI then add(d,src) end
 end
 end
 end
 end
-local AQ=K.Character
-if AQ then
-for _,t in ipairs(AQ:GetChildren()) do
+local AV=I.Character
+if AV then
+for _,t in ipairs(AV:GetChildren()) do
 if t:IsA("Tool") then add(t,"Character") end
 end
 end
-local bp=K:FindFirstChildOfClass("Backpack")
+local bp=I:FindFirstChildOfClass("Backpack")
 if bp then
 for _,t in ipairs(bp:GetChildren()) do
 if t:IsA("Tool") then add(t,"Backpack") end
@@ -519,88 +522,88 @@ end
 local cam=workspace.CurrentCamera
 if cam then
 for _,c in ipairs(cam:GetChildren()) do
-if Cb(c) then add(c,"Camera") end
+if Cr(c) then add(c,"Camera") end
 for _,g in ipairs(c:GetChildren()) do
-if Cb(g) then add(g,"Camera") end
+if Cr(g) then add(g,"Camera") end
 end
 end
 end
-if AQ then D_(AQ,"Equipped") end
-if cam then D_(cam,"Camera") end
-if AQ then
-for _,d in ipairs(AQ:GetDescendants()) do
-if not Eh[d] and (d:IsA("Model") or d:IsA("BasePart")) and not Cy[Av(d.Name)] and not Ag(d.Name) then
-local Ey=false
+if AV then Dk(AV,"Equipped") end
+if cam then Dk(cam,"Camera") end
+if AV then
+for _,d in ipairs(AV:GetDescendants()) do
+if not Er[d] and (d:IsA("Model") or d:IsA("BasePart")) and not CN[Am(d.Name)] and not Ad(d.Name) then
+local Dl=false
 local a=d.Parent
-while a and a~=AQ do
-if Eh[a] or a:IsA("Accessory") or a:IsA("Tool") then Ey=true break end
+while a and a~=AV do
+if Er[a] or a:IsA("Accessory") or a:IsA("Tool") then Dl=true break end
 a=a.Parent
 end
-if not Ey then add(d,"Equipped") end
+if not Dl then add(d,"Equipped") end
 end
 end
 end
-for _,d in ipairs(DZ()) do add(d,"Display") end
-if Fe then
+for _,d in ipairs(Dj()) do add(d,"Display") end
+if Fp then
 local n=0
 for _,d in ipairs(workspace:GetDescendants()) do
 if n>=30 then break end
-if Cb(d) and CR[Av(d.Name)] then
-local Ey=false
+if Cr(d) and Ce[Am(d.Name)] then
+local Dl=false
 local a=d.Parent
 while a and a~=workspace do
-if a:IsA("Model") and a:FindFirstChildOfClass("Humanoid") then Ey=true break end
+if a:IsA("Model") and a:FindFirstChildOfClass("Humanoid") then Dl=true break end
 a=a.Parent
 end
-if not Ey then
-local GD=#V
+if not Dl then
+local GP=#AC
 add(d,"Workspace")
-if #V>GD then n+=1 end
+if #AC>GP then n+=1 end
 end
 end
 end
 end
-return V
+return AC
 end
-local function Da(V)
-table.sort(V,function(a,b)
-local ka=a.score*10+Bm[a.src]
-local kb=b.score*10+Bm[b.src]
+local function Dm(AC)
+table.sort(AC,function(a,b)
+local ka=a.score*10+Bt[a.src]
+local kb=b.score*10+Bt[b.src]
 if ka~=kb then return ka>kb end
 return a.ord<b.ord
 end)
 end
-local function Cc(CC,EK)
-local V=Bn(false)
-Da(V)
-if CC and (#V==0 or V[1].score==0) then
-local Ff=Bn(true)
-Da(Ff)
-if #Ff>0 and (#V==0 or Ff[1].score>V[1].score) then V=Ff end
+local function Cs(CO,EV)
+local AC=Bu(false)
+Dm(AC)
+if CO and (#AC==0 or AC[1].score==0) then
+local Fq=Bu(true)
+Dm(Fq)
+if #Fq>0 and (#AC==0 or Fq[1].score>AC[1].score) then AC=Fq end
 end
-if EK then
-for _,e in ipairs(V) do
-if Av(e.inst.Name)==EK then return e.inst end
+if EV then
+for _,e in ipairs(AC) do
+if Am(e.inst.Name)==EV then return e.inst end
 end
 end
-return V[1] and V[1].inst
+return AC[1] and AC[1].inst
 end
-local AX=setmetatable({},{__mode="k"})
-local AI={}
-local Dt={
+local Af=setmetatable({},{__mode="k"})
+local N={}
+local EE={
 head=true,torso=true,uppertorso=true,lowertorso=true,humanoidrootpart=true,
 leftarm=true,rightarm=true,leftleg=true,rightleg=true,lefthand=true,righthand=true,
 leftfoot=true,rightfoot=true,leftupperarm=true,rightupperarm=true,leftlowerarm=true,rightlowerarm=true,
 }
-local function Aj(AA)
-local V=AA:GetDescendants()
-if AA:IsA("BasePart") then table.insert(V,1,AA) end
-return V
+local function AQ(AE)
+local AC=AE:GetDescendants()
+if AE:IsA("BasePart") then table.insert(AC,1,AE) end
+return AC
 end
-local function CP(d,AA)
-if d==AA then return false end
+local function Cb(d,AE)
+if d==AE then return false end
 local a=d.Parent
-while a and a~=AA do
+while a and a~=AE do
 if a:IsA("Model") and a:FindFirstChildOfClass("Humanoid") then return true end
 a=a.Parent
 end
@@ -608,7 +611,7 @@ return false
 end
 local BR={}
 BR.ps={}
-pcall(function() if isfile and readfile and isfile("FluxState.json") then BR.ps=AE:JSONDecode(readfile("FluxState.json")) end end)
+pcall(function() if isfile and readfile and isfile("FluxState.json") then BR.ps=V:JSONDecode(readfile("FluxState.json")) end end)
 if type(BR.ps)~="table" then BR.ps={} end
 BR.logs={}
 function BR.log(msg)
@@ -616,10 +619,10 @@ table.insert(BR.logs,os.date("%H:%M:%S") .. "  " .. tostring(msg))
 if #BR.logs>60 then table.remove(BR.logs,1) end
 end
 BR.log("Script started")
-local MM={ids={},cache=setmetatable({},{__mode="k"}),last={}}
-function MM.idsOf(AA)
+local MM={regAt=setmetatable({},{__mode="k"}),ids={},cache=setmetatable({},{__mode="k"}),last={}}
+function MM.idsOf(AE)
 local ids={}
-for _,d in ipairs(Aj(AA)) do
+for _,d in ipairs(AQ(AE)) do
 if d:IsA("MeshPart") or d:IsA("SpecialMesh") then
 local num=tostring(d.MeshId):match("%d+")
 if num then ids[num]=true end
@@ -627,95 +630,110 @@ end
 end
 return ids
 end
-function MM.same(Db,st)
+function MM.same(DI,st)
+if type(st)=="table" and st.__scope then
+for _,d in ipairs(AQ(DI)) do
+if d:IsA("MeshPart") and AB(d) and d:GetAttribute("FluxScope")==st.__scope then return true end
+end
+local ids=st.__ids   -- copies whose texture was swapped/changed by the game but still use the scope weapon's mesh
+if type(ids)=="table" and #ids>0 then
+for _,d in ipairs(AQ(DI)) do
+if d:IsA("MeshPart") then
+local n=tostring(d.MeshId):match("%d+")
+if n then for _,id in ipairs(ids) do if id==n then return true end end end
+end
+end
+end
+return false
+end
 if not SET.strict then return true end
 local ids=type(st)=="table" and st.__ids
 if type(ids)~="table" or #ids==0 then return true end
-local GE=MM.idsOf(Db)
-if Db:IsA("MeshPart") then
-local n=tostring(Db.MeshId):match("%d+")
-if n then GE[n]=true end
+local GQ=MM.idsOf(DI)
+if DI:IsA("MeshPart") then
+local n=tostring(DI.MeshId):match("%d+")
+if n then GQ[n]=true end
 end
-if not next(GE) then return true end
+if not next(GQ) then return true end
 for _,id in ipairs(ids) do
-if GE[id] then return true end
+if GQ[id] then return true end
 end
 return false
 end
 MM.scanAt,MM.near=0,{}
 function MM.scanWorld()
-local out,AA={},K.Character and K.Character:FindFirstChild("HumanoidRootPart")
-if not AA then return out end
-local GF,EL,i,n,EM=AA.Position,{{workspace,0}},1,0,{}
-while i<=#EL and n<9000 do
-local Gp,Fq=EL[i][1],EL[i][2]
+local out,AE={},I.Character and I.Character:FindFirstChild("HumanoidRootPart")
+if not AE then return out end
+local GR,EW,i,n,EX=AE.Position,{{workspace,0}},1,0,{}
+while i<=#EW and n<9000 do
+local HC,GB=EW[i][1],EW[i][2]
 i=i+1
-for _,c in ipairs(Gp:GetChildren()) do
+for _,c in ipairs(HC:GetChildren()) do
 n=n+1
 if c:IsA("MeshPart") then
 local num=tostring(c.MeshId):match("%d+")
-local key=num and MM.ids[num] or (AI.gun and AJ(c) and MM.same(c,AI.gun) and "gun") or nil
-if key and (c.Position - GF).Magnitude<15 and not Ag(c.Name) and not c:FindFirstAncestor("WeaponDisplays") then
+local key=num and MM.ids[num] or (N.gun and AB(c) and MM.same(c,N.gun) and "gun") or nil
+if key and N[key] and MM.same(c,N[key]) and (c.Position - GR).Magnitude<15 and not Ad(c.Name) and not c:FindFirstAncestor("WeaponDisplays") then
 local top,a=c,c.Parent
 while a and a~=workspace do
 if a:IsA("Model") or a:IsA("Tool") or a:IsA("Accessory") then top=a end
 a=a.Parent
 end
-local Ez=top:IsA("Model") and Bj:GetPlayerFromCharacter(top)
-if Ez and Ez~=K then
+local FJ=top:IsA("Model") and BZ:GetPlayerFromCharacter(top)
+if FJ and FJ~=I then
 top=nil
-elseif Ez then
+elseif FJ then
 top=c
 end
-if top and not EM[top] then
-EM[top]=true
+if top and not EX[top] then
+EX[top]=true
 table.insert(out,{inst=top,key=key})
 end
 end
-elseif Fq<4 and c~=workspace.CurrentCamera and not c:IsA("Terrain") and not c:IsA("Script") and not c:IsA("LocalScript") then
-if not (c:IsA("Model") and Bj:GetPlayerFromCharacter(c)) then
-table.insert(EL,{c,Fq+1})
+elseif GB<4 and c~=workspace.CurrentCamera and not c:IsA("Terrain") and not c:IsA("Script") and not c:IsA("LocalScript") then
+if not (c:IsA("Model") and BZ:GetPlayerFromCharacter(c)) then
+table.insert(EW,{c,GB+1})
 end
 end
 end
 end
 return out
 end
-function MM.key(Db)
-local c=MM.cache[Db]
+function MM.key(DI)
+local c=MM.cache[DI]
 local now=os.clock()
 if c and now - c.t<2 then return c.key end
 local key=false
 if next(MM.ids) then
-for id in pairs(MM.idsOf(Db)) do
+for id in pairs(MM.idsOf(DI)) do
 if MM.ids[id] then key=MM.ids[id] break end
 end
 end
 if not key then      -- the name contains the weapon's name (e.g. "FlowerGunDisplay")
-local n=Av(Db.Name)
-for k in pairs(AI) do
+local n=Am(DI.Name)
+for k in pairs(N) do
 if #k>=4 and n~=k and n:find(k,1,true) then key=k break end
 end
 end
-MM.cache[Db]={t=now,key=key}
+MM.cache[DI]={t=now,key=key}
 return key
 end
-local function Ak(U)
-for _,d in ipairs(Aj(U)) do
+local function A_(T)
+for _,d in ipairs(AQ(T)) do
 if d:IsA("BasePart") then
 if d:GetAttribute("FluxRole")==nil then
 local n=d.Name:lower()
-local Du=d.Material==Enum.Material.Neon
-for _,k in ipairs(AP.CoreKeywords) do
-if n:find(k) then Du=true break end
+local EF=d.Material==Enum.Material.Neon
+for _,k in ipairs(AU.CoreKeywords) do
+if n:find(k) then EF=true break end
 end
-local Az=d:IsA("MeshPart") and AJ(d)
-if (Dt[Av(d.Name)] or CP(d,U)) and not Az then
+local BH=d:IsA("MeshPart") and AB(d)
+if (EE[Am(d.Name)] or Cb(d,T)) and not BH then
 d:SetAttribute("FluxRole","skip")
-elseif d.Transparency>=0.95 and not Du and not Az then
+elseif d.Transparency>=0.95 and not EF and not BH then
 d:SetAttribute("FluxRole","skip")
 else
-d:SetAttribute("FluxRole",Du and "core" or "body")
+d:SetAttribute("FluxRole",EF and "core" or "body")
 d:SetAttribute("FluxOrigColor",d.Color)
 d:SetAttribute("FluxOrigMat",d.Material.Name)
 d:SetAttribute("FluxOrigTex",d:IsA("MeshPart") and d.TextureID or "")
@@ -743,44 +761,44 @@ end
 end
 end
 end
-local function Cd(AA)
-local Dv,Dw={},{}
-for _,d in ipairs(Aj(AA)) do
+local function Ct(AE)
+local EG,EH={},{}
+for _,d in ipairs(AQ(AE)) do
 if d:IsA("BasePart") then
 local r=d:GetAttribute("FluxRole")
-if r=="core" then table.insert(Dw,d) elseif r=="body" then table.insert(Dv,d) end
+if r=="core" then table.insert(EH,d) elseif r=="body" then table.insert(EG,d) end
 end
 end
-return Dv,Dw
+return EG,EH
 end
-local function As(st)
-local sd=st.scopeColor~="" and AD[st.scopeColor]
+local function BB(st)
+local sd=st.scopeColor~="" and AI[st.scopeColor]
 if sd then return sd.color end
 if st.body.colorSet then return st.body.color end
-local td=st.body.mat=="Default" and Ay[st.body.tex]
+local td=st.body.mat=="Default" and BG[st.body.tex]
 if td then return td.bc end
 return Color3.new(1,1,1)
 end
-local function Ei(st)
-if st.plastic then return As(st) end
-local sd=st.scopeColor~="" and AD[st.scopeColor]
+local function Es(st)
+if st.plastic then return BB(st) end
+local sd=st.scopeColor~="" and AI[st.scopeColor]
 if sd and not sd.keep then return sd.color end
-local td=st.scopeColor=="" and st.body.mat=="Default" and not st.body.colorSet and Ay[st.body.tex]
+local td=st.scopeColor=="" and st.body.mat=="Default" and not st.body.colorSet and BG[st.body.tex]
 if td then return td.bc end
 return st.core.color
 end
-local function CD(p,cfg,st)
-local DA=p:GetAttribute("FluxOrigColor") or p.Color
-local EN=Enum.Material[p:GetAttribute("FluxOrigMat") or "Plastic"]
-local Fg=p:GetAttribute("FluxOrigTex") or ""
-local Bf=cfg.colorSet or cfg.tex~="" or cfg.mat~="Default"
-local Az=st~=nil and p:IsA("MeshPart") and AJ(p)
+local function CP(p,cfg,st)
+local DM=p:GetAttribute("FluxOrigColor") or p.Color
+local EY=Enum.Material[p:GetAttribute("FluxOrigMat") or "Plastic"]
+local Fr=p:GetAttribute("FluxOrigTex") or ""
+local Bk=cfg.colorSet or cfg.tex~="" or cfg.mat~="Default"
+local BH=st~=nil and p:IsA("MeshPart") and AB(p)
 if st~=nil and st.plastic and p:IsA("BasePart") then
 if p:GetAttribute("FluxOrigTr")==nil then
 p:SetAttribute("FluxOrigTr",p.Transparency)
 p:SetAttribute("FluxOrigMV",p.MaterialVariant)
 end
-p.Color=As(st)
+p.Color=BB(st)
 p.Material=Enum.Material.Plastic
 p.MaterialVariant=""
 p.Transparency=0.5
@@ -789,7 +807,7 @@ for _,c in ipairs(p:GetChildren()) do
 if c:IsA("Decal") or c:IsA("Texture") then
 if c:GetAttribute("FluxOrigT")~=nil then c.Transparency=1 end
 elseif c:IsA("SurfaceAppearance") then
-AX[p]=c
+Af[p]=c
 c.Parent=nil
 end
 end
@@ -801,41 +819,41 @@ p.MaterialVariant=p:GetAttribute("FluxOrigMV") or ""
 p:SetAttribute("FluxOrigTr",nil)
 p:SetAttribute("FluxOrigMV",nil)
 end
-local DB=Az and st.scopeColor~="" and not st.solid and AD[st.scopeColor] or nil
-if DB then
-p.Color=DA
-p.Material=EN
-p.TextureID=DB.tex
+local DN=BH and st.scopeColor~="" and not st.solid and AI[st.scopeColor] or nil
+if DN then
+p.Color=DM
+p.Material=EY
+p.TextureID=DN.tex
 for _,c in ipairs(p:GetChildren()) do
 if c:IsA("Decal") or c:IsA("Texture") then
 local o=c:GetAttribute("FluxOrigT")
 if o~=nil then c.Transparency=o end
 end
 end
-if AX[p] and not p:FindFirstChildOfClass("SurfaceAppearance") then
-AX[p].Parent=p
-AX[p]=nil
+if Af[p] and not p:FindFirstChildOfClass("SurfaceAppearance") then
+Af[p].Parent=p
+Af[p]=nil
 end
 return
 end
-if st~=nil and st.scopeColor~="" and (st.solid or not Az) and AD[st.scopeColor] then
-cfg={colorSet=true,color=AD[st.scopeColor].color,tex="",mat=cfg.mat}
-Bf=true
+if st~=nil and st.scopeColor~="" and (st.solid or not BH) and AI[st.scopeColor] then
+cfg={colorSet=true,color=AI[st.scopeColor].color,tex="",mat=cfg.mat}
+Bk=true
 end
-local FA=cfg.colorSet or cfg.mat~="Default"
-local GG=FA or cfg.tex~=""
-p.Color=cfg.colorSet and cfg.color or DA
+local FK=cfg.colorSet or cfg.mat~="Default"
+local GS=FK or cfg.tex~=""
+p.Color=cfg.colorSet and cfg.color or DM
 if p:IsA("MeshPart") and cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet then
 p.Color=Color3.new(1,1,1)
 end
-p.Material=cfg.mat~="Default" and Enum.Material[cfg.mat] or EN
+p.Material=cfg.mat~="Default" and Enum.Material[cfg.mat] or EY
 if p:IsA("MeshPart") then
 if cfg.mat=="Default" and cfg.tex~="" then
 p.TextureID="rbxassetid://" .. cfg.tex
-elseif FA then
+elseif FK then
 p.TextureID=""
 else
-p.TextureID=Fg
+p.TextureID=Fr
 end
 end
 for _,c in ipairs(p:GetChildren()) do
@@ -843,13 +861,13 @@ if c:IsA("SpecialMesh") then
 local o=c:GetAttribute("FluxOrigTex") or c.TextureId
 if cfg.mat=="Default" and cfg.tex~="" then
 c.TextureId="rbxassetid://" .. cfg.tex
-elseif FA then
+elseif FK then
 c.TextureId=""
 else
 c.TextureId=o
 end
 local vc=c:GetAttribute("FluxOrigVC")
-if vc then c.VertexColor=FA and Vector3.new(1,1,1) or vc end
+if vc then c.VertexColor=FK and Vector3.new(1,1,1) or vc end
 elseif c:IsA("Decal") or c:IsA("Texture") then
 local o=c:GetAttribute("FluxOrigT")
 if c:GetAttribute("FluxOrigDT")==nil then c:SetAttribute("FluxOrigDT",c.Texture) end
@@ -858,62 +876,62 @@ c.Texture="rbxassetid://" .. cfg.tex
 if o~=nil then c.Transparency=o end
 else
 c.Texture=c:GetAttribute("FluxOrigDT")
-if o~=nil then c.Transparency=FA and 1 or o end
+if o~=nil then c.Transparency=FK and 1 or o end
 end
 end
 end
-local EO=cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet
-local Ce=p:FindFirstChildOfClass("SurfaceAppearance")
-if not Ce and AX[p] and (EO or not Bf) then
-AX[p].Parent=p
-Ce=AX[p]
-AX[p]=nil
+local EZ=cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet
+local Cu=p:FindFirstChildOfClass("SurfaceAppearance")
+if not Cu and Af[p] and (EZ or not Bk) then
+Af[p].Parent=p
+Cu=Af[p]
+Af[p]=nil
 end
-if Ce then
-if Ce:GetAttribute("FluxOrigCM")==nil then Ce:SetAttribute("FluxOrigCM",Ce.ColorMap) end
-if EO then
-Ce.ColorMap="rbxassetid://" .. cfg.tex
+if Cu then
+if Cu:GetAttribute("FluxOrigCM")==nil then Cu:SetAttribute("FluxOrigCM",Cu.ColorMap) end
+if EZ then
+Cu.ColorMap="rbxassetid://" .. cfg.tex
 else
-Ce.ColorMap=Ce:GetAttribute("FluxOrigCM")
-if Bf then
-AX[p]=Ce
-Ce.Parent=nil
+Cu.ColorMap=Cu:GetAttribute("FluxOrigCM")
+if Bk then
+Af[p]=Cu
+Cu.Parent=nil
 end
 end
 end
 end
-local function Dx(AA,st,Al)
-local Fr=CY[st.beam] or 1
-local EP=st.scopeColor~="" and AD[st.scopeColor] or nil
-local DG=(st.scopeColor=="" and not st.plastic and st.body.mat=="Default" and not st.body.colorSet) and Ay[st.body.tex] or nil
-for _,d in ipairs(Aj(AA)) do
+local function EI(AE,st,As)
+local GC=Cn[st.beam] or 1
+local E_=st.scopeColor~="" and AI[st.scopeColor] or nil
+local DR=(st.scopeColor=="" and not st.plastic and st.body.mat=="Default" and not st.body.colorSet) and BG[st.body.tex] or nil
+for _,d in ipairs(AQ(AE)) do
 if d:IsA("Beam") then
 if d:GetAttribute("FluxW0")==nil then
 d:SetAttribute("FluxW0",d.Width0)
 d:SetAttribute("FluxW1",d.Width1)
 d:SetAttribute("FluxColor",d.Color)
 end
-d.Width0=d:GetAttribute("FluxW0")*Fr
-d.Width1=d:GetAttribute("FluxW1")*Fr
-local FB=(not Al) or d.Name=="CustomBeam" or d:FindFirstAncestor("CustomBeam")~=nil
-local CL
-if Al and FB and st.plastic then
-CL=As(st)
-elseif FB and EP and not EP.keep then
-CL=EP.color
-elseif DG then
-CL=DG.bc
+d.Width0=d:GetAttribute("FluxW0")*GC
+d.Width1=d:GetAttribute("FluxW1")*GC
+local FL=(not As) or d.Name=="CustomBeam" or d:FindFirstAncestor("CustomBeam")~=nil
+local CW
+if As and FL and st.plastic then
+CW=BB(st)
+elseif FL and E_ and not E_.keep then
+CW=E_.color
+elseif DR then
+CW=DR.bc
 elseif st.core.colorSet then
-CL=st.core.color
-elseif not Al and st.body.colorSet then
-CL=st.body.color
+CW=st.core.color
+elseif not As and st.body.colorSet then
+CW=st.body.color
 end
-d.Color=CL and ColorSequence.new(CL,CL) or d:GetAttribute("FluxColor")
-elseif (d:IsA("Script") or d:IsA("LocalScript")) and Al and d:FindFirstAncestor("CustomBeam")~=nil then
+d.Color=CW and ColorSequence.new(CW,CW) or d:GetAttribute("FluxColor")
+elseif (d:IsA("Script") or d:IsA("LocalScript")) and As and d:FindFirstAncestor("CustomBeam")~=nil then
 if d:GetAttribute("FluxOrigDis")==nil then
 d:SetAttribute("FluxOrigDis",d.Disabled)
 end
-if EP or st.plastic or DG then
+if E_ or st.plastic or DR then
 d.Disabled=true
 else
 d.Disabled=d:GetAttribute("FluxOrigDis")
@@ -921,196 +939,251 @@ end
 end
 end
 end
-local function Am(AA,st,Ej)
-local Dv,Dw=Cd(AA)
-for _,p in ipairs(Dv) do CD(p,st.body,st) end
-for _,p in ipairs(Dw) do
+local function AL(AE,st,Et)
+local EG,EH=Ct(AE)
+for _,p in ipairs(EG) do CP(p,st.body,st) end
+for _,p in ipairs(EH) do
 local cfg=st.core
-if p:IsA("MeshPart") and AJ(p) then
+if p:IsA("MeshPart") and AB(p) then
 cfg=st.body       -- a scope mesh is always styled with the Body settings,even if it was tagged as "core"
 elseif cfg.tex=="" and st.body.tex~="" and st.body.mat=="Default"
-and ((p:GetAttribute("FluxOrigTex") or "")~="" or p:FindFirstChildOfClass("SurfaceAppearance") or AX[p]) then
+and ((p:GetAttribute("FluxOrigTex") or "")~="" or p:FindFirstChildOfClass("SurfaceAppearance") or Af[p]) then
 cfg={color=cfg.color,colorSet=cfg.colorSet,mat=cfg.mat,tex=st.body.tex}
 end
-CD(p,cfg,st)
+CP(p,cfg,st)
 end
-local Al=false
-for _,d in ipairs(Aj(AA)) do
-if d:IsA("MeshPart") and AJ(d) then Al=true break end
+local As=false
+for _,d in ipairs(AQ(AE)) do
+if d:IsA("MeshPart") and AB(d) then As=true break end
 end
-if not Ej then Dx(AA,st,Al) end
+if not Et then EI(AE,st,As) end
 end
-local function BE(U)
-local function Fs(V)
-local p=V[1]
+local function Aa(T)
+local function GD(AC)
+local p=AC[1]
 return p and (p:GetAttribute("FluxOrigColor") or p.Color) or Color3.new(1,1,1)
 end
-local Dv,Dw={},{}
-if U then Dv,Dw=Cd(U) end
+local EG,EH={},{}
+if T then EG,EH=Ct(T) end
 return {
-cooldown=AP.MinCooldown,beam="Classic",preset=nil,scopeColor="",plastic=false,solid=true,
-body={color=Fs(Dv),colorSet=false,tex="",mat="Default"},
-core={color=Fs(Dw),colorSet=false,tex="",mat="Default"},
+cooldown=AU.MinCooldown,beam="Classic",preset=nil,scopeColor="",plastic=false,solid=true,
+body={color=GD(EG),colorSet=false,tex="",mat="Default"},
+core={color=GD(EH),colorSet=false,tex="",mat="Default"},
 }
 end
-local function DH(v)
-K:SetAttribute("ShotCooldown",v)
-local r=CX:FindFirstChild(AP.CooldownRemote)
+local function Bv(v)
+I:SetAttribute("ShotCooldown",v)
+local r=Cm:FindFirstChild(AU.CooldownRemote)
 if r and r:IsA("RemoteEvent") then r:FireServer(v) end
 end
-local BF
-pcall(function() BF=game.Workspace.Retargeting end)
-local function Cv()
+local BN
+pcall(function() BN=game.Workspace.Retargeting end)
+local function Bg()
 pcall(function()
 if SET.noRetarget then
 game.Workspace.Retargeting=Enum.AnimatorRetargetingMode.Disabled
-elseif BF~=nil then
-game.Workspace.Retargeting=BF
+elseif BN~=nil then
+game.Workspace.Retargeting=BN
 end
 end)
 end
-local DI=game:GetService("SoundService")
-local DJ="rbxassetid://6968135315"
-local AV="Gun"
-local Bo=2
-local Bp=Instance.new("Sound")
-Bp.SoundId=DJ
-Bp.Volume=1
-Bp.Parent=DI
-local function Bq()
-if SET.gunSound then Bp:Play() end
+local DS=game:GetService("SoundService")
+local DT="rbxassetid://6968135315"
+local Ae="Gun"
+local Bw=2
+local Bx=Instance.new("Sound")
+Bx.SoundId=DT
+Bx.Volume=1
+Bx.Parent=DS
+local function By()
+if SET.gunSound then Bx:Play() end
 end
-local function Cf(AQ)
-local hum=AQ:WaitForChild("Humanoid",10)
-local Dc=hum and hum:WaitForChild("Animator",10)
-local An=-math.huge
-if Dc then
-Dc.AnimationPlayed:Connect(function(At)
-if not SET.reloadSkip or At.Priority~=Enum.AnimationPriority.Action then return end
-local Cg,DC=false,false
-for _,t in ipairs(AQ:GetChildren()) do
+local function Cv(AV)
+local hum=AV:WaitForChild("Humanoid",10)
+local Dn=hum and hum:WaitForChild("Animator",10)
+local At=-math.huge
+if Dn then
+Dn.AnimationPlayed:Connect(function(BC)
+if not SET.reloadSkip or BC.Priority~=Enum.AnimationPriority.Action then return end
+local Cw,DO=false,false
+for _,t in ipairs(AV:GetChildren()) do
 if t:IsA("Tool") then
-if t.Name==AV then Cg=true else DC=true end
+if t.Name==Ae then Cw=true else DO=true end
 end
 end
-local Ch=(os.clock() - An<=Bo) and not DC
-if Cg or Ch then
-At:Stop()
+local Cx=(os.clock() - At<=Bw) and not DO
+if Cw or Cx then
+BC:Stop()
 end
 end)
 end
-AQ.ChildAdded:Connect(function(Dd)
-if not Dd:IsA("Tool") then return end
-if Dd.Name==AV then
-Bq()
+AV.ChildAdded:Connect(function(Do)
+if not Do:IsA("Tool") then return end
+if Do.Name==Ae then
+By()
 else
-An=-math.huge
+At=-math.huge
 end
 end)
-AQ.ChildRemoved:Connect(function(Dd)
-if Dd:IsA("Tool") and Dd.Name==AV then
-Bq()
-An=os.clock()
+AV.ChildRemoved:Connect(function(Do)
+if Do:IsA("Tool") and Do.Name==Ae then
+By()
+At=os.clock()
 end
 end)
 end
-local DK=Vector3.new(1.2,0.8,0)
-local BG=false
-AG.RenderStepped:Connect(function()
-local AQ=K.Character
-local hum=AQ and AQ:FindFirstChildOfClass("Humanoid")
+local DU=Vector3.new(1.2,0.8,0)
+local BO=false
+AF.RenderStepped:Connect(function()
+local AV=I.Character
+local hum=AV and AV:FindFirstChildOfClass("Humanoid")
 if not hum then return end
 if SET.oldShiftlock then
-hum.CameraOffset=(UIS.MouseBehavior==Enum.MouseBehavior.LockCenter) and DK or Vector3.zero
-BG=true
-elseif BG then
+hum.CameraOffset=(UIS.MouseBehavior==Enum.MouseBehavior.LockCenter) and DU or Vector3.zero
+BO=true
+elseif BO then
 hum.CameraOffset=Vector3.zero
-BG=false
+BO=false
 end
 end)
-local function Fh(t)
-if not Cb(t) or Ag(t.Name) then return end
-local st=AI[Av(t.Name)]
+local function Fs(t)
+if not Cr(t) or Ad(t.Name) then return end
+local st=N[Am(t.Name)]
 if st then
 task.delay(0.2,function()
 if not t.Parent then return end
 pcall(function()
-Ak(t)
-Am(t,st)
+A_(t)
+AL(t,st)
 end)
 end)
 end
 end
-local function Ek(El)
-El.ChildAdded:Connect(Fh)
+local function Eu(Ev)
+Ev.ChildAdded:Connect(Fs)
 end
-local function Ft(AQ)
-Ek(AQ)
-task.spawn(Cf,AQ)
-Ek(K:WaitForChild("Backpack"))
+local function GE(AV)
+Eu(AV)
+task.spawn(Cv,AV)
+Eu(I:WaitForChild("Backpack"))
 end
-local function De()
+local function Dp()
 local cam=workspace.CurrentCamera
-if cam then Ek(cam) end
+if cam then Eu(cam) end
 end
-De()
-workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(De)
-local U,AK,E
-local AR,Br
-local CE=""
-local Ao=false
-local Q={model=nil,yaw=0,pitch=0.1,base=0}
+Dp()
+workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(Dp)
+local T,AJ,H
+local AM,Bz
+local CQ=""
+local Au=false
+local u={model=nil,yaw=0,pitch=0.1,base=0}
 local W={body={},core={}}
-local AC,BU
-local function Ci(V)
-local AQ=K.Character
-local AA=AQ and AQ:FindFirstChild("HumanoidRootPart")
-if not AA then return nil end
-local CF,Fi=nil,math.huge
-for _,e in ipairs(V) do
+local AG,B_
+local function Cy(AC)
+local AV=I.Character
+local AE=AV and AV:FindFirstChild("HumanoidRootPart")
+if not AE then return nil end
+local CR,Ew=nil,math.huge
+for _,e in ipairs(AC) do
 if e.src=="Display" then
-local dd=(e.inst.Position - AA.Position).Magnitude
-if dd<Fi then CF,Fi=e.inst,dd end
+local dd=(e.inst.Position - AE.Position).Magnitude
+if dd<Ew then CR,Ew=e.inst,dd end
 end
 end
-return CF
+return CR
 end
-local EQ={}
-local function BP()
-local V=Bn(false,true)
-local DL,CS,Em,out=nil,{},{},{}
-for _,e in ipairs(V) do
-local key=Av(e.inst.Name)
-local st=AI[key]
+local Cf={}
+local function Av()
+local AC=Bu(false,true)
+local DV,Cg,DW,out=nil,{},{},{}
+if not MM.loaded then
+MM.loaded=true
+for k,v in pairs(N) do
+if type(v)=="table" and type(v.__ids)=="table" then
+for _,id in ipairs(v.__ids) do MM.ids[tostring(id)]=k end
+end
+end
+end
+for _,e in ipairs(AC) do
+local key=Am(e.inst.Name)
+local st=N[key]
 if st and not MM.same(e.inst,st) then st=nil end
+if st and e.src~="Display" and os.clock() - (MM.regAt[e.inst] or 0)>3 then
+MM.regAt[e.inst]=os.clock()
+for id in pairs(MM.idsOf(e.inst)) do if not MM.ids[id] then MM.ids[id]=key end end
+if e.src=="Character" and e.inst:IsA("Tool") then
+local idl,sc={},nil
+for id in pairs(MM.idsOf(e.inst)) do idl[#idl+1]=id end
+table.sort(idl)
+for _,d in ipairs(AQ(e.inst)) do
+if d:IsA("MeshPart") and AB(d) then sc=d:GetAttribute("FluxScope") break end
+end
+local old=type(st.__ids)=="table" and table.concat(st.__ids,",") or ""
+if #idl>0 and (old~=table.concat(idl,",") or (sc and st.__scope~=sc)) then
+local tgt={st}
+if sc then
+N.gun=N.gun or C_(st)
+N.gundisplay=N.gundisplay or C_(st)
+tgt={st,N.gun,N.gundisplay}
+end
+for _,t in ipairs(tgt) do
+t.__ids=idl
+if sc then t.__scope=sc end
+end
+MM.persist()
+BR.log("Auto-saved weapon data: " .. e.inst.Name .. (sc and (" [" .. sc .. "]") or ""))
+end
+end
+end
 if not st then
 local mk=MM.key(e.inst)
-if mk and MM.same(e.inst,AI[mk]) then st=AI[mk] end
+if mk and MM.same(e.inst,N[mk]) then st=N[mk] end
 end
 if st then
 if st.plastic and e.src=="Display" then
-DL=DL or Ci(V)
-if e.inst~=DL then
-if not CS[key] then
-CS[key]=DV(st)
-CS[key].plastic=false
+DV=DV or Cy(AC)
+if e.inst~=DV then
+if not Cg[key] then
+Cg[key]=C_(st)
+Cg[key].plastic=false
 end
-st=CS[key]
+st=Cg[key]
 end
 end
-Em[e.inst]=true
-pcall(Ak,e.inst)
+DW[e.inst]=true
+pcall(A_,e.inst)
 table.insert(out,{inst=e.inst,st=st})
 end
 end
-if next(MM.ids) and K.Character then
-for _,c in ipairs(K.Character:GetChildren()) do
-if not Em[c] and (c:IsA("Accessory") or c:IsA("Model") or c:IsA("BasePart")) and not Cy[Av(c.Name)] and not Ag(c.Name) then
+if next(MM.ids) and I.Character then
+for _,c in ipairs(I.Character:GetChildren()) do
+if not DW[c] and (c:IsA("Accessory") or c:IsA("Model") or c:IsA("BasePart")) and not CN[Am(c.Name)] and not Ad(c.Name) then
 local mk=MM.key(c)
-if mk and AI[mk] and MM.same(c,AI[mk]) then
-Em[c]=true
-pcall(Ak,c)
-table.insert(out,{inst=c,st=AI[mk]})
+if mk and N[mk] and MM.same(c,N[mk]) then
+DW[c]=true
+pcall(A_,c)
+table.insert(out,{inst=c,st=N[mk]})
+end
+end
+end
+end
+if next(MM.ids) and I.Character then
+for _,d in ipairs(I.Character:GetDescendants()) do
+if d:IsA("MeshPart") and not DW[d] then
+local num=tostring(d.MeshId):match("%d+")
+local mk=num and MM.ids[num]
+if mk and N[mk] and MM.same(d,N[mk]) and not Ad(d.Name) then
+local Dl,a=false,d.Parent
+while a and a~=I.Character do
+if DW[a] then Dl=true break end
+a=a.Parent
+end
+if not Dl then
+DW[d]=true
+pcall(A_,d)
+table.insert(out,{inst=d,st=N[mk]})
+end
 end
 end
 end
@@ -1123,47 +1196,47 @@ local ok,res=pcall(MM.scanWorld)
 MM.near=ok and res or {}
 end
 for _,r in ipairs(MM.near) do
-local st=AI[r.key]
-if st and r.inst.Parent and not Em[r.inst] then
-Em[r.inst]=true
-pcall(Ak,r.inst)
+local st=N[r.key]
+if st and r.inst.Parent and not DW[r.inst] then
+DW[r.inst]=true
+pcall(A_,r.inst)
 table.insert(out,{inst=r.inst,st=st})
 end
 end
 end
-if DY(U) and not Em[U] then
-local st=AI[Av(U.Name)]
+if Cq(T) and not DW[T] then
+local st=N[Am(T.Name)]
 if st then
-pcall(Ak,U)
-table.insert(out,{inst=U,st=st})
+pcall(A_,T)
+table.insert(out,{inst=T,st=st})
 end
 end
-EQ=out
+Cf=out
 end
 task.spawn(function()
-local CM=0
+local CX=0
 while true do
-task.wait(SET.fastRefresh and Cu or Ba)
-if next(AI) then
+task.wait(SET.fastRefresh and DH or Bf)
+if next(N) then
 local now=os.clock()
-local Df=now - CM>=Ba
-if Df then
-CM=now
-pcall(BP)
+local Dq=now - CX>=Bf
+if Dq then
+CX=now
+pcall(Av)
 end
-for _,t in ipairs(EQ) do
+for _,t in ipairs(Cf) do
 if t.inst.Parent then
-pcall(Am,t.inst,t.st,(not SET.beamLock) and not Df)
+pcall(AL,t.inst,SET.rainbow and BR.rainbowSt(t.st) or t.st,(not SET.beamLock) and not Dq)
 end
 end
 end
 end
 end)
 function MM.bullet(st)
-local sd=st.scopeColor~="" and AD[st.scopeColor]
-if st.plastic then return As(st) end
+local sd=st.scopeColor~="" and AI[st.scopeColor]
+if st.plastic then return BB(st) end
 if sd and not sd.keep then return sd.color end
-local td=st.body.mat=="Default" and not st.body.colorSet and Ay[st.body.tex]
+local td=st.body.mat=="Default" and not st.body.colorSet and BG[st.body.tex]
 if td then return td.bc end
 if st.core.colorSet then return st.core.color end
 if st.body.colorSet then return st.body.color end
@@ -1171,63 +1244,63 @@ end
 workspace.DescendantAdded:Connect(function(d)
 if not (d:IsA("Beam") or d:IsA("Trail")) then return end
 task.defer(function()
-local AQ=K.Character
+local AV=I.Character
 local a0=d.Attachment0 or (d:IsA("Beam") and d.Attachment1) or nil
-local FC=a0 and a0.Parent
-if not (AQ and FC and FC:IsDescendantOf(AQ)) then return end
-local Fj=AQ:FindFirstChildWhichIsA("Tool")
-local key=Fj and (AI[Av(Fj.Name)] and Av(Fj.Name) or MM.key(Fj))
-local c=key and AI[key] and MM.bullet(AI[key])
+local FM=a0 and a0.Parent
+if not (AV and FM and FM:IsDescendantOf(AV)) then return end
+local Ft=AV:FindFirstChildWhichIsA("Tool")
+local key=Ft and (N[Am(Ft.Name)] and Am(Ft.Name) or MM.key(Ft))
+local c=key and N[key] and MM.bullet(N[key])
 if c then d.Color=ColorSequence.new(c,c) end
 end)
 end)
-if K.Character then task.spawn(Ft,K.Character) end
-K.CharacterAdded:Connect(Ft)
-local gui=new("ScreenGui",{Name="FluxCustomizer",ResetOnSpawn=false,IgnoreGuiInset=true,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,DisplayOrder=50,Parent=AM})
-local Aa=new("Frame",{
+if I.Character then task.spawn(GE,I.Character) end
+I.CharacterAdded:Connect(GE)
+local gui=new("ScreenGui",{Name="FluxCustomizer",ResetOnSpawn=false,IgnoreGuiInset=true,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,DisplayOrder=50,Parent=AS})
+local Aj=new("Frame",{
 Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),
 Size=UDim2.fromScale(.8,.9),BackgroundColor3=C.bg,BorderSizePixel=0,Parent=gui,
 })
-new("UISizeConstraint",{MaxSize=Vector2.new(880,560),MinSize=Vector2.new(320,220),Parent=Aa})
-N(Aa,C.stroke)
-local CG=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,46),Parent=Aa})
-local Bs=I(CG,"FLUXSCOPE",{Size=UD(.5,0,1,0),Position=UD(0,14,0,0),TextSize=22})
-local FD=btn(CG,"Close",{Size=UF(70,30),Position=UD(1,-80,.5,-15)})
-local Dg=btn(CG,"Settings",{Size=UF(78,30),Position=UD(1,-164,.5,-15)})
-local FE=btn(CG,"SAVED",{Size=UF(90,30),Position=UD(1,-262,.5,-15),Color=C.dim})
-FE.AutoButtonColor=false
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=CG})
-local FF=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,0,46),Size=UD(1,0,1,-98),Parent=Aa})
-local function Ai(Ah,pos,Cw)
+new("UISizeConstraint",{MaxSize=Vector2.new(880,560),MinSize=Vector2.new(320,220),Parent=Aj})
+O(Aj,C.stroke)
+local CS=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,46),Parent=Aj})
+local CA=K(CS,"FLUXSCOPE",{Size=UD(.5,0,1,0),Position=UD(0,14,0,0),TextSize=22})
+local FN=btn(CS,"Close",{Size=UF(70,30),Position=UD(1,-80,.5,-15)})
+local Dr=btn(CS,"Settings",{Size=UF(78,30),Position=UD(1,-164,.5,-15)})
+local FO=btn(CS,"SAVED",{Size=UF(90,30),Position=UD(1,-262,.5,-15),Color=C.dim})
+FO.AutoButtonColor=false
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=CS})
+local FP=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,0,46),Size=UD(1,0,1,-98),Parent=Aj})
+local function Ar(Aq,pos,CB)
 local s=new("ScrollingFrame",{
-BackgroundTransparency=1,BorderSizePixel=0,Position=pos,Size=Cw,ScrollBarThickness=3,
-CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,ScrollingDirection=Enum.ScrollingDirection.Y,Parent=Ah,
+BackgroundTransparency=1,BorderSizePixel=0,Position=pos,Size=CB,ScrollBarThickness=3,
+CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,ScrollingDirection=Enum.ScrollingDirection.Y,Parent=Aq,
 })
 new("UIListLayout",{Padding=UDim.new(0,0),SortOrder=Enum.SortOrder.LayoutOrder,Parent=s})
 return s
 end
-local Fu=Ai(FF,UD(),UD(.38,0,1,0))
-local Dy=Ai(FF,UD(.38,0,0,0),UD(.62,0,1,0))
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(.38,0,0,0),Size=UD(0,1,1,0),Parent=FF})
-local Cj=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,52),Parent=Aa})
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,1),Parent=Cj})
-local J=I(Cj,"Ready. Changes preview live before applying.",{Size=UD(.3,0,1,0),Position=UD(0,14,0,0),TextSize=12})
+local GF=Ar(FP,UD(),UD(.38,0,1,0))
+local EJ=Ar(FP,UD(.38,0,0,0),UD(.62,0,1,0))
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(.38,0,0,0),Size=UD(0,1,1,0),Parent=FP})
+local Cz=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,52),Parent=Aj})
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,1),Parent=Cz})
+local J=K(Cz,"Ready. Changes preview live before applying.",{Size=UD(.3,0,1,0),Position=UD(0,14,0,0),TextSize=12})
 J.TextWrapped=true
 J.TextTruncate=Enum.TextTruncate.None
-local Bt=btn(Cj,"Applied",{Size=UF(130,34),Position=UD(1,-140,.5,-17)})
-local FG=btn(Cj,"Reset Defaults",{Size=UF(112,34),Position=UD(1,-262,.5,-17)})
-btn(Cj,"GitHub  E5UW",{Size=UF(100,26),Position=UD(1,-372,.5,-13),TextSize=11}).MouseButton1Click:Connect(function()
+local CC=btn(Cz,"Applied",{Size=UF(130,34),Position=UD(1,-140,.5,-17)})
+local CD=btn(Cz,"Reset Defaults",{Size=UF(112,34),Position=UD(1,-262,.5,-17)})
+btn(Cz,"GitHub  E5UW",{Size=UF(100,26),Position=UD(1,-372,.5,-13),TextSize=11}).MouseButton1Click:Connect(function()
 pcall(setclipboard,"https://github.com/E5UW")
 J.Text="Link copied: github.com/E5UW"
 end)
-local AN,ER
+local AN,Ea
 do
-local u=game:GetService("Lighting")
-local function BQ()
+local AD=game:GetService("Lighting")
+local function BY()
 return {tint=Color3.new(1,1,1),k=1,brightness=0,contrast=0,saturation=0,bloom=0,sun=0,
 dof=0,focus=70,blur=0,vig=0,warm=0,moodK=0}
 end
-local M=BQ()
+local M=BY()
 pcall(function()
 local t=BR.ps.shader
 if type(t)=="table" then
@@ -1240,13 +1313,13 @@ end
 end
 end
 end)      -- optional keys (nil=the game's own value): exposure,light,time,refl,shadow
-local Ck={exposure="ExposureCompensation",light="Brightness",time="ClockTime",refl="EnvironmentSpecularScale",shadow="ShadowSoftness",diffuse="EnvironmentDiffuseScale"}
+local DA={exposure="ExposureCompensation",light="Brightness",time="ClockTime",refl="EnvironmentSpecularScale",shadow="ShadowSoftness",diffuse="EnvironmentDiffuseScale"}
 local function SP(n,r,g,b,o)
 o=o or {}
 o.n,o.tint=n,Uq(r,g,b)
 return o
 end
-local BS={
+local Aw={
 SP("Natural",255,255,255),
 SP("Realistic",255,250,240,{contrast=0.12,saturation=0.12,bloom=0.25,sun=0.25,exposure=0.1,refl=0.8,shadow=0.6,vig=0.15}),
 SP("Cinematic",255,236,210,{contrast=0.3,saturation=-0.1,bloom=0.3,dof=0.35,focus=90,vig=0.45,exposure=-0.1}),
@@ -1263,67 +1336,67 @@ SP("Cute Black",140,150,205,{brightness=-0.05,contrast=0.25,saturation=0.1,bloom
 SP("Emo",175,120,225,{brightness=-0.04,contrast=0.3,saturation=0.2,bloom=0.6,vig=0.45,exposure=-0.15,time=0}),
 SP("Purple Night",190,130,255,{time=0,brightness=0.02,contrast=0.25,saturation=0.3,bloom=0.9,sun=0.2,blur=0.08,refl=0.9,vig=0.3}),
 }
-local function Dh(p)
+local function CY(p)
 for key in pairs(M) do M[key]=nil end
-for key,v in pairs(BQ()) do M[key]=v end
+for key,v in pairs(BY()) do M[key]=v end
 if p then
 for key,v in pairs(p) do
 if key~="n" then M[key]=v end
 end
 end
 end
-local AO,AB={},{}
-local function AZ(Ap,Fv)      -- value nil=give the game's value back
-if Fv~=nil then
-if AO[Ap]==nil then
-local ok,cur=pcall(function() return u[Ap] end)
+local AT,AH={},{}
+local function Ah(Ax,GG)      -- value nil=give the game's value back
+if GG~=nil then
+if AT[Ax]==nil then
+local ok,cur=pcall(function() return AD[Ax] end)
 if not ok then return end
-AO[Ap]=cur
+AT[Ax]=cur
 end
-AB[Ap]=true
-pcall(function() u[Ap]=Fv end)
-elseif AB[Ap] then
-pcall(function() u[Ap]=AO[Ap] end)
-AB[Ap]=nil
-AO[Ap]=nil
+AH[Ax]=true
+pcall(function() AD[Ax]=GG end)
+elseif AH[Ax] then
+pcall(function() AD[Ax]=AT[Ax] end)
+AH[Ax]=nil
+AT[Ax]=nil
 end
 end
-local function FH(key)
+local function FQ(key)
 if M[key]~=nil then return M[key] end
-local Ap=Ck[key]
-if AB[Ap] then return AO[Ap] end
-local ok,cur=pcall(function() return u[Ap] end)
+local Ax=DA[key]
+if AH[Ax] then return AT[Ax] end
+local ok,cur=pcall(function() return AD[Ax] end)
 return ok and cur or 0
 end
-local Di={}
-local function FI()
-if not Di.cc or not Di.cc.Parent then
-local function fx(Es,AU) return u:FindFirstChild(AU) or new(Es,{Name=AU,Enabled=false,Parent=u}) end
-Di.cc=fx("ColorCorrectionEffect","FluxCC")
-Di.bloom=fx("BloomEffect","FluxBloom")
-Di.sun=fx("SunRaysEffect","FluxSun")
-Di.dof=fx("DepthOfFieldEffect","FluxDOF")
-Di.blur=fx("BlurEffect","FluxBlur")
+local Ds={}
+local function FR()
+if not Ds.cc or not Ds.cc.Parent then
+local function fx(FD,AZ) return AD:FindFirstChild(AZ) or new(FD,{Name=AZ,Enabled=false,Parent=AD}) end
+Ds.cc=fx("ColorCorrectionEffect","FluxCC")
+Ds.bloom=fx("BloomEffect","FluxBloom")
+Ds.sun=fx("SunRaysEffect","FluxSun")
+Ds.dof=fx("DepthOfFieldEffect","FluxDOF")
+Ds.blur=fx("BlurEffect","FluxBlur")
 end
-return Di
+return Ds
 end
-local Dz=new("ScreenGui",{Name="FluxVignette",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=-5,Enabled=false,Parent=AM})
-local Dj={}
+local EK=new("ScreenGui",{Name="FluxVignette",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=-5,Enabled=false,Parent=AS})
+local Dt={}
 for _,d in ipairs({
 {UD(0,0,0,0),UD(.22,0,1,0),0},
 {UD(.78,0,0,0),UD(.22,0,1,0),180},
 {UD(0,0,0,0),UD(1,0,.28,0),90},
 {UD(0,0,.72,0),UD(1,0,.28,0),270},
 }) do
-local f=new("Frame",{BackgroundColor3=Color3.new(0,0,0),BorderSizePixel=0,Position=d[1],Size=d[2],Parent=Dz})
-table.insert(Dj,new("UIGradient",{Rotation=d[3],Parent=f}))
+local f=new("Frame",{BackgroundColor3=Color3.new(0,0,0),BorderSizePixel=0,Position=d[1],Size=d[2],Parent=EK})
+table.insert(Dt,new("UIGradient",{Rotation=d[3],Parent=f}))
 end
-local function Au()
-local fx=FI()
+local function AR()
+local fx=FR()
 if not SET.shader then
 for _,e in pairs(fx) do e.Enabled=false end
-Dz.Enabled=false
-for Ap in pairs(AB) do AZ(Ap,nil) end
+EK.Enabled=false
+for Ax in pairs(AH) do Ah(Ax,nil) end
 return
 end
 local k=M.k
@@ -1347,116 +1420,116 @@ fx.dof.FarIntensity=math.clamp(dof*0.7,0,1)
 fx.dof.NearIntensity=0
 fx.dof.FocusDistance=M.focus
 fx.dof.InFocusRadius=30
-local GT=M.blur*k
-fx.blur.Enabled=GT>0.02
-fx.blur.Size=GT*8
+local Gg=M.blur*k
+fx.blur.Enabled=Gg>0.02
+fx.blur.Size=Gg*8
 local vig=M.vig*k
-Dz.Enabled=vig>0.02
-for _,g in ipairs(Dj) do g.Transparency=NumberSequence.new(1 - vig*0.85,1) end
-for key,Ap in pairs(Ck) do AZ(Ap,M[key]) end
+EK.Enabled=vig>0.02
+for _,g in ipairs(Dt) do g.Transparency=NumberSequence.new(1 - vig*0.85,1) end
+for key,Ax in pairs(DA) do Ah(Ax,M[key]) end
 local w=M.warm*k
-local FJ,ms=M.mood,M.moodK*k
-if FJ and ms>0.01 then
-for _,Ap in ipairs({"Ambient","OutdoorAmbient"}) do
-local Cl=AB[Ap] and AO[Ap] or u[Ap]
-AZ(Ap,Cl:Lerp(FJ,ms))
+local FS,ms=M.mood,M.moodK*k
+if FS and ms>0.01 then
+for _,Ax in ipairs({"Ambient","OutdoorAmbient"}) do
+local Bl=AH[Ax] and AT[Ax] or AD[Ax]
+Ah(Ax,Bl:Lerp(FS,ms))
 end
-local bot=AB.ColorShift_Bottom and AO.ColorShift_Bottom or u.ColorShift_Bottom
-AZ("ColorShift_Bottom",bot:Lerp(FJ,ms*0.8))
+local bot=AH.ColorShift_Bottom and AT.ColorShift_Bottom or AD.ColorShift_Bottom
+Ah("ColorShift_Bottom",bot:Lerp(FS,ms*0.8))
 else
-AZ("Ambient",nil)
-AZ("OutdoorAmbient",nil)
-AZ("ColorShift_Bottom",nil)
+Ah("Ambient",nil)
+Ah("OutdoorAmbient",nil)
+Ah("ColorShift_Bottom",nil)
 end
 local top
 if math.abs(w)>0.01 then
-local Cl=AB.ColorShift_Top and AO.ColorShift_Top or u.ColorShift_Top
-top=Cl:Lerp(w>0 and Uq(255,170,90) or Uq(90,150,255),math.abs(w)*0.7)
-elseif FJ and ms>0.01 then
-local Cl=AB.ColorShift_Top and AO.ColorShift_Top or u.ColorShift_Top
-top=Cl:Lerp(FJ,ms*0.6)
+local Bl=AH.ColorShift_Top and AT.ColorShift_Top or AD.ColorShift_Top
+top=Bl:Lerp(w>0 and Uq(255,170,90) or Uq(90,150,255),math.abs(w)*0.7)
+elseif FS and ms>0.01 then
+local Bl=AH.ColorShift_Top and AT.ColorShift_Top or AD.ColorShift_Top
+top=Bl:Lerp(FS,ms*0.6)
 end
-AZ("ColorShift_Top",top)
+Ah("ColorShift_Top",top)
 end
 task.spawn(function()
 while true do
 task.wait(0.3)
-if SET.shader then pcall(Au) end
+if SET.shader then pcall(AR) end
 end
 end)
-local GU=game:GetService("Stats")
-local Bu=I(gui,"",{Position=UD(.5,-90,0,4),Size=UF(180,18),Align=Enum.TextXAlignment.Center,TextSize=12})
-Bu.Visible=false
-Bu.TextStrokeTransparency=0.5
-local EA,Cm=0,os.clock()
-AG.RenderStepped:Connect(function()
-EA+=1
+local Gh=game:GetService("Stats")
+local CE=K(gui,"",{Position=UD(.5,-90,0,4),Size=UF(180,18),Align=Enum.TextXAlignment.Center,TextSize=12})
+CE.Visible=false
+CE.TextStrokeTransparency=0.5
+local EL,DB=0,os.clock()
+AF.RenderStepped:Connect(function()
+EL+=1
 local now=os.clock()
-if now - Cm>=0.5 then
-local fps=math.floor(EA/(now - Cm)+0.5)
-EA,Cm=0,now
-Bu.Visible=SET.stats
+if now - DB>=0.5 then
+local fps=math.floor(EL/(now - DB)+0.5)
+EL,DB=0,now
+CE.Visible=SET.stats
 if SET.stats then
-local GV=0
-pcall(function() GV=math.floor(GU.Network.ServerStatsItem["Data Ping"]:GetValue()+0.5) end)
-Bu.Text=string.format("FPS %d   PING %d ms",fps,GV)
+local Gi=0
+pcall(function() Gi=math.floor(Gh.Network.ServerStatsItem["Data Ping"]:GetValue()+0.5) end)
+CE.Text=string.format("FPS %d   PING %d ms",fps,Gi)
 end
 end
 end)
-local AS
-local function Cn()
+local AX
+local function Bm()
 if SET.fpsBoost then
-if not AS then
-AS={shadows=u.GlobalShadows}
-pcall(function() AS.q=settings().Rendering.QualityLevel end)
+if not AX then
+AX={shadows=AD.GlobalShadows}
+pcall(function() AX.q=settings().Rendering.QualityLevel end)
 end
-u.GlobalShadows=false
+AD.GlobalShadows=false
 pcall(function() settings().Rendering.QualityLevel=Enum.QualityLevel.Level01 end)
-elseif AS then
-u.GlobalShadows=AS.shadows
-pcall(function() if AS.q then settings().Rendering.QualityLevel=AS.q end end)
-AS=nil
+elseif AX then
+AD.GlobalShadows=AX.shadows
+pcall(function() if AX.q then settings().Rendering.QualityLevel=AX.q end end)
+AX=nil
 end
 end
-if SET.fpsBoost then pcall(Cn) end
-local CN=game:GetService("VirtualUser")
-K.Idled:Connect(function()
+if SET.fpsBoost then pcall(Bm) end
+local CZ=game:GetService("VirtualUser")
+I.Idled:Connect(function()
 if not SET.antiAfk then return end
 pcall(function()
-CN:CaptureController()
-CN:ClickButton2(Vector2.new())
+CZ:CaptureController()
+CZ:ClickButton2(Vector2.new())
 end)
 end)
-local BV=tonumber(BR.ps.fov) or 70
-AG.RenderStepped:Connect(function()
+local Ap=tonumber(BR.ps.fov) or 70
+AF.RenderStepped:Connect(function()
 if SET.fov then
 local cam=workspace.CurrentCamera
-if cam then cam.FieldOfView=BV end
+if cam then cam.FieldOfView=Ap end
 end
 end)
-local Aq={0.8,1,1.2,1.4}
-local BH=math.clamp(math.floor(tonumber(BR.ps.menu) or 2),1,4)
-local Fk=new("UIScale",{Scale=Aq[BH],Parent=Aa})
-local Ac={style=1,size=10,ci=1}
+local Ay={0.8,1,1.2,1.4}
+local BP=math.clamp(math.floor(tonumber(BR.ps.menu) or 2),1,4)
+local Fu=new("UIScale",{Scale=Ay[BP],Parent=Aj})
+local Al={style=1,size=10,ci=1}
 if type(BR.ps.cross)=="table" then
-for k in pairs(Ac) do
-if type(BR.ps.cross[k])=="number" then Ac[k]=BR.ps.cross[k] end
+for k in pairs(Al) do
+if type(BR.ps.cross[k])=="number" then Al[k]=BR.ps.cross[k] end
 end
 end
-local Ad={"Dot","Plus","Ring"}
-local Ae={Color3.new(1,1,1),Uq(255,60,60),Uq(80,255,120),Uq(60,220,255),Uq(255,120,200),Uq(255,230,70)}
-local BW=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(0,0),Visible=false,Parent=gui})
-local function AT()
-for _,c in ipairs(BW:GetChildren()) do c:Destroy() end
-BW.Visible=SET.crosshair
-local col,s,st=Ae[Ac.ci],Ac.size,Ad[Ac.style]
+local An={"Dot","Plus","Ring"}
+local Ao={Color3.new(1,1,1),Uq(255,60,60),Uq(80,255,120),Uq(60,220,255),Uq(255,120,200),Uq(255,230,70)}
+local Ba=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(0,0),Visible=false,Parent=gui})
+local function Ab()
+for _,c in ipairs(Ba:GetChildren()) do c:Destroy() end
+Ba.Visible=SET.crosshair
+local col,s,st=Ao[Al.ci],Al.size,An[Al.style]
 local function bar(w,h,x,y)
-local f=new("Frame",{BackgroundColor3=col,BorderSizePixel=0,AnchorPoint=Vector2.new(.5,.5),Position=UF(x,y),Size=UF(w,h),Parent=BW})
+local f=new("Frame",{BackgroundColor3=col,BorderSizePixel=0,AnchorPoint=Vector2.new(.5,.5),Position=UF(x,y),Size=UF(w,h),Parent=Ba})
 new("UIStroke",{Color=Color3.new(0,0,0),Thickness=1,Transparency=0.3,Parent=f})
 return f
 end
 if st=="Dot" then
-H(bar(math.max(3,s/2),math.max(3,s/2),0,0),20)
+E(bar(math.max(3,s/2),math.max(3,s/2),0,0),20)
 elseif st=="Plus" then
 local gap=3
 bar(s,2,-(gap+s/2),0)
@@ -1464,27 +1537,27 @@ bar(s,2,gap+s/2,0)
 bar(2,s,0,-(gap+s/2))
 bar(2,s,0,gap+s/2)
 else
-local GW=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UF(0,0),Size=UF(s*2,s*2),Parent=BW})
-H(GW,100)
-new("UIStroke",{Color=col,Thickness=2,Parent=GW})
+local Gj=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UF(0,0),Size=UF(s*2,s*2),Parent=Ba})
+E(Gj,100)
+new("UIStroke",{Color=col,Thickness=2,Parent=Gj})
 end
 end
-AT()
-local function Bb()
-local Bg=K.Character and K.Character:FindFirstChild("Head")
-if not Bg or not Bg:IsA("BasePart") then return end
+Ab()
+local function BD()
+local Bn=I.Character and I.Character:FindFirstChild("Head")
+if not Bn or not Bn:IsA("BasePart") then return end
 local on=SET.headless
-local Fw={Bg}
-for _,d in ipairs(Bg:GetChildren()) do
-if d:IsA("Decal") then table.insert(Fw,d) end
+local GH={Bn}
+for _,d in ipairs(Bn:GetChildren()) do
+if d:IsA("Decal") then table.insert(GH,d) end
 end
-for _,o in ipairs(Fw) do
-local CO=o:GetAttribute("FluxHeadTr")
+for _,o in ipairs(GH) do
+local Ca=o:GetAttribute("FluxHeadTr")
 if on then
-if CO==nil then o:SetAttribute("FluxHeadTr",o.Transparency) end
+if Ca==nil then o:SetAttribute("FluxHeadTr",o.Transparency) end
 o.Transparency=1
-elseif CO~=nil then
-o.Transparency=CO
+elseif Ca~=nil then
+o.Transparency=Ca
 o:SetAttribute("FluxHeadTr",nil)
 end
 end
@@ -1492,284 +1565,284 @@ end
 task.spawn(function()
 while true do
 task.wait(0.2)
-pcall(Bb)
+pcall(BD)
 end
 end)
-local Bh,ES={},0
-AG.Stepped:Connect(function()
+local Bo,Eb={},0
+AF.Stepped:Connect(function()
 if not SET.antiFling then return end
 local now=os.clock()
-if now - ES>1 then
-ES=now
-table.clear(Bh)
-for _,pl in ipairs(Bj:GetPlayers()) do
-if pl~=K and pl.Character then
+if now - Eb>1 then
+Eb=now
+table.clear(Bo)
+for _,pl in ipairs(BZ:GetPlayers()) do
+if pl~=I and pl.Character then
 for _,p in ipairs(pl.Character:GetDescendants()) do
-if p:IsA("BasePart") then table.insert(Bh,p) end
+if p:IsA("BasePart") then table.insert(Bo,p) end
 end
 end
 end
 end
-for _,p in ipairs(Bh) do
+for _,p in ipairs(Bo) do
 if p.Parent and p.CanCollide then p.CanCollide=false end
 end
 end)
-AG.Heartbeat:Connect(function()
+AF.Heartbeat:Connect(function()
 if not SET.antiFling then return end
-local AA=K.Character and K.Character:FindFirstChild("HumanoidRootPart")
-if not AA then return end
-local v=AA.AssemblyLinearVelocity
-if Vector3.new(v.X,0,v.Z).Magnitude>140 or AA.AssemblyAngularVelocity.Magnitude>60 then
-AA.AssemblyLinearVelocity=Vector3.new(0,math.clamp(v.Y,-120,60),0)
-AA.AssemblyAngularVelocity=Vector3.zero
+local AE=I.Character and I.Character:FindFirstChild("HumanoidRootPart")
+if not AE then return end
+local v=AE.AssemblyLinearVelocity
+if Vector3.new(v.X,0,v.Z).Magnitude>140 or AE.AssemblyAngularVelocity.Magnitude>60 then
+AE.AssemblyLinearVelocity=Vector3.new(0,math.clamp(v.Y,-120,60),0)
+AE.AssemblyAngularVelocity=Vector3.zero
 end
 end)
-local Bi={}
-local BI,BX,BA={10,20,30,60,0},math.clamp(math.floor(tonumber(BR.ps.shot) or 2),1,5),0
-local BJ=new("ScreenGui",{Name="FluxRestore",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=100,Enabled=false,Parent=AM})
-local BK=new("TextButton",{Text="",BackgroundColor3=Color3.new(1,1,1),Font=Dr,TextSize=12,TextColor3=Color3.new(1,1,1),BackgroundTransparency=0.7,BorderSizePixel=0,Size=UF(34,34),Position=UD(1,-34,1,-34),Parent=BJ})
-H(BK,14)
-local function AY(on)
+local Bp={}
+local BQ,Bb,BI={10,20,30,60,0},math.clamp(math.floor(tonumber(BR.ps.shot) or 2),1,5),0
+local BS=new("ScreenGui",{Name="FluxRestore",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=100,Enabled=false,Parent=AS})
+local BT=new("TextButton",{Text="",BackgroundColor3=Color3.new(1,1,1),Font=Df,TextSize=12,TextColor3=Color3.new(1,1,1),BackgroundTransparency=0.7,BorderSizePixel=0,Size=UF(34,34),Position=UD(1,-34,1,-34),Parent=BS})
+E(BT,14)
+local function Ag(on)
 SET.screenshot=on
 if on then
 gui.Enabled=false
-if AM~=game:GetService("CoreGui") then      -- never touch Roblox's own UI
-for _,g in ipairs(AM:GetChildren()) do
-if g:IsA("ScreenGui") and g~=gui and g~=BJ and g.Enabled then
-Bi[g]=true
+if AS~=game:GetService("CoreGui") then      -- never touch Roblox's own UI
+for _,g in ipairs(AS:GetChildren()) do
+if g:IsA("ScreenGui") and g~=gui and g~=BS and g.Enabled then
+Bp[g]=true
 g.Enabled=false
 end
 end
 end
-BJ.Enabled=true
-BA+=1
-local my,GX=BA,BI[BX]
-BK.Text=""
-if GX>0 then
+BS.Enabled=true
+BI+=1
+local my,Gk=BI,BQ[Bb]
+BT.Text=""
+if Gk>0 then
 task.spawn(function()
-for sec=GX,1,-1 do
-if BA~=my or not SET.screenshot then return end
-BK.Text=tostring(sec)
+for sec=Gk,1,-1 do
+if BI~=my or not SET.screenshot then return end
+BT.Text=tostring(sec)
 task.wait(1)
 end
-if BA==my and SET.screenshot then AY(false) end
+if BI==my and SET.screenshot then Ag(false) end
 end)
 end
 else
-BA+=1
-for g in pairs(Bi) do
+BI+=1
+for g in pairs(Bp) do
 if g.Parent then g.Enabled=true end
-Bi[g]=nil
+Bp[g]=nil
 end
 gui.Enabled=true
-BJ.Enabled=false
+BS.Enabled=false
 if W.toggles and W.toggles.screenshot then W.toggles.screenshot.set(false) end
 end
 end
-BK.MouseButton1Click:Connect(function() AY(false) end)
+BT.MouseButton1Click:Connect(function() Ag(false) end)
 UIS.InputBegan:Connect(function(i)
-if i.KeyCode==Enum.KeyCode.RightControl and SET.screenshot and not UIS:GetFocusedTextBox() then AY(false) end
+if i.KeyCode==Enum.KeyCode.RightControl and SET.screenshot and not UIS:GetFocusedTextBox() then Ag(false) end
 end)
-AN=new("Frame",{Visible=false,BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(0,0,0,46),Size=UD(1,0,1,-46),Parent=Aa})
-local GH=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,44),Parent=AN})
-ER=btn(GH,"< Back",{Size=UF(74,30),Position=UF(12,7)})
-I(GH,"SETTINGS",{Position=UF(98,0),Size=UD(1,-110,1,0),TextSize=16})
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=GH})
-local T=new("ScrollingFrame",{
+AN=new("Frame",{Visible=false,BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(0,0,0,46),Size=UD(1,0,1,-46),Parent=Aj})
+local GT=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,44),Parent=AN})
+Ea=btn(GT,"< Back",{Size=UF(74,30),Position=UF(12,7)})
+K(GT,"SETTINGS",{Position=UF(98,0),Size=UD(1,-110,1,0),TextSize=16})
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=GT})
+local U=new("ScrollingFrame",{
 BackgroundTransparency=1,BorderSizePixel=0,Position=UF(0,45),Size=UD(1,0,1,-45),
 ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,
 ScrollingDirection=Enum.ScrollingDirection.Y,Parent=AN,
 })
-new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=T})
-new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=T})
-local function CH(Ah,y,AU,lo,hi,get,set,fmt,DM)
-local FK=new("Frame",{BackgroundTransparency=1,Position=UF(12,y),Size=UD(1,-24,0,30),Parent=Ah})
-I(FK,AU,{Size=UD(.3,0,1,0),TextSize=12})
-local val=I(FK,"",{Position=UD(.3,0,0,0),Size=UD(.16,0,1,0),Color=C.dim,TextSize=11})
-local tw=DM and .38 or .52
-local At=new("Frame",{BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(.48,0,.5,-3),Size=UD(tw,0,0,6),Parent=FK})
-H(At,3)
-local GY=new("Frame",{BackgroundColor3=Be,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=At})
-H(GY,3)
-local Ds=new("Frame",{AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(14,14),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=At})
-H(Ds,7)
-local hit=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(.48,0,0,0),Size=UD(tw,0,1,0),Parent=FK})
-local function BO()
+new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=U})
+new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=U})
+local function Bq(Aq,y,AZ,lo,hi,get,set,fmt,DX)
+local FT=new("Frame",{BackgroundTransparency=1,Position=UF(12,y),Size=UD(1,-24,0,30),Parent=Aq})
+K(FT,AZ,{Size=UD(.3,0,1,0),TextSize=12})
+local val=K(FT,"",{Position=UD(.3,0,0,0),Size=UD(.16,0,1,0),Color=C.dim,TextSize=11})
+local tw=DX and .38 or .52
+local BC=new("Frame",{BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(.48,0,.5,-3),Size=UD(tw,0,0,6),Parent=FT})
+E(BC,3)
+local Gl=new("Frame",{BackgroundColor3=Bj,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=BC})
+E(Gl,3)
+local ED=new("Frame",{AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(14,14),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=BC})
+E(ED,7)
+local hit=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(.48,0,0,0),Size=UD(tw,0,1,0),Parent=FT})
+local function BX()
 local v=get()
 local f=math.clamp((v - lo)/(hi - lo),0,1)
-GY.Size=UD(f,0,1,0)
-Ds.Position=UD(f,0,.5,0)
+Gl.Size=UD(f,0,1,0)
+ED.Position=UD(f,0,.5,0)
 val.Text=fmt and fmt(v) or string.format("%.2f",v)
 end
-BN(hit,function(pos)
-local f=math.clamp((pos.X - At.AbsolutePosition.X)/math.max(At.AbsoluteSize.X,1),0,1)
+BW(hit,function(pos)
+local f=math.clamp((pos.X - BC.AbsolutePosition.X)/math.max(BC.AbsoluteSize.X,1),0,1)
 set(lo+(hi - lo)*f)
-BO()
-end,T)
-if DM then
-local rb=btn(FK,"G",{Size=UF(24,22),Position=UD(1,-24,.5,-11),TextSize=11})
+BX()
+end,U)
+if DX then
+local rb=btn(FT,"G",{Size=UF(24,22),Position=UD(1,-24,.5,-11),TextSize=11})
 rb.MouseButton1Click:Connect(function()
-DM()
-BO()
+DX()
+BX()
 end)
 end
-BO()
-return BO
+BX()
+return BX
 end
-local DN={"FFFFFF","FFD6E8","FFC49A","FFE9A8","C9F7C9","BFF0E4","BFD9FF","C8B8FF","E6B8FF","8FA8FF","6F6FA8","3A3A52"}
-local function Dk(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,320),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
+local DY={"FFFFFF","FFD6E8","FFC49A","FFE9A8","C9F7C9","BFF0E4","BFD9FF","C8B8FF","E6B8FF","8FA8FF","6F6FA8","3A3A52"}
+local function Du(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,320),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
 local hex,P
-local CT={}
-local function BL()
-if SET.shader then pcall(Au) end
+local Ch={}
+local function BU()
+if SET.shader then pcall(AR) end
 end
-local function Bv(p)
-Dh(p)
-for _,rr in ipairs(CT) do rr() end
+local function CF(p)
+CY(p)
+for _,rr in ipairs(Ch) do rr() end
 hex.Text="#" .. M.tint:ToHex():upper()
 if not SET.shader and p.n~="Natural" then
 SET.shader=true
 W.toggles.shader.set(true)
-AF()
+AA()
 end
-BL()
+BU()
 J.Text="Shader: " .. p.n
 end
-local function Bg(y,CZ)
-I(P,CZ,{Position=UF(12,y),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+local function Bn(y,CM)
+K(P,CM,{Position=UF(12,y),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
 end
-local CI,ET,EU={},{310,322,258,230},{}
-local function GZ(i)
-for k,g in ipairs(CI) do g.Visible=(k==i) end
-for k,tb in ipairs(EU) do tb.TextColor3=(k==i) and C.text or C.dim end
-r.Size=UD(1,0,0,50+ET[i])
+local CT,Ec,Ed={},{310,322,258,230},{}
+local function Gm(i)
+for k,g in ipairs(CT) do g.Visible=(k==i) end
+for k,tb in ipairs(Ed) do tb.TextColor3=(k==i) and C.text or C.dim end
+r.Size=UD(1,0,0,50+Ec[i])
 end
 for i,nm in ipairs({"Style","Colour","Effects","Light"}) do
 local tb=btn(r,nm,{Size=UD(.25,-8,0,30),Position=UD((i - 1)*.25,6,0,8),TextSize=12})
-EU[i]=tb
-CI[i]=new("Frame",{BackgroundTransparency=1,Position=UF(0,46),Size=UD(1,0,0,ET[i]),Visible=false,Parent=r})
-tb.MouseButton1Click:Connect(function() GZ(i) end)
+Ed[i]=tb
+CT[i]=new("Frame",{BackgroundTransparency=1,Position=UF(0,46),Size=UD(1,0,0,Ec[i]),Visible=false,Parent=r})
+tb.MouseButton1Click:Connect(function() Gm(i) end)
 end
 local pct=function(v) return string.format("%d%%",math.floor(v*100+0.5)) end
-local function CQ(y,AU,lo,hi,key,fmt)
-table.insert(CT,CH(P,y,AU,lo,hi,function() return M[key] end,function(v)
+local function Cc(y,AZ,lo,hi,key,fmt)
+table.insert(Ch,Bq(P,y,AZ,lo,hi,function() return M[key] end,function(v)
 M[key]=v
-BL()
+BU()
 end,fmt))
 end
-local function En(y,AU,lo,hi,key,fmt)       -- "G" button=back to the game's own value
-table.insert(CT,CH(P,y,AU,lo,hi,function() return FH(key) end,function(v)
+local function Ex(y,AZ,lo,hi,key,fmt)       -- "G" button=back to the game's own value
+table.insert(Ch,Bq(P,y,AZ,lo,hi,function() return FQ(key) end,function(v)
 M[key]=v
-BL()
+BU()
 end,function(v)
 if M[key]==nil then return "Game" end
 return fmt and fmt(v) or string.format("%.2f",v)
 end,function()
 M[key]=nil
-BL()
+BU()
 end))
 end
-local function Dl(y,V,GI)
+local function Dv(y,AC,GU)
 local f=new("Frame",{BackgroundTransparency=1,Position=UF(12,y),Size=UD(1,-24,0,54),Parent=P})
 new("UIGridLayout",{CellSize=UF(24,24),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=f})
-for i,hx in ipairs(V) do
+for i,hx in ipairs(AC) do
 local s=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.fromHex(hx),BorderSizePixel=0,LayoutOrder=i,Parent=f})
-H(s,5) N(s)
-s.MouseButton1Click:Connect(function() GI(hx) end)
+E(s,5) O(s)
+s.MouseButton1Click:Connect(function() GU(hx) end)
 end
 end
-P=CI[1]
-Bg(2,"PRESETS")
+P=CT[1]
+Bn(2,"PRESETS")
 local pg=new("Frame",{BackgroundTransparency=1,Position=UF(12,22),Size=UD(1,-24,0,154),Parent=P})
 new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=pg})
-for i,p in ipairs(BS) do
+for i,p in ipairs(Aw) do
 local b=btn(pg,p.n,{LayoutOrder=i,TextSize=11})
 new("Frame",{BackgroundColor3=p.tint,BorderSizePixel=0,Position=UD(0,4,1,-5),Size=UD(1,-8,0,3),Parent=b})
-b.MouseButton1Click:Connect(function() Bv(p) end)
+b.MouseButton1Click:Connect(function() CF(p) end)
 end
-Bg(184,"TINT COLOUR")
-Dl(204,DN,function(hx)
+Bn(184,"TINT COLOUR")
+Dv(204,DY,function(hx)
 M.tint=Color3.fromHex(hx)
 hex.Text="#" .. hx
-BL()
+BU()
 end)
-hex=new("TextBox",{Text="#" .. M.tint:ToHex():upper(),PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=Dr,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,264),Size=UD(.5,-18,0,28),Parent=P})
-H(hex,5) N(hex)
+hex=new("TextBox",{Text="#" .. M.tint:ToHex():upper(),PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=Df,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,264),Size=UD(.5,-18,0,28),Parent=P})
+E(hex,5) O(hex)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=hex})
 hex.FocusLost:Connect(function()
 local t=hex.Text:gsub("#",""):gsub("%s","")
 local ok,c=pcall(Color3.fromHex,t)
 if ok and #t==6 then
 M.tint=c
-BL()
+BU()
 end
 hex.Text="#" .. M.tint:ToHex():upper()
 end)
-local G_=btn(P,"Reset all",{Size=UD(.5,-18,0,28),Position=UD(.5,6,0,264)})
-G_.MouseButton1Click:Connect(function() Bv(BS[1]) end)
-P=CI[2]
-Bg(2,"GRADING")
-CQ(22,"Intensity",0,1,"k",pct)
-CQ(54,"Brightness",-0.3,0.3,"brightness")
-CQ(86,"Contrast",-0.5,0.6,"contrast")
-CQ(118,"Saturation",-1,1,"saturation")
-CQ(150,"Warmth",-1,1,"warm")
-Bg(192,"ROOM LIGHT  (colours the whole place)")
-Dl(212,{"9B4DFF","FF4DB8","4D79FF","3DDCFF","4DFF88","FFD84D","FF6A3D","FF3D3D","B07CFF","6B2BD9","1E1E3A","FFFFFF"},function(hx)
+local Gn=btn(P,"Reset all",{Size=UD(.5,-18,0,28),Position=UD(.5,6,0,264)})
+Gn.MouseButton1Click:Connect(function() CF(Aw[1]) end)
+P=CT[2]
+Bn(2,"GRADING")
+Cc(22,"Intensity",0,1,"k",pct)
+Cc(54,"Brightness",-0.3,0.3,"brightness")
+Cc(86,"Contrast",-0.5,0.6,"contrast")
+Cc(118,"Saturation",-1,1,"saturation")
+Cc(150,"Warmth",-1,1,"warm")
+Bn(192,"ROOM LIGHT  (colours the whole place)")
+Dv(212,{"9B4DFF","FF4DB8","4D79FF","3DDCFF","4DFF88","FFD84D","FF6A3D","FF3D3D","B07CFF","6B2BD9","1E1E3A","FFFFFF"},function(hx)
 M.mood=Color3.fromHex(hx)
 if M.moodK<0.05 then M.moodK=0.5 end
-for _,rr in ipairs(CT) do rr() end
-BL()
+for _,rr in ipairs(Ch) do rr() end
+BU()
 end)
-CQ(274,"Room strength",0,1,"moodK",pct)
-P=CI[3]
-Bg(2,"GLOW")
-CQ(22,"Bloom",0,1,"bloom",pct)
-CQ(54,"Sun rays",0,1,"sun",pct)
-Bg(96,"LENS")
-CQ(116,"Depth blur",0,1,"dof",pct)
-CQ(148,"Focus distance",10,300,"focus",function(v) return tostring(math.floor(v+0.5)) end)
-CQ(180,"Soft blur",0,1,"blur",pct)
-CQ(212,"Vignette",0,1,"vig",pct)
-P=CI[4]
-Bg(2,"GAME LIGHTING   (G = the game's own value)")
-En(22,"Exposure",-1.5,1.5,"exposure")
-En(54,"Light strength",0,6,"light")
-En(86,"Time of day",0,24,"time",function(v) return string.format("%02d:%02d",math.floor(v),math.floor((v%1)*60)) end)
-En(118,"Reflections",0,1,"refl")
-En(150,"Environment light",0,1,"diffuse")
-En(182,"Shadow softness",0,1,"shadow")
-GZ(1)
+Cc(274,"Room strength",0,1,"moodK",pct)
+P=CT[3]
+Bn(2,"GLOW")
+Cc(22,"Bloom",0,1,"bloom",pct)
+Cc(54,"Sun rays",0,1,"sun",pct)
+Bn(96,"LENS")
+Cc(116,"Depth blur",0,1,"dof",pct)
+Cc(148,"Focus distance",10,300,"focus",function(v) return tostring(math.floor(v+0.5)) end)
+Cc(180,"Soft blur",0,1,"blur",pct)
+Cc(212,"Vignette",0,1,"vig",pct)
+P=CT[4]
+Bn(2,"GAME LIGHTING   (G = the game's own value)")
+Ex(22,"Exposure",-1.5,1.5,"exposure")
+Ex(54,"Light strength",0,6,"light")
+Ex(86,"Time of day",0,24,"time",function(v) return string.format("%02d:%02d",math.floor(v),math.floor((v%1)*60)) end)
+Ex(118,"Reflections",0,1,"refl")
+Ex(150,"Environment light",0,1,"diffuse")
+Ex(182,"Shadow softness",0,1,"shadow")
+Gm(1)
 end
-local function Co(O,Bs)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,Bs,{Position=UF(12,0),Size=UD(.5,-12,1,0),TextSize=13})
+local function DC(Q,CA)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,CA,{Position=UF(12,0),Size=UD(.5,-12,1,0),TextSize=13})
 return r
 end
-local function FL(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-CH(r,9,"Field of view",60,110,function() return BV end,function(v) BV=math.floor(v+0.5) end,function(v) return tostring(math.floor(v+0.5)) end)
+local function FU(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+Bq(r,9,"Field of view",60,110,function() return Ap end,function(v) Ap=math.floor(v+0.5) end,function(v) return tostring(math.floor(v+0.5)) end)
 end
-local function Cx(O)
-local r=Co(O,"Menu size")
-local b=btn(r,math.floor(Aq[BH]*100+0.5) .. "%",{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
+local function DJ(Q)
+local r=DC(Q,"Menu size")
+local b=btn(r,math.floor(Ay[BP]*100+0.5) .. "%",{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
 b.MouseButton1Click:Connect(function()
-BH=BH%#Aq+1
-Fk.Scale=Aq[BH]
-b.Text=math.floor(Aq[BH]*100+0.5) .. "%"
+BP=BP%#Ay+1
+Fu.Scale=Ay[BP]
+b.Text=math.floor(Ay[BP]*100+0.5) .. "%"
 end)
 end
-local function Dm(O)
-local r=Co(O,"Server")
+local function Dw(Q)
+local r=DC(Q,"Server")
 local rj=btn(r,"Rejoin",{Size=UD(.25,-10,0,30),Position=UD(.5,6,.5,-15),TextSize=12})
 rj.MouseButton1Click:Connect(function()
 J.Text="Rejoining..."
-local ok=pcall(function() game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId,game.JobId,K) end)
-if not ok then pcall(function() game:GetService("TeleportService"):Teleport(game.PlaceId,K) end) end
+local ok=pcall(function() game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId,game.JobId,I) end)
+if not ok then pcall(function() game:GetService("TeleportService"):Teleport(game.PlaceId,I) end) end
 end)
 local cp=btn(r,"Copy ID",{Size=UD(.25,-10,0,30),Position=UD(.75,2,.5,-15),TextSize=12})
 cp.MouseButton1Click:Connect(function()
@@ -1781,38 +1854,38 @@ J.Text="Your executor has no setclipboard"
 end
 end)
 end
-local function Cp(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,88),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-CH(r,6,"Size",4,30,function() return Ac.size end,function(v)
-Ac.size=math.floor(v+0.5)
-AT()
+local function DD(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,88),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+Bq(r,6,"Size",4,30,function() return Al.size end,function(v)
+Al.size=math.floor(v+0.5)
+Ab()
 end,function(v) return tostring(math.floor(v+0.5)) end)
-local sb=btn(r,"Style: " .. Ad[Ac.style],{Size=UD(.5,-18,0,30),Position=UF(12,48),TextSize=12})
+local sb=btn(r,"Style: " .. An[Al.style],{Size=UD(.5,-18,0,30),Position=UF(12,48),TextSize=12})
 sb.MouseButton1Click:Connect(function()
-Ac.style=Ac.style%#Ad+1
-sb.Text="Style: " .. Ad[Ac.style]
-AT()
+Al.style=Al.style%#An+1
+sb.Text="Style: " .. An[Al.style]
+Ab()
 end)
-local cb=btn(r,"Colour",{Size=UD(.5,-18,0,30),Position=UD(.5,6,0,48),TextSize=12,bg=Ae[Ac.ci]})
+local cb=btn(r,"Colour",{Size=UD(.5,-18,0,30),Position=UD(.5,6,0,48),TextSize=12,bg=Ao[Al.ci]})
 cb.TextColor3=Color3.new(0,0,0)
 cb.MouseButton1Click:Connect(function()
-Ac.ci=Ac.ci%#Ae+1
-cb.BackgroundColor3=Ae[Ac.ci]
-AT()
+Al.ci=Al.ci%#Ao+1
+cb.BackgroundColor3=Ao[Al.ci]
+Ab()
 end)
 end
-local AW={shader=Dk,fov=FL,menuSize=Cx,server=Dm,crosshair=Cp}
-function AW.shotTime(O)
-local r=Co(O,"Auto return after")
-local function txt() return BI[BX]==0 and "Manual" or (BI[BX] .. "s") end
+local AW={shader=Du,fov=FU,menuSize=DJ,server=Dw,crosshair=DD}
+function AW.shotTime(Q)
+local r=DC(Q,"Auto return after")
+local function txt() return BQ[Bb]==0 and "Manual" or (BQ[Bb] .. "s") end
 local b=btn(r,txt(),{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
 b.MouseButton1Click:Connect(function()
-BX=BX%#BI+1
+Bb=Bb%#BQ+1
 b.Text=txt()
 end)
 end
-local CJ="FluxscopeLooks.json"
+local CU="FluxscopeLooks.json"
 local function enc(v)
 if typeof(v)=="Color3" then return {__c={v.R,v.G,v.B}} end
 if type(v)=="table" then local o={} for k,x in pairs(v) do o[k]=enc(x) end return o end
@@ -1826,11 +1899,11 @@ end
 return v
 end
 function MM.persist()
-pcall(function() if writefile then writefile(CJ,AE:JSONEncode(enc(AI))) end end)
+pcall(function() if writefile then writefile(CU,V:JSONEncode(enc(N))) end end)
 end
 pcall(function()
-if isfile and readfile and isfile(CJ) then
-for k,v in pairs(dec(AE:JSONDecode(readfile(CJ)))) do AI[k]=v end
+if isfile and readfile and isfile(CU) then
+for k,v in pairs(dec(V:JSONDecode(readfile(CU)))) do N[k]=v end
 end
 end)
 BR.themes={
@@ -1847,47 +1920,47 @@ BR.themes={
 {"Cyber",Uq(4,6,14),Uq(10,14,30),Uq(16,24,48),Uq(0,160,190),Uq(140,210,225),Uq(0,235,255)},
 {"Lime",Uq(6,16,4),Uq(12,30,8),Uq(20,46,12),Uq(90,170,40),Uq(190,225,150),Uq(130,255,60)},
 }
-function BR.applyTheme(AU)
+function BR.applyTheme(AZ)
 local p
-for _,t in ipairs(BR.themes) do if t[1]==AU then p=t end end
+for _,t in ipairs(BR.themes) do if t[1]==AZ then p=t end end
 if not p then return end
 local old={C.bg,C.panel,C.field,C.stroke,C.dim}
-local function GJ(c)
+local function GV(c)
 for i=1,5 do if c==old[i] then return p[i+1] end end
 end
 for _,d in ipairs(gui:GetDescendants()) do
 pcall(function()
 if d:IsA("GuiObject") then
-local n=GJ(d.BackgroundColor3)
+local n=GV(d.BackgroundColor3)
 if n then d.BackgroundColor3=n end
 if d:IsA("TextLabel") or d:IsA("TextButton") or d:IsA("TextBox") then
-local t=GJ(d.TextColor3)
+local t=GV(d.TextColor3)
 if t then d.TextColor3=t end
 end
 elseif d:IsA("UIStroke") then
-local n=GJ(d.Color)
+local n=GV(d.Color)
 if n then d.Color=n end
 end
 end)
 end
 C.bg,C.panel,C.field,C.stroke,C.dim=p[2],p[3],p[4],p[5],p[6]
-SET.theme=AU
-AF()
+SET.theme=AZ
+AA()
 end
-function BR.drag(Fx,GK)      -- only moves while "Move Menu & Button" is on
-local EV,CO
-GK.InputBegan:Connect(function(i)
+function BR.drag(Dx,GW)      -- only moves while "Move Menu & Button" is on
+local Ee,Ca
+GW.InputBegan:Connect(function(i)
 if SET.moveUi and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
-EV,CO=i.Position,Fx.Position
+Ee,Ca=i.Position,Dx.Position
 BR.moved=false
-i.Changed:Connect(function() if i.UserInputState==Enum.UserInputState.End then EV=nil end end)
+i.Changed:Connect(function() if i.UserInputState==Enum.UserInputState.End then Ee=nil end end)
 end
 end)
 UIS.InputChanged:Connect(function(i)
-if EV and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
-local d=i.Position - EV
+if Ee and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
+local d=i.Position - Ee
 if d.Magnitude>6 then BR.moved=true end
-Fx.Position=UD(CO.X.Scale,CO.X.Offset+d.X,CO.Y.Scale,CO.Y.Offset+d.Y)
+Dx.Position=UD(Ca.X.Scale,Ca.X.Offset+d.X,Ca.Y.Scale,Ca.Y.Offset+d.Y)
 end
 end)
 end
@@ -1907,10 +1980,10 @@ end
 BR.flying,BR.vel=false,Vector3.zero
 end
 function BR.start()
-local AQ=K.Character
-local hum=AQ and AQ:FindFirstChildOfClass("Humanoid")
-local AA=AQ and AQ:FindFirstChild("HumanoidRootPart")
-if BR.flying or not hum or not AA or hum.Health<=0 then return end
+local AV=I.Character
+local hum=AV and AV:FindFirstChildOfClass("Humanoid")
+local AE=AV and AV:FindFirstChild("HumanoidRootPart")
+if BR.flying or not hum or not AE or hum.Health<=0 then return end
 BR.flying,BR.hum,BR.auto,BR.states=true,hum,hum.AutoRotate,{}
 hum.AutoRotate=false
 local S=Enum.HumanoidStateType
@@ -1919,40 +1992,40 @@ BR.states[st]=hum:GetStateEnabled(st)
 hum:SetStateEnabled(st,false)
 end
 hum:ChangeState(S.Physics)
-local att=new("Attachment",{Name="FluxBroomAtt",Parent=AA})
-local lv=new("LinearVelocity",{Name="FluxBroomLV",Attachment0=att,RelativeTo=Enum.ActuatorRelativeTo.World,VelocityConstraintMode=Enum.VelocityConstraintMode.Vector,ForceLimitsEnabled=true,ForceLimitMode=Enum.ForceLimitMode.Magnitude,MaxForce=AA.AssemblyMass*workspace.Gravity*35,VectorVelocity=Vector3.zero,Parent=AA})
-local ao=new("AlignOrientation",{Name="FluxBroomAO",Mode=Enum.OrientationAlignmentMode.OneAttachment,Attachment0=att,AlignType=Enum.AlignType.AllAxes,RigidityEnabled=false,MaxTorque=1e9,Responsiveness=20,CFrame=AA.CFrame.Rotation,Parent=AA})
+local att=new("Attachment",{Name="FluxBroomAtt",Parent=AE})
+local lv=new("LinearVelocity",{Name="FluxBroomLV",Attachment0=att,RelativeTo=Enum.ActuatorRelativeTo.World,VelocityConstraintMode=Enum.VelocityConstraintMode.Vector,ForceLimitsEnabled=true,ForceLimitMode=Enum.ForceLimitMode.Magnitude,MaxForce=AE.AssemblyMass*workspace.Gravity*35,VectorVelocity=Vector3.zero,Parent=AE})
+local ao=new("AlignOrientation",{Name="FluxBroomAO",Mode=Enum.OrientationAlignmentMode.OneAttachment,Attachment0=att,AlignType=Enum.AlignType.AllAxes,RigidityEnabled=false,MaxTorque=1e9,Responsiveness=20,CFrame=AE.CFrame.Rotation,Parent=AE})
 BR.att,BR.lv,BR.ao=att,lv,ao
-BR.step=AG.Heartbeat:Connect(function(dt)
+BR.step=AF.Heartbeat:Connect(function(dt)
 local cam=workspace.CurrentCamera
-if not cam or not AA.Parent or not lv.Parent or not ao.Parent or hum.Health<=0 then BR.stop() return end
-lv.MaxForce=AA.AssemblyMass*workspace.Gravity*35
-local FM,cf,B_=SET.broomSpeed,cam.CFrame,Vector3.zero
+if not cam or not AE.Parent or not lv.Parent or not ao.Parent or hum.Health<=0 then BR.stop() return end
+lv.MaxForce=AE.AssemblyMass*workspace.Gravity*35
+local FV,cf,Be=SET.broomSpeed,cam.CFrame,Vector3.zero
 if not UIS:GetFocusedTextBox() then
-if UIS:IsKeyDown(Enum.KeyCode.W) then B_+=cf.LookVector end
-if UIS:IsKeyDown(Enum.KeyCode.S) then B_=B_ - cf.LookVector end
-if UIS:IsKeyDown(Enum.KeyCode.D) then B_+=cf.RightVector end
-if UIS:IsKeyDown(Enum.KeyCode.A) then B_=B_ - cf.RightVector end
-if B_.Magnitude==0 and hum.MoveDirection.Magnitude>0 then
+if UIS:IsKeyDown(Enum.KeyCode.W) then Be+=cf.LookVector end
+if UIS:IsKeyDown(Enum.KeyCode.S) then Be=Be - cf.LookVector end
+if UIS:IsKeyDown(Enum.KeyCode.D) then Be+=cf.RightVector end
+if UIS:IsKeyDown(Enum.KeyCode.A) then Be=Be - cf.RightVector end
+if Be.Magnitude==0 and hum.MoveDirection.Magnitude>0 then
 local ff=Vector3.new(cf.LookVector.X,0,cf.LookVector.Z)
 local fr=Vector3.new(cf.RightVector.X,0,cf.RightVector.Z)
 if ff.Magnitude>0.01 and fr.Magnitude>0.01 then
-B_=cf.LookVector*hum.MoveDirection:Dot(ff.Unit)+cf.RightVector*hum.MoveDirection:Dot(fr.Unit)
+Be=cf.LookVector*hum.MoveDirection:Dot(ff.Unit)+cf.RightVector*hum.MoveDirection:Dot(fr.Unit)
 else
-B_=hum.MoveDirection
+Be=hum.MoveDirection
 end
 end
 end
-local DO=B_.Magnitude>0 and B_.Unit*FM or Vector3.zero
+local DZ=Be.Magnitude>0 and Be.Unit*FV or Vector3.zero
 if not UIS:GetFocusedTextBox() then
-if UIS:IsKeyDown(Enum.KeyCode.Space) then DO+=Vector3.yAxis*FM*0.7 end
-if UIS:IsKeyDown(Enum.KeyCode.LeftShift) then DO=DO - Vector3.yAxis*FM*0.7 end
+if UIS:IsKeyDown(Enum.KeyCode.Space) then DZ+=Vector3.yAxis*FV*0.7 end
+if UIS:IsKeyDown(Enum.KeyCode.LeftShift) then DZ=DZ - Vector3.yAxis*FV*0.7 end
 end
-BR.vel=BR.vel:Lerp(DO,1 - math.exp(-10*dt))
+BR.vel=BR.vel:Lerp(DZ,1 - math.exp(-10*dt))
 lv.VectorVelocity=BR.vel
-local Ga=cf.LookVector
-local Gb=Vector3.new(Ga.X,0,Ga.Z)
-if Gb.Magnitude>0.01 then ao.CFrame=CFrame.lookAt(Vector3.zero,Gb.Unit) end
+local Go=cf.LookVector
+local Gp=Vector3.new(Go.X,0,Go.Z)
+if Gp.Magnitude>0.01 then ao.CFrame=CFrame.lookAt(Vector3.zero,Gp.Unit) end
 end)
 end
 function BR.unbind()
@@ -1960,14 +2033,14 @@ for _,c in ipairs(BR.tc) do c:Disconnect() end
 BR.tc,BR.tool={},nil
 BR.stop()
 end
-function BR.bind(U)
-if BR.tool==U then return end
+function BR.bind(T)
+if BR.tool==T then return end
 BR.unbind()
-BR.tool=U
-table.insert(BR.tc,U.Activated:Connect(function() if BR.flying then BR.stop() else BR.start() end end))
-table.insert(BR.tc,U.Unequipped:Connect(BR.stop))
-table.insert(BR.tc,U.AncestryChanged:Connect(function()
-if BR.tool==U and U.Parent~=K.Character then BR.unbind() end
+BR.tool=T
+table.insert(BR.tc,T.Activated:Connect(function() if BR.flying then BR.stop() else BR.start() end end))
+table.insert(BR.tc,T.Unequipped:Connect(BR.stop))
+table.insert(BR.tc,T.AncestryChanged:Connect(function()
+if BR.tool==T and T.Parent~=I.Character then BR.unbind() end
 end))
 end
 function BR.enable(on)
@@ -1975,18 +2048,18 @@ for _,c in ipairs(BR.cc) do c:Disconnect() end
 BR.cc={}
 BR.unbind()
 if not on then return end
-local function EW(c) return c:IsA("Tool") and c.Name:lower():find("broom")~=nil end
-local function Ek(AQ)
-for _,c in ipairs(AQ:GetChildren()) do if EW(c) then BR.bind(c) end end
-table.insert(BR.cc,AQ.ChildAdded:Connect(function(c) if EW(c) then BR.bind(c) end end))
+local function Ef(c) return c:IsA("Tool") and c.Name:lower():find("broom")~=nil end
+local function Eu(AV)
+for _,c in ipairs(AV:GetChildren()) do if Ef(c) then BR.bind(c) end end
+table.insert(BR.cc,AV.ChildAdded:Connect(function(c) if Ef(c) then BR.bind(c) end end))
 end
-if K.Character then Ek(K.Character) end
-table.insert(BR.cc,K.CharacterAdded:Connect(function(ch) BR.unbind() Ek(ch) end))
+if I.Character then Eu(I.Character) end
+table.insert(BR.cc,I.CharacterAdded:Connect(function(ch) BR.unbind() Eu(ch) end))
 end
-function AW.theme(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,154),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,"MENU COLOUR",{Position=UF(12,6),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+function AW.theme(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,154),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"MENU COLOUR",{Position=UF(12,6),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
 local g=new("Frame",{BackgroundTransparency=1,Position=UF(12,28),Size=UD(1,-24,0,118),Parent=r})
 new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=g})
 for i,t in ipairs(BR.themes) do
@@ -1998,23 +2071,23 @@ J.Text="Menu colour: " .. t[1]
 end)
 end
 end
-function AW.broomSpeed(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-CH(r,8,"Fly speed",10,150,function() return SET.broomSpeed end,function(v)
+function AW.broomSpeed(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+Bq(r,8,"Fly speed",10,150,function() return SET.broomSpeed end,function(v)
 SET.broomSpeed=math.floor(v+0.5)
-AF()
+AA()
 end,function(v) return tostring(math.floor(v+0.5)) end)
 end
-function AW.toys(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,"Map Toys menu",{Position=UF(12,8),Size=UD(1,-150,0,20),TextSize=14})
-I(r,"Show / hide Toys window",{Position=UF(12,29),Size=UD(1,-150,0,18),Color=C.dim,TextSize=11})
+function AW.toys(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"Map Toys menu",{Position=UF(12,8),Size=UD(1,-150,0,20),TextSize=14})
+K(r,"Show / hide Toys window",{Position=UF(12,29),Size=UD(1,-150,0,18),Color=C.dim,TextSize=11})
 local b=btn(r,"Toggle",{Size=UF(78,30),Position=UD(1,-90,.5,-15)})
 b.MouseButton1Click:Connect(function()
 local n=0
-for _,d in ipairs(AM:GetDescendants()) do
+for _,d in ipairs(AS:GetDescendants()) do
 if not d:IsDescendantOf(gui) and d.Name:lower():find("toy") then
 if d:IsA("ScreenGui") then d.Enabled=not d.Enabled n=n+1
 elseif d:IsA("Frame") or d:IsA("ScrollingFrame") then d.Visible=not d.Visible n=n+1 end
@@ -2039,9 +2112,9 @@ function BR.fontAll()
 local F=BR.F
 task.spawn(function()
 local n=0
-local Gc={K:FindFirstChild("PlayerGui"),gui}
+local Gq={I:FindFirstChild("PlayerGui"),gui}
 for i in pairs(F.orig) do BR.fontApply(i) end
-for _,r in ipairs(Gc) do
+for _,r in ipairs(Gq) do
 if r then
 if not F.hook[r] then
 F.hook[r]=true
@@ -2056,18 +2129,18 @@ end
 end
 end)
 end
-function BR.setFont(Eo)
+function BR.setFont(Ey)
 local F=BR.F
 local f
-if Eo~="" then
+if Ey~="" then
 local ok
 ok,f=pcall(function()
-if not F.obj[Eo] then
-local n=Eo:gsub("%.%w+$","")
-writefile("FluxFonts/" .. n .. ".json",AE:JSONEncode({name=n,faces={{name="Regular",weight=400,style="normal",assetId=getcustomasset("FluxFonts/" .. Eo)}}}))
-F.obj[Eo]=Font.new(getcustomasset("FluxFonts/" .. n .. ".json"))
+if not F.obj[Ey] then
+local n=Ey:gsub("%.%w+$","")
+writefile("FluxFonts/" .. n .. ".json",V:JSONEncode({name=n,faces={{name="Regular",weight=400,style="normal",assetId=getcustomasset("FluxFonts/" .. Ey)}}}))
+F.obj[Ey]=Font.new(getcustomasset("FluxFonts/" .. n .. ".json"))
 end
-return F.obj[Eo]
+return F.obj[Ey]
 end)
 if not ok or not f then return false end
 end
@@ -2089,26 +2162,26 @@ for _,n in ipairs(BR.F.list) do L[#L+1]=n end
 end
 return L
 end
-function AW.fonts(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,ClipsDescendants=true,Parent=T})
-H(r,8) N(r)
-I(r,"Custom Font (TTF / OTF)",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-local sub=I(r,SET.font=="" and "Default - put files in FluxFonts" or SET.font,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local Aw=false
-local V=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=UF(10,62),Size=UD(1,-20,0,150),ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=false,Parent=r})
-new("UIListLayout",{Padding=UDim.new(0,4),Parent=V})
+function AW.fonts(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,ClipsDescendants=true,Parent=U})
+E(r,8) O(r)
+K(r,"Custom Font (TTF / OTF)",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
+local sub=K(r,SET.font=="" and "Default - put files in FluxFonts" or SET.font,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local BE=false
+local AC=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=UF(10,62),Size=UD(1,-20,0,150),ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=false,Parent=r})
+new("UIListLayout",{Padding=UDim.new(0,4),Parent=AC})
 btn(r,"Choose",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
-Aw=not Aw
-if Aw then
-for _,c in ipairs(V:GetChildren()) do if c:IsA("TextButton") then c:Destroy() end end
+BE=not BE
+if BE then
+for _,c in ipairs(AC:GetChildren()) do if c:IsA("TextButton") then c:Destroy() end end
 local L=BR.fontList()
 if #L==1 then J.Text="No font files found in FluxFonts" end
 for _,f in ipairs(L) do
-btn(V,f=="" and "Default font" or (f:gsub("%.%w+$","")),{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
+btn(AC,f=="" and "Default font" or (f:gsub("%.%w+$","")),{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
 if BR.setFont(f) then
 SET.font=f
 sub.Text=f=="" and "Default" or f
-AF()
+AA()
 J.Text="Font applied"
 else
 J.Text="Cannot load " .. f .. " (needs getcustomasset)"
@@ -2116,32 +2189,32 @@ end
 end)
 end
 end
-V.Visible=Aw
-r.Size=UD(1,0,0,Aw and 222 or 56)
+AC.Visible=BE
+r.Size=UD(1,0,0,BE and 222 or 56)
 end)
 end
-function AW.fontSize(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-CH(r,8,"Text size",0.7,1.5,function() return SET.fontScale end,function(v)
+function AW.fontSize(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+Bq(r,8,"Text size",0.7,1.5,function() return SET.fontScale end,function(v)
 SET.fontScale=math.floor(v*20+.5)/20
-AF()
+AA()
 BR.ft=os.clock()
 task.delay(.4,function() if os.clock() - BR.ft>=.38 then BR.fontAll() end end)
 end,function(v) return string.format("%d%%",math.floor(v*100+.5)) end)
 end
-function AW.extra(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,"Texture check",{Position=UF(12,8),Size=UD(1,-190,0,20),TextSize=14})
-I(r,"Hides IDs that are not images",{Position=UF(12,29),Size=UD(1,-190,0,18),Color=C.dim,TextSize=11})
+function AW.extra(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"Texture check",{Position=UF(12,8),Size=UD(1,-190,0,20),TextSize=14})
+K(r,"Hides IDs that are not images",{Position=UF(12,29),Size=UD(1,-190,0,18),Color=C.dim,TextSize=11})
 btn(r,"Check",{Size=UF(58,30),Position=UD(1,-140,.5,-15)}).MouseButton1Click:Connect(function()
 if BR.chk then return end
 BR.chk=true
 task.spawn(function()
 local bad={}
-for i,t in ipairs(AL) do
-J.Text="Checking textures " .. i .. "/" .. #AL
+for i,t in ipairs(AP) do
+J.Text="Checking textures " .. i .. "/" .. #AP
 local ok,inf
 for _=1,2 do
 ok,inf=pcall(function() return game:GetService("MarketplaceService"):GetProductInfo(tonumber(t.id),Enum.InfoType.Asset) end)
@@ -2168,19 +2241,19 @@ local A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 local map={}
 for i=1,64 do map[A:byte(i)]=i - 1 end
 local out,n={},0
-local acc,Ep=0,0
+local acc,Ez=0,0
 for i=1,#d do
 local v=map[d:byte(i)]
 if v then
 acc=acc*64+v
-Ep=Ep+6
-if Ep>=8 then
-Ep=Ep - 8
-local p=2 ^ Ep
-local Gd=math.floor(acc/p)
-acc=acc - Gd*p
+Ez=Ez+6
+if Ez>=8 then
+Ez=Ez - 8
+local p=2 ^ Ez
+local Gr=math.floor(acc/p)
+acc=acc - Gr*p
 n=n+1
-out[n]=string.char(Gd)
+out[n]=string.char(Gr)
 end
 end
 end
@@ -2189,57 +2262,57 @@ for i=1,n,4000 do t[#t+1]=table.concat(out,"",i,math.min(i+3999,n)) end
 return table.concat(t)
 end
 function BR.skySet(key)
-local old=u:FindFirstChild("FluxSky")
+local old=AD:FindFirstChild("FluxSky")
 if old then old:Destroy() end
 if key=="" then
-for s in pairs(BR.skyHid or {}) do pcall(function() s.Parent=u end) end
+for s in pairs(BR.skyHid or {}) do pcall(function() s.Parent=AD end) end
 BR.skyHid=nil
 return true
 end
 if not (getcustomasset and writefile and readfile and isfile) then return false,"executor has no file functions" end
 pcall(makefolder,"FluxSky")
-local Cl=BR.skyBase
-pcall(function() if isfile("FluxSkyURL.txt") then Cl=readfile("FluxSkyURL.txt"):gsub("%s","") end end)
+local Bl=BR.skyBase
+pcall(function() if isfile("FluxSkyURL.txt") then Bl=readfile("FluxSkyURL.txt"):gsub("%s","") end end)
 local sk=Instance.new("Sky")
 sk.Name="FluxSky"
 sk.StarCount=0
 for _,f in ipairs({"Bk","Dn","Ft","Lf","Rt","Up"}) do
-local FN="FluxSky/" .. key .. "_" .. f:lower() .. ".jpg"
+local FW="FluxSky/" .. key .. "_" .. f:lower() .. ".jpg"
 local emb=_G.FluxSkyData and _G.FluxSkyData[key] and _G.FluxSkyData[key][f:lower()]
-if emb and not isfile(FN) then writefile(FN,BR.b64(emb)) end
-if not isfile(FN) then
-local ok,Ge=pcall(function() return game:HttpGet(Cl .. key .. "_" .. f:lower() .. ".jpg") end)
-if not ok or #Ge<1000 then sk:Destroy() return false,"missing file " .. key .. "_" .. f:lower() .. ".jpg" end
-writefile(FN,Ge)
+if emb and not isfile(FW) then writefile(FW,BR.b64(emb)) end
+if not isfile(FW) then
+local ok,Gs=pcall(function() return game:HttpGet(Bl .. key .. "_" .. f:lower() .. ".jpg") end)
+if not ok or #Gs<1000 then sk:Destroy() return false,"missing file " .. key .. "_" .. f:lower() .. ".jpg" end
+writefile(FW,Gs)
 end
-sk["Skybox" .. f]=getcustomasset(FN)
+sk["Skybox" .. f]=getcustomasset(FW)
 end
 BR.skyHid=BR.skyHid or {}
-for _,c in ipairs(u:GetChildren()) do
+for _,c in ipairs(AD:GetChildren()) do
 if c:IsA("Sky") then BR.skyHid[c]=true c.Parent=nil end
 end
-sk.Parent=u
+sk.Parent=AD
 return true
 end
-function AW.sky(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,ClipsDescendants=true,Parent=T})
-H(r,8) N(r)
-I(r,"Custom Sky",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-local sub=I(r,SET.sky=="" and "Default sky" or SET.sky,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local Aw=false
-local V=new("Frame",{BackgroundTransparency=1,Position=UF(10,62),Size=UD(1,-20,0,300),Visible=false,Parent=r})
-new("UIListLayout",{Padding=UDim.new(0,4),Parent=V})
+function AW.sky(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,ClipsDescendants=true,Parent=U})
+E(r,8) O(r)
+K(r,"Custom Sky",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
+local sub=K(r,SET.sky=="" and "Default sky" or SET.sky,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local BE=false
+local AC=new("Frame",{BackgroundTransparency=1,Position=UF(10,62),Size=UD(1,-20,0,300),Visible=false,Parent=r})
+new("UIListLayout",{Padding=UDim.new(0,4),Parent=AC})
 local all={{"","Default sky"}}
 for _,s in ipairs(BR.skyNames) do all[#all+1]=s end
 for _,s in ipairs(all) do
-btn(V,s[2],{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
+btn(AC,s[2],{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
 J.Text="Loading sky..."
 task.spawn(function()
 local ok,err=BR.skySet(s[1])
 if ok then
 SET.sky=s[1]
 sub.Text=s[2]
-AF()
+AA()
 J.Text="Sky applied"
 else
 J.Text="Sky failed: " .. tostring(err)
@@ -2248,15 +2321,15 @@ end)
 end)
 end
 btn(r,"Choose",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
-Aw=not Aw
-V.Visible=Aw
-r.Size=UD(1,0,0,Aw and (70+#all*34) or 56)
+BE=not BE
+AC.Visible=BE
+r.Size=UD(1,0,0,BE and (70+#all*34) or 56)
 end)
 end
 BR.guiSlots={{"lock","Lock",{"shiftlock","mouselock"}},{"mute","Mute",{"mute","microphone"}},{"emote","Emotes",{"emote"}},{"jump","Jump",{"jumpbutton","jump"}}}
 BR.guiObj,BR.guiBase,BR.guiK={},{},"lock"
 function BR.guiLoad()
-local ok,t=pcall(function() return AE:JSONDecode(SET.guiJ) end)
+local ok,t=pcall(function() return V:JSONDecode(SET.guiJ) end)
 BR.guiCfg={}
 if ok and type(t)=="table" then
 for k,v in pairs(t) do
@@ -2273,14 +2346,14 @@ if not c then c={x=0,y=0,s=1} BR.guiCfg[k]=c end
 return c
 end
 function BR.guiRoots()
-local r={K:FindFirstChild("PlayerGui")}
+local r={I:FindFirstChild("PlayerGui")}
 pcall(function() r[2]=game:GetService("CoreGui") end)
 return r
 end
-function BR.guiFind(k,Gq)
-for _,p in ipairs(Gq) do
-for _,AA in ipairs(BR.guiRoots()) do
-for _,o in ipairs(AA:GetDescendants()) do
+function BR.guiFind(k,HD)
+for _,p in ipairs(HD) do
+for _,AE in ipairs(BR.guiRoots()) do
+for _,o in ipairs(AE:GetDescendants()) do
 if o:IsA("GuiObject") and not o:IsDescendantOf(gui) and o.Name:lower():find(p,1,true) then return o end
 end
 end
@@ -2289,7 +2362,7 @@ end
 function BR.guiMark(o)
 if BR.guiSel then BR.guiSel:Destroy() BR.guiSel=nil end
 if not o then return end
-BR.guiSel=new("UIStroke",{Color=Be,Thickness=3,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=o})
+BR.guiSel=new("UIStroke",{Color=Bj,Thickness=3,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=o})
 local t=os.clock()
 BR.guiMarkT=t
 task.delay(5,function()
@@ -2302,35 +2375,35 @@ if not k or (i.UserInputType~=Enum.UserInputType.Touch and i.UserInputType~=Enum
 task.delay(0.05,function()
 if BR.guiWait~=k then return end
 BR.guiWait=nil
-local p,CF,Gf=i.Position,nil,0
-for _,AA in ipairs(BR.guiRoots()) do
-local ok,V=pcall(function() return AA:GetGuiObjectsAtPosition(p.X,p.Y) end)
+local p,CR,Gt=i.Position,nil,0
+for _,AE in ipairs(BR.guiRoots()) do
+local ok,AC=pcall(function() return AE:GetGuiObjectsAtPosition(p.X,p.Y) end)
 if ok then
-for _,o in ipairs(V) do
+for _,o in ipairs(AC) do
 local sz=o.AbsoluteSize
 local m=math.max(sz.X,sz.Y)
-if not o:IsDescendantOf(gui) and m>=20 and m<=360 and sz.X*sz.Y>Gf then CF,Gf=o,sz.X*sz.Y end
+if not o:IsDescendantOf(gui) and m>=20 and m<=360 and sz.X*sz.Y>Gt then CR,Gt=o,sz.X*sz.Y end
 end
 end
 end
-if CF then
-BR.guiObj[k],BR.guiBase[k]=CF,nil
-BR.guiMark(CF)
-J.Text="Picked: " .. CF.Name
+if CR then
+BR.guiObj[k],BR.guiBase[k]=CR,nil
+BR.guiMark(CR)
+J.Text="Picked: " .. CR.Name
 else
 J.Text="Nothing found there, press Pick and tap the button again"
 end
 end)
 end)
-local FO=0
-AG.RenderStepped:Connect(function(dt)
-FO=FO+dt
+local FX=0
+AF.RenderStepped:Connect(function(dt)
+FX=FX+dt
 for _,s in ipairs(BR.guiSlots) do
 local k=s[1]
 local c=BR.guiCfg[k]
 if c and (c.x~=0 or c.y~=0 or c.s~=1 or BR.guiBase[k]) then
 local o=BR.guiObj[k]
-if (not o or not o.Parent) and FO>2 then
+if (not o or not o.Parent) and FX>2 then
 BR.guiObj[k],BR.guiBase[k]=BR.guiFind(k,s[3]),nil
 o=BR.guiObj[k]
 end
@@ -2347,23 +2420,23 @@ if c.x==0 and c.y==0 and c.s==1 then BR.guiBase[k]=nil end
 end
 end
 end
-if FO>2 then FO=0 end
+if FX>2 then FX=0 end
 end)
-function AW.gui(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,296),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,"Custom GUI",{Position=UF(12,8),Size=UD(.5,0,0,20),TextSize=14})
-local Gr=I(r,"",{Position=UD(.4,0,0,8),Size=UD(.6,-12,0,20),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
-local Gg={}
+function AW.gui(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,296),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"Custom GUI",{Position=UF(12,8),Size=UD(.5,0,0,20),TextSize=14})
+local HE=K(r,"",{Position=UD(.4,0,0,8),Size=UD(.6,-12,0,20),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
+local Gu={}
 local function cur() return BR.guiGet(BR.guiK) end
 local function upd()
 local c=cur()
-Gr.Text=string.format("%s   X %d   Y %d   %d%%",BR.guiK:upper(),c.x,c.y,math.floor(c.s*100+.5))
-for key,b in pairs(Gg) do
-b.BackgroundColor3=key==BR.guiK and Be or C.bg
+HE.Text=string.format("%s   X %d   Y %d   %d%%",BR.guiK:upper(),c.x,c.y,math.floor(c.s*100+.5))
+for key,b in pairs(Gu) do
+b.BackgroundColor3=key==BR.guiK and Bj or C.bg
 end
 end
-local function FP()
+local function FY()
 if not BR.guiObj[BR.guiK] then
 for _,s in ipairs(BR.guiSlots) do
 if s[1]==BR.guiK then BR.guiObj[BR.guiK]=BR.guiFind(s[1],s[3]) end
@@ -2374,19 +2447,19 @@ upd()
 end
 for n,s in ipairs(BR.guiSlots) do
 local b=btn(r,s[2],{Size=UD(.25,-6,0,30),Position=UD((n - 1)*.25,3,0,36),TextSize=12})
-Gg[s[1]]=b
+Gu[s[1]]=b
 b.MouseButton1Click:Connect(function()
 BR.guiK=s[1]
-FP()
+FY()
 J.Text=BR.guiObj[s[1]] and ("Selected: " .. BR.guiObj[s[1]].Name) or "Not found, press Pick and tap the button"
 end)
 end
-local FQ=btn(r,"Pick: tap here, then tap the button in the game",{Size=UD(1,-24,0,32),Position=UF(12,74),TextSize=12,bg=Be})
-FQ.MouseButton1Click:Connect(function()
+local FZ=btn(r,"Pick: tap here, then tap the button in the game",{Size=UD(1,-24,0,32),Position=UF(12,74),TextSize=12,bg=Bj})
+FZ.MouseButton1Click:Connect(function()
 BR.guiWait=BR.guiK
 J.Text="Now tap the " .. BR.guiK .. " button on the screen"
 end)
-local function Eq(b,fn)
+local function FA(b,fn)
 b.InputBegan:Connect(function(i)
 if i.UserInputType~=Enum.UserInputType.Touch and i.UserInputType~=Enum.UserInputType.MouseButton1 then return end
 local tok={}
@@ -2402,48 +2475,48 @@ if i.UserInputType==Enum.UserInputType.Touch or i.UserInputType==Enum.UserInputT
 end)
 end
 BR.guiStep=BR.guiStep or 4
-local function B_(dx,dy)
+local function Be(dx,dy)
 return function()
 local c,st=cur(),BR.guiStep
 c.x=math.clamp(c.x+dx*st,-900,900)
 c.y=math.clamp(c.y+dy*st,-900,900)
-FP()
+FY()
 end
 end
-local function Cw(f)
+local function CB(f)
 return function()
 local c=cur()
 c.s=math.clamp(math.floor((c.s+f)*100+.5)/100,0.3,3)
-FP()
+FY()
 end
 end
 local pad=new("Frame",{BackgroundColor3=C.bg,Position=UF(12,114),Size=UF(150,124),Parent=r})
-H(pad,8)
-Eq(btn(pad,"^",{Size=UF(42,36),Position=UF(54,6),TextSize=16}),B_(0,-1))
-Eq(btn(pad,"<",{Size=UF(42,36),Position=UF(8,44),TextSize=16}),B_(-1,0))
-Eq(btn(pad,">",{Size=UF(42,36),Position=UF(100,44),TextSize=16}),B_(1,0))
-Eq(btn(pad,"v",{Size=UF(42,36),Position=UF(54,82),TextSize=14}),B_(0,1))
+E(pad,8)
+FA(btn(pad,"^",{Size=UF(42,36),Position=UF(54,6),TextSize=16}),Be(0,-1))
+FA(btn(pad,"<",{Size=UF(42,36),Position=UF(8,44),TextSize=16}),Be(-1,0))
+FA(btn(pad,">",{Size=UF(42,36),Position=UF(100,44),TextSize=16}),Be(1,0))
+FA(btn(pad,"v",{Size=UF(42,36),Position=UF(54,82),TextSize=14}),Be(0,1))
 local sp=new("Frame",{BackgroundColor3=C.bg,Position=UF(172,114),Size=UD(1,-184,0,124),Parent=r})
-H(sp,8)
-I(sp,"Size",{Position=UF(10,6),Size=UD(1,-20,0,18),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
-Eq(btn(sp,"-",{Size=UD(.5,-9,0,40),Position=UF(6,26),TextSize=20}),Cw(-0.03))
-Eq(btn(sp,"+",{Size=UD(.5,-9,0,40),Position=UD(.5,3,0,26),TextSize=20,bg=Be}),Cw(0.03))
-local FR
-FR=btn(sp,"Speed: Normal",{Size=UD(1,-12,0,30),Position=UF(6,82),TextSize=11})
-FR.MouseButton1Click:Connect(function()
+E(sp,8)
+K(sp,"Size",{Position=UF(10,6),Size=UD(1,-20,0,18),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
+FA(btn(sp,"-",{Size=UD(.5,-9,0,40),Position=UF(6,26),TextSize=20}),CB(-0.03))
+FA(btn(sp,"+",{Size=UD(.5,-9,0,40),Position=UD(.5,3,0,26),TextSize=20,bg=Bj}),CB(0.03))
+local F_
+F_=btn(sp,"Speed: Normal",{Size=UD(1,-12,0,30),Position=UF(6,82),TextSize=11})
+F_.MouseButton1Click:Connect(function()
 BR.guiStep=BR.guiStep==4 and 10 or (BR.guiStep==10 and 1 or 4)
-FR.Text="Speed: " .. (BR.guiStep==1 and "Slow" or (BR.guiStep==4 and "Normal" or "Fast"))
+F_.Text="Speed: " .. (BR.guiStep==1 and "Slow" or (BR.guiStep==4 and "Normal" or "Fast"))
 end)
-local function act(CZ,x,col,fn)
-btn(r,CZ,{Size=UD(.333,-6,0,34),Position=UD(x,3,0,250),TextSize=12,bg=col}).MouseButton1Click:Connect(function()
+local function act(CM,x,col,fn)
+btn(r,CM,{Size=UD(.333,-6,0,34),Position=UD(x,3,0,250),TextSize=12,bg=col}).MouseButton1Click:Connect(function()
 fn()
 BR.guiMark(nil)
 upd()
 end)
 end
 act("Save",0,Uq(40,150,80),function()
-pcall(function() SET.guiJ=AE:JSONEncode(BR.guiCfg) end)
-AF()
+pcall(function() SET.guiJ=V:JSONEncode(BR.guiCfg) end)
+AA()
 J.Text="GUI positions saved"
 end)
 act("Load saved",.333,Uq(40,110,170),function()
@@ -2465,14 +2538,14 @@ if not on then return end
 local p=new("Part",{Name="FluxSnow",Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,Transparency=1,Size=Vector3.new(70,1,70),Parent=workspace})
 new("ParticleEmitter",{Rate=140,Lifetime=NumberRange.new(6,8),Speed=NumberRange.new(6,10),EmissionDirection=Enum.NormalId.Bottom,SpreadAngle=Vector2.new(15,15),Size=NumberSequence.new(0.3),LightEmission=0.4,Color=ColorSequence.new(Color3.new(1,1,1)),Parent=p})
 BR.snowPart=p
-BR.snowConn=AG.RenderStepped:Connect(function()
+BR.snowConn=AF.RenderStepped:Connect(function()
 local cam=workspace.CurrentCamera
 if cam then p.CFrame=CFrame.new(cam.CFrame.Position+Vector3.new(0,30,0)) end
 end)
 BR.log("Snow on")
 end
-AG.Heartbeat:Connect(function()
-local ch=K.Character
+AF.Heartbeat:Connect(function()
+local ch=I.Character
 local hrp=ch and ch:FindFirstChild("HumanoidRootPart")
 local hum=ch and ch:FindFirstChildOfClass("Humanoid")
 if not (hrp and hum) then return end
@@ -2484,33 +2557,33 @@ tr:Destroy()
 end
 if hum.Health<=0 then return end
 if not BR.lobby then BR.lobby=hrp.CFrame end
-local GL=hrp.AssemblyLinearVelocity.Magnitude
-local Gh=GL>200 or (BR.safe and hrp.Position.Y<BR.safe.Position.Y - 120)
-if Gh then
+local GX=hrp.AssemblyLinearVelocity.Magnitude
+local Gv=GX>200 or (BR.safe and hrp.Position.Y<BR.safe.Position.Y - 120)
+if Gv then
 if SET.flingBack and BR.safe and os.clock() - (BR.lastBack or 0)>1 then
 BR.lastBack=os.clock()
 hrp.AssemblyLinearVelocity=Vector3.zero
 hrp.AssemblyAngularVelocity=Vector3.zero
 hrp.CFrame=BR.safe
-BR.log("Flung (speed " .. math.floor(GL) .. "): sent back to your last safe spot")
+BR.log("Flung (speed " .. math.floor(GX) .. "): sent back to your last safe spot")
 J.Text="Fling Recovery: back on your safe spot"
 end
-elseif GL<60 and hum.FloorMaterial~=Enum.Material.Air then
+elseif GX<60 and hum.FloorMaterial~=Enum.Material.Air then
 BR.safe=hrp.CFrame+Vector3.new(0,2,0)
 end
 end)
-function AW.recover(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,Parent=T})
-H(r,8) N(r)
-I(r,"Teleport back",{Position=UF(12,8),Size=UD(1,-24,0,20),TextSize=14})
-I(r,"Your last safe spot, or where you started",{Position=UF(12,29),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
-local function go(cf,AU)
-local hrp=K.Character and K.Character:FindFirstChild("HumanoidRootPart")
+function AW.recover(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"Teleport back",{Position=UF(12,8),Size=UD(1,-24,0,20),TextSize=14})
+K(r,"Your last safe spot, or where you started",{Position=UF(12,29),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+local function go(cf,AZ)
+local hrp=I.Character and I.Character:FindFirstChild("HumanoidRootPart")
 if hrp and cf then
 hrp.AssemblyLinearVelocity=Vector3.zero
 hrp.CFrame=cf
-J.Text="Teleported: " .. AU
-BR.log("Teleport: " .. AU)
+J.Text="Teleported: " .. AZ
+BR.log("Teleport: " .. AZ)
 else
 J.Text="No spot saved yet"
 end
@@ -2518,37 +2591,349 @@ end
 btn(r,"Lobby",{Size=UF(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function() go(BR.lobby,"start spot") end)
 btn(r,"Safe",{Size=UF(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function() go(BR.safe,"safe spot") end)
 end
-function AW.guide(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,ClipsDescendants=true,Parent=T})
-H(r,8) N(r)
-I(r,"How it works",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-I(r,"What every part of the script does",{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local t=I(r,BR.guideText,{Position=UF(12,62),Size=UD(1,-24,0,300),Color=C.dim,TextSize=11})
-t.TextWrapped=true
-t.TextYAlignment=Enum.TextYAlignment.Top
-local Aw=false
-btn(r,"Show",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function(b)
-Aw=not Aw
-r.Size=UD(1,0,0,Aw and 380 or 56)
+BR.PF="FluxProfiles.json"
+BR.profiles={}
+pcall(function()
+if isfile and readfile and isfile(BR.PF) then
+local t=V:JSONDecode(readfile(BR.PF))
+if type(t)=="table" then BR.profiles=t end
+end
+end)
+function BR.pfWrite()
+pcall(function() if writefile then writefile(BR.PF,V:JSONEncode(BR.profiles)) end end)
+end
+function BR.pfSnap()
+local s={}
+for k,v in pairs(SET) do
+if not Cd[k] then s[k]=v end
+end
+return {looks=enc(N),set=s,shader=enc(M),fov=Ap,t=os.time()}
+end
+function BR.pfLoad(AZ)
+local p=BR.profiles[AZ]
+if type(p)~="table" then return false end
+pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",V:JSONEncode(enc(N))) end end)
+for k in pairs(N) do N[k]=nil end
+for k,v in pairs(dec(p.looks or {})) do N[k]=v end
+for k in pairs(MM.ids) do MM.ids[k]=nil end
+for k in pairs(BR.mid or {}) do BR.mid[k]=nil end
+MM.loaded=false
+MM.persist()
+if type(p.set)=="table" then
+for k,v in pairs(p.set) do
+if SET[k]~=nil and type(v)==type(SET[k]) and not Cd[k] then SET[k]=v end
+end
+end
+if type(p.shader)=="table" then
+for k in pairs(M) do M[k]=nil end
+for k,v in pairs(dec(p.shader)) do M[k]=v end
+end
+if tonumber(p.fov) then Ap=tonumber(p.fov) end
+AA()
+for k,t in pairs(W.toggles) do pcall(t.set,SET[k]) end
+pcall(BR.applyTheme,SET.theme)
+task.spawn(function() pcall(BR.skySet,SET.sky) end)
+pcall(AR) pcall(BD) pcall(Bm) pcall(Bg)
+pcall(BR.snow,SET.snow)
+pcall(BR.xmasFx,SET.xmas)
+if SET.font~="" then pcall(BR.setFont,SET.font) end
+if BR.reload then pcall(BR.reload) end
+return true
+end
+function AW.profiles(Q)
+local box=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=Q,Parent=U})
+E(box,8) O(box)
+new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=box})
+new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=box})
+K(box,"Saved profiles",{Size=UD(1,0,0,18),TextSize=14,LayoutOrder=1})
+K(box,"Saves ALL looks + settings + shader + sky. Load = switch everything.",{Size=UD(1,0,0,16),Color=C.dim,TextSize=11,LayoutOrder=2})
+local top=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=3,Parent=box})
+local CG=new("TextBox",{Text="",PlaceholderText="Profile name",ClearTextOnFocus=false,Font=Df,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-84,1,0),Parent=top})
+E(CG,5) O(CG)
+new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=CG})
+local Dy=btn(top,"Save",{Size=UF(76,32),Position=UD(1,-76,0,0)})
+local Fa=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=4,Parent=box})
+new("UIListLayout",{Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Fa})
+local Ci
+function Ci()
+for _,c in ipairs(Fa:GetChildren()) do
+if c:IsA("Frame") then c:Destroy() end
+end
+local Eg={}
+for n in pairs(BR.profiles) do Eg[#Eg+1]=n end
+table.sort(Eg)
+for i,n in ipairs(Eg) do
+local row=new("Frame",{BackgroundColor3=C.bg,Size=UD(1,0,0,32),LayoutOrder=i,Parent=Fa})
+E(row,6)
+K(row,n,{Position=UF(8,0),Size=UD(1,-150,1,0),TextSize=12})
+local lb=btn(row,"Load",{Size=UF(56,26),Position=UD(1,-130,.5,-13)})
+local db=btn(row,"Delete",{Size=UF(64,26),Position=UD(1,-68,.5,-13)})
+lb.MouseButton1Click:Connect(function()
+local ok=BR.pfLoad(n)
+J.Text=ok and ("Profile loaded: " .. n) or "Could not load the profile"
+BR.log(J.Text)
+end)
+local arm=0
+db.MouseButton1Click:Connect(function()
+if os.clock() - arm>3 then
+arm=os.clock()
+db.Text="Sure?"
+task.delay(3,function() if db.Parent then db.Text="Delete" end end)
+return
+end
+BR.profiles[n]=nil
+BR.pfWrite()
+BR.log("Profile deleted: " .. n)
+Ci()
 end)
 end
-function AW.log(O)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=O,ClipsDescendants=true,Parent=T})
-H(r,8) N(r)
-I(r,"Activity Log",{Position=UF(12,8),Size=UD(1,-190,0,20),TextSize=14})
-I(r,"Live list of what the script just did",{Position=UF(12,29),Size=UD(1,-190,0,18),Color=C.dim,TextSize=11})
-local t=I(r,"",{Position=UF(12,62),Size=UD(1,-24,0,230),Color=C.dim,TextSize=11})
+end
+local D_=0
+Dy.MouseButton1Click:Connect(function()
+local n=CG.Text:gsub("^%s+",""):gsub("%s+$","")
+if n=="" then
+local i=1
+while BR.profiles["Profile " .. i] do i=i+1 end
+n="Profile " .. i
+end
+if BR.profiles[n] and os.clock() - D_>3 then
+D_=os.clock()
+Dy.Text="Overwrite?"
+task.delay(3,function() if Dy.Parent then Dy.Text="Save" end end)
+return
+end
+D_=0
+Dy.Text="Save"
+BR.profiles[n]=BR.pfSnap()
+BR.pfWrite()
+CG.Text=""
+J.Text="Profile saved: " .. n
+BR.log(J.Text)
+Ci()
+end)
+Ci()
+end
+function BR.rainbowSt(st)
+local h=(os.clock()*0.12*SET.rainbowSpeed)%1
+local o=C_(st)
+o.scopeColor,o.plastic="",false
+o.body.colorSet,o.body.color,o.body.tex,o.body.mat=true,Color3.fromHSV(h,0.85,1),"","Default"
+o.core.colorSet,o.core.color,o.core.tex,o.core.mat=true,Color3.fromHSV((h+0.5)%1,0.85,1),"","Default"
+return o
+end
+function AW.rainbowSpeed(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+Bq(r,8,"Rainbow speed",1,10,function() return SET.rainbowSpeed end,function(v)
+SET.rainbowSpeed=math.floor(v+0.5)
+AA()
+end,function(v) return tostring(math.floor(v+0.5)) end)
+end
+function BR.xmasFx(on)
+if BR.xConn then BR.xConn:Disconnect() BR.xConn=nil end
+if BR.xFolder then BR.xFolder:Destroy() BR.xFolder=nil end
+if not on then return end
+local fol=new("Folder",{Name="FluxXmas",Parent=workspace})
+BR.xFolder=fol
+local GY={Uq(255,40,40),Uq(40,220,70),Uq(255,210,60),Uq(255,255,255)}
+local n,GI=10,{}
+for i=1,n do
+local p=new("Part",{Shape=Enum.PartType.Ball,Size=Vector3.new(0.45,0.45,0.45),Material=Enum.Material.Neon,Color=GY[(i - 1)%4+1],Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,CastShadow=false,Parent=fol})
+new("PointLight",{Color=p.Color,Range=6,Brightness=1.5,Parent=p})
+GI[i]=p
+end
+BR.xConn=AF.Heartbeat:Connect(function()
+local ch=I.Character
+local hrp=ch and ch:FindFirstChild("HumanoidRootPart")
+if not hrp then return end
+local t=os.clock()
+for i,p in ipairs(GI) do
+local a=t*1.2+i/n*math.pi*2
+p.Position=hrp.Position+Vector3.new(math.cos(a)*3,math.sin(t*2+i)*0.6 - 0.2,math.sin(a)*3)
+p.Transparency=(math.floor(t*3+i)%2==0) and 0 or 0.5
+end
+end)
+end
+function BR.xmas(on)
+if on then
+BR.xPrev={theme=SET.theme,snow=SET.snow,shader=SET.shader}
+SET.snow=true
+pcall(BR.snow,true)
+if W.toggles.snow then W.toggles.snow.set(true) end
+pcall(BR.applyTheme,"Crimson")
+pcall(function()
+for _,p in ipairs(Aw) do
+if p.n=="Frost" then CY(p) end
+end
+SET.shader=true
+if W.toggles.shader then W.toggles.shader.set(true) end
+AR()
+end)
+BR.xmasFx(true)
+BR.log("Christmas theme ON")
+else
+BR.xmasFx(false)
+local pv=BR.xPrev or {theme=SET.theme,snow=false,shader=false}
+SET.snow,SET.shader=pv.snow,pv.shader
+pcall(BR.snow,SET.snow)
+pcall(AR)
+if W.toggles.snow then W.toggles.snow.set(SET.snow) end
+if W.toggles.shader then W.toggles.shader.set(SET.shader) end
+pcall(BR.applyTheme,pv.theme)
+BR.log("Christmas theme OFF")
+end
+AA()
+end
+function BR.photo(on)
+if BR.pgConn then BR.pgConn:Disconnect() BR.pgConn=nil end
+if BR.pg then BR.pg:Destroy() BR.pg=nil end
+if not on then return end
+if not Cq(T) then J.Text="Hold a weapon first (or use the < > arrows)." return end
+pcall(A_,T)
+local Az
+pcall(function() T.Archivable=true Az=T:Clone() end)
+if not Az then J.Text="Could not copy this weapon." return end
+local FB={}
+for _,d in ipairs(Az:GetDescendants()) do
+if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("Humanoid") or d:IsA("Animator") or d:IsA("AnimationController") then FB[#FB+1]=d end
+end
+for _,d in ipairs(FB) do d:Destroy() end
+local AY=Instance.new("Model")
+if Az:IsA("BasePart") then
+Az.Parent=AY
+else
+for _,c in ipairs(Az:GetChildren()) do c.Parent=AY end
+Az:Destroy()
+end
+for _,d in ipairs(AY:GetDescendants()) do
+if d:IsA("BasePart") then d.Anchored=true d.CanCollide=false d.Massless=true end
+end
+local bgs={{"Dark",Uq(14,14,18)},{"White",Color3.new(1,1,1)},{"Green",Uq(0,177,64)},{"Gray",Uq(120,124,132)},{"Theme",C.panel}}
+local bi=1
+local f=new("Frame",{Name="FluxPhoto",BackgroundColor3=bgs[1][2],BorderSizePixel=0,Size=UDim2.fromScale(1,1),ZIndex=60,Parent=gui})
+BR.pg=f
+local vpf=new("ViewportFrame",{BackgroundTransparency=1,Size=UDim2.fromScale(1,1),ZIndex=61,Parent=f})
+local cam=new("Camera",{Parent=vpf})
+vpf.CurrentCamera=cam
+AY.Parent=vpf
+local ok,cf,CB=pcall(function() return AY:GetBoundingBox() end)
+if not ok then BR.photo(false) J.Text="Could not frame this weapon." return end
+AY.WorldPivot=cf
+AY:PivotTo(CFrame.new())
+local EM=math.max(CB.Magnitude/2,0.5)
+local GJ,zi={1.15,0.85,0.6},1
+local function Dx()
+local Ew=EM/math.tan(math.rad(cam.FieldOfView/2))*GJ[zi]
+cam.CFrame=CFrame.lookAt(Vector3.new(0,0,Ew),Vector3.zero)
+end
+Dx()
+local Bl=CB.Z>CB.X and math.rad(90) or 0
+local yaw=Bl
+local st0=AJ or H
+if st0 then pcall(AL,AY,st0,true) end
+BR.pgConn=AF.RenderStepped:Connect(function(dt)
+yaw=yaw+dt*0.8
+if SET.rainbow and st0 then pcall(AL,AY,BR.rainbowSt(st0),true) end
+AY:PivotTo(CFrame.Angles(0,yaw,0)*CFrame.Angles(0.1,0,0))
+end)
+local bar=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,44),ZIndex=62,Parent=f})
+new("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,HorizontalAlignment=Enum.HorizontalAlignment.Center,Padding=UDim.new(0,8),Parent=bar})
+local function mk(CM,fn)
+local b=btn(bar,CM,{Size=UF(86,36),TextSize=12})
+b.MouseButton1Click:Connect(fn)
+return b
+end
+local bgB
+bgB=mk("BG: Dark",function()
+bi=bi%#bgs+1
+f.BackgroundColor3=bgs[bi][2]
+bgB.Text="BG: " .. bgs[bi][1]
+end)
+mk("Zoom",function() zi=zi%#GJ+1 Dx() end)
+mk("Hide",function()
+bar.Visible=false
+J.Text="Tap the screen to bring the buttons back"
+end)
+mk("Close",function() BR.photo(false) end)
+f.InputBegan:Connect(function(i)
+if (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) and not bar.Visible then bar.Visible=true end
+end)
+BR.log("Photo studio opened")
+end
+function AW.photo(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,Parent=U})
+E(r,8) O(r)
+K(r,"Photo studio",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
+K(r,"Your weapon on a clean background",{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+btn(r,"Open",{Size=UF(78,30),Position=UD(1,-90,.5,-15)}).MouseButton1Click:Connect(function()
+AN.Visible=false
+BR.photo(true)
+end)
+end
+function AW.guide(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,ClipsDescendants=true,Parent=U})
+E(r,8) O(r)
+K(r,"How it works",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
+K(r,"What every part of the script does",{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local t=K(r,BR.guideText,{Position=UF(12,62),Size=UD(1,-24,0,300),Color=C.dim,TextSize=11})
 t.TextWrapped=true
 t.TextYAlignment=Enum.TextYAlignment.Top
-local Aw=false
-local function Gi()
-local Gs=math.max(1,#BR.logs - 15)
-t.Text=table.concat(BR.logs,"\n",Gs,#BR.logs)
+local BE=false
+btn(r,"Show",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function(b)
+BE=not BE
+r.Size=UD(1,0,0,BE and 380 or 56)
+end)
+end
+function AW.log(Q)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=Q,ClipsDescendants=true,Parent=U})
+E(r,8) O(r)
+K(r,"Activity Log",{Position=UF(12,8),Size=UD(1,-260,0,20),TextSize=14})
+K(r,"Live list of what the script just did",{Position=UF(12,29),Size=UD(1,-260,0,18),Color=C.dim,TextSize=11})
+local t=K(r,"",{Position=UF(12,62),Size=UD(1,-24,0,230),Color=C.dim,TextSize=11})
+t.TextWrapped=true
+t.TextYAlignment=Enum.TextYAlignment.Top
+local BE=false
+local function GZ()
+local HF=math.max(1,#BR.logs - 15)
+t.Text=table.concat(BR.logs,"\n",HF,#BR.logs)
 end
 btn(r,"Show",{Size=UF(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function()
-Aw=not Aw
-r.Size=UD(1,0,0,Aw and 330 or 56)
-Gi()
+BE=not BE
+r.Size=UD(1,0,0,BE and 330 or 56)
+GZ()
+end)
+btn(r,"Scan",{Size=UF(60,30),Position=UD(1,-204,0,13)}).MouseButton1Click:Connect(function()
+BR.log("--- SCAN ---")
+local AE=I.Character and I.Character:FindFirstChild("HumanoidRootPart")
+local n=0
+local function Fv(Fb,Bl,all)
+for _,d in ipairs(Bl:GetDescendants()) do
+if d:IsA("MeshPart") and n<14 then
+local HG=not AE or Fb~="World" or (d.Position - AE.Position).Magnitude<12
+local tex=tostring(d.TextureID):match("%d+") or "-"
+local mid=tostring(d.MeshId):match("%d+") or "-"
+if HG and not (Fb=="World" and d:FindFirstAncestorOfClass("Model") and BZ:GetPlayerFromCharacter(d:FindFirstAncestorOfClass("Model"))==I) and (all or DK[tex] or MM.ids[mid] or d:GetAttribute("FluxScope") or d:GetAttribute("FluxOrigTex")) and not CN[Am(d.Name)] then
+n+=1
+BR.log(Fb .. ": " .. d.Parent.Name .. "/" .. d.Name .. " mesh=" .. mid:sub(-6) .. " tex=" .. tex:sub(-6) .. " orig=" .. (tostring(d:GetAttribute("FluxOrigTex") or "-"):match("%d+$") or "-") .. " scope=" .. tostring(d:GetAttribute("FluxScope")))
+end
+end
+end
+end
+local tl={}
+for _,c in ipairs({I.Character or false,I:FindFirstChildOfClass("Backpack") or false}) do
+if c then for _,t in ipairs(c:GetChildren()) do if t:IsA("Tool") then tl[#tl+1]=t.Name end end end
+end
+BR.log("tools: " .. (#tl>0 and table.concat(tl,", ") or "none"))
+local okR,HH=pcall(Av)
+if not okR then BR.log("REFRESH ERROR: " .. tostring(HH)) end
+pcall(Fv,"Char",I.Character,true)
+local bp=I:FindFirstChildOfClass("Backpack")
+if bp then pcall(Fv,"Pack",bp,true) end
+pcall(Fv,"Cam",workspace.CurrentCamera)
+pcall(Fv,"World",workspace)
+if n==0 then BR.log("no scope-like parts found") end
+BR.log("ids known: " .. tostring(next(MM.ids)~=nil) .. "  targets: " .. #Cf)
+GZ()
 end)
 btn(r,"Copy",{Size=UF(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function()
 pcall(function() setclipboard(table.concat(BR.logs,"\n")) end)
@@ -2556,16 +2941,16 @@ J.Text="Log copied"
 end)
 task.spawn(function()
 while r.Parent do
-if Aw then Gi() end
+if BE then GZ() end
 task.wait(1)
 end
 end)
 end
-local FS={
+local Fc={
 {group="Weapon"},
 {key="autoSwitch",name="Auto Switch Weapon",desc="Jump to a better known weapon when you equip it"},
 {key="displays",name="Shop Displays",desc="Also change the GunDisplay models in the shop / lobby"},
-{key="allowBombs",name="Allow Bomb Items",desc="Lists bombs / C4",onChange=function() pcall(BP) end},
+{key="allowBombs",name="Allow Bomb Items",desc="Lists bombs / C4",onChange=function() pcall(Av) end},
 {key="strict",name="Exact Skin Match",desc="A look only works on the weapon it was made on"},
 {group="Interface"},
 {custom="theme"},
@@ -2583,9 +2968,9 @@ local FS={
 {custom="gui"},
 {group="Tools  (new)"},
 {key="stats",name="FPS & Ping",desc="Small counter at the top of the screen"},
-{key="fpsBoost",name="FPS Boost",desc="Shadows off and lower quality for smoother play",onChange=function() Cn() end},
+{key="fpsBoost",name="FPS Boost",desc="Shadows off and lower quality for smoother play",onChange=function() Bm() end},
 {key="antiAfk",name="Anti AFK",desc="Stops the idle kick"},
-{key="crosshair",name="Crosshair",desc="Dot / plus / ring in the centre",onChange=function() AT() end},
+{key="crosshair",name="Crosshair",desc="Dot / plus / ring in the centre",onChange=function() Ab() end},
 {custom="crosshair"},
 {custom="server"},
 {group="Rendering"},
@@ -2594,7 +2979,7 @@ local FS={
 {group="Animation"},
 {key="reloadSkip",name="Skip Reload Animation",desc="Only while the Gun is held, other tools keep their animation"},
 {key="gunSound",name="Gun Sound",desc="Sound when the Gun is equipped / put away"},
-{key="noRetarget",name="Disable Retargeting",desc="Workspace.Retargeting = Disabled",onChange=function() Cv() end},
+{key="noRetarget",name="Disable Retargeting",desc="Workspace.Retargeting = Disabled",onChange=function() Bg() end},
 {group="Camera"},
 {key="oldShiftlock",name="Old Shiftlock",desc="Over-the-shoulder offset while the mouse is locked"},
 {key="fov",name="Custom Field of View",desc="Your own camera FOV (70 = Roblox default)",onChange=function(v) if not v and workspace.CurrentCamera then workspace.CurrentCamera.FieldOfView=70 end end},
@@ -2604,8 +2989,8 @@ local FS={
 {key="flingBack",name="Fling Recovery",desc="Flung or fell out of the map: back to your safe spot"},
 {custom="recover"},
 {group="Appearance"},
-{key="headless",name="Headless",desc="Hides your head (only you see it)",onChange=function() Bb() end},
-{key="shader",name="Shader",desc="Color grade, bloom, sun rays, depth of field, lighting",onChange=function() Au() end},
+{key="headless",name="Headless",desc="Hides your head (only you see it)",onChange=function() BD() end},
+{key="shader",name="Shader",desc="Color grade, bloom, sun rays, depth of field, lighting",onChange=function() AR() end},
 {custom="shader"},
 {group="Display"},
 {custom="menuSize"},
@@ -2614,46 +2999,53 @@ local FS={
 {custom="log"},
 {key="snow",name="Snow",desc="Falling snow around you (only you see it)",onChange=function(v) BR.snow(v) end},
 {key="trail",name="Sparkle Trail",desc="Glowing sparkles around your character"},
+{group="Profiles"},
+{custom="profiles"},
+{group="Fun"},
+{key="rainbow",name="Rainbow Look",desc="Your applied look keeps changing colour"},
+{custom="rainbowSpeed"},
+{key="xmas",name="Christmas Theme",desc="Snow, red menu, frost shader, coloured lights",onChange=function(v) BR.xmas(v) end},
+{custom="photo"},
 {group="Screen Capture"},
-{key="screenshot",name="Screenshot Mode",desc="Only hides the menus, nothing is turned off",onChange=function(v) AY(v) end},
+{key="screenshot",name="Screenshot Mode",desc="Only hides the menus, nothing is turned off",onChange=function(v) Ag(v) end},
 {custom="shotTime"},
 }
 W.toggles={}
-for i,f in ipairs(FS) do
+for i,f in ipairs(Fc) do
 if f.group then
-I(T,f.group:upper(),{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=i})
+K(U,f.group:upper(),{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=i})
 elseif f.custom then
-local Fy=AW[f.custom]
-if Fy then
-local ok,e=pcall(Fy,i)
+local GK=AW[f.custom]
+if GK then
+local ok,e=pcall(GK,i)
 if not ok then warn("Fluxscope: " .. f.custom .. " failed: " .. tostring(e)) end
 end
 else
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=i,Parent=T})
-H(r,8) N(r)
-I(r,f.name,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
-I(r,f.desc,{Position=UF(12,29),Size=UD(1,-84,0,18),Color=C.dim,TextSize=11})
-W.toggles[f.key]=Ar(r,SET[f.key],function(v)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=i,Parent=U})
+E(r,8) O(r)
+K(r,f.name,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
+K(r,f.desc,{Position=UF(12,29),Size=UD(1,-84,0,18),Color=C.dim,TextSize=11})
+W.toggles[f.key]=BA(r,SET[f.key],function(v)
 SET[f.key]=v
 J.Text=f.name .. (v and ": ON" or ": OFF")
 BR.log(J.Text)
 if f.onChange then f.onChange(v) end
-AF()
+AA()
 end,{Position=UD(1,-64,.5,-15)})
 end
 end
-local BM=game:GetService("TextChatService")
-local function FT(msg)
+local BV=game:GetService("TextChatService")
+local function Fd(msg)
 local ok=pcall(function()
-assert(BM.ChatVersion==Enum.ChatVersion.TextChatService,"legacy chat")
-local Fz=BM:WaitForChild("TextChannels",3)
-local ch=Fz and Fz:WaitForChild("RBXGeneral",3)
+assert(BV.ChatVersion==Enum.ChatVersion.TextChatService,"legacy chat")
+local GL=BV:WaitForChild("TextChannels",3)
+local ch=GL and GL:WaitForChild("RBXGeneral",3)
 assert(ch,"no channel")
 ch:SendAsync(msg)
 end)
 if ok then return true end
 return (pcall(function()
-local ev=CX:WaitForChild("DefaultChatSystemChatEvents",3)
+local ev=Cm:WaitForChild("DefaultChatSystemChatEvents",3)
 ev.SayMessageRequest:FireServer(msg,"All")
 end))
 end
@@ -2662,60 +3054,60 @@ local VIP={
 {key="murderer",name="Murderer",cmd="/murderer",needArg=false,hint="Username (optional)"},
 {key="map",name="Map",cmd="/map",needArg=true,hint="Map name (required)"},
 }
-local Bw,BY,CU={},{},{}
-local function CV(v)
-local arg=(Bw[v.key].Text:gsub("^%s+","")):gsub("%s+$","")
+local CH,Bc,Cj={},{},{}
+local function Ck(v)
+local arg=(CH[v.key].Text:gsub("^%s+","")):gsub("%s+$","")
 if v.needArg and arg=="" then
-CU[v.key].Text="Type a name first"
+Cj[v.key].Text="Type a name first"
 J.Text=v.name .. ": type a name first"
 return false
 end
 local msg=arg~="" and (v.cmd .. " " .. arg) or v.cmd
-local ok=FT(msg)
-CU[v.key].Text=ok and ("Sent: " .. msg) or ("Could not send: " .. msg)
-J.Text=CU[v.key].Text
+local ok=Fd(msg)
+Cj[v.key].Text=ok and ("Sent: " .. msg) or ("Could not send: " .. msg)
+J.Text=Cj[v.key].Text
 return ok
 end
-I(T,"VIP COMMANDS",{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=100})
+K(U,"VIP COMMANDS",{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=100})
 for i,v in ipairs(VIP) do
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,84),LayoutOrder=100+i,Parent=T})
-H(r,8) N(r)
-I(r,v.name .. "   " .. v.cmd,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
-CU[v.key]=I(r,"Auto send: on switch, on Enter, on every respawn",{Position=UF(12,29),Size=UD(1,-84,0,14),Color=C.dim,TextSize=10})
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,84),LayoutOrder=100+i,Parent=U})
+E(r,8) O(r)
+K(r,v.name .. "   " .. v.cmd,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
+Cj[v.key]=K(r,"Auto send: on switch, on Enter, on every respawn",{Position=UF(12,29),Size=UD(1,-84,0,14),Color=C.dim,TextSize=10})
 local pv=type(BR.ps.vip)=="table" and type(BR.ps.vip[v.key])=="table" and BR.ps.vip[v.key] or {}
-BY[v.key]=pv.a==true or nil
-Ar(r,pv.a==true,function(on)
-BY[v.key]=on
-if on then task.spawn(CV,v) end
+Bc[v.key]=pv.a==true or nil
+BA(r,pv.a==true,function(on)
+Bc[v.key]=on
+if on then task.spawn(Ck,v) end
 end,{Position=UD(1,-64,0,8)})
-local box=new("TextBox",{Text=type(pv.t)=="string" and pv.t or "",PlaceholderText=v.hint,PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=Dr,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,50),Size=UD(1,-102,0,28),Parent=r})
-H(box,5) N(box)
+local box=new("TextBox",{Text=type(pv.t)=="string" and pv.t or "",PlaceholderText=v.hint,PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=Df,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,50),Size=UD(1,-102,0,28),Parent=r})
+E(box,5) O(box)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=box})
-Bw[v.key]=box
-box.FocusLost:Connect(function(Gj)
-if Gj and BY[v.key] then task.spawn(CV,v) end
+CH[v.key]=box
+box.FocusLost:Connect(function(Gw)
+if Gw and Bc[v.key] then task.spawn(Ck,v) end
 end)
-local Gt=btn(r,"Send",{Size=UF(72,28),Position=UD(1,-84,0,50)})
-Gt.MouseButton1Click:Connect(function() task.spawn(CV,v) end)
+local HI=btn(r,"Send",{Size=UF(72,28),Position=UD(1,-84,0,50)})
+HI.MouseButton1Click:Connect(function() task.spawn(Ck,v) end)
 end
-local function Bx(v)
+local function CI(v)
 for _=1,3 do
-if CV(v) then return true end
-if v.needArg and Bw[v.key].Text:match("^%s*$") then return false end
+if Ck(v) then return true end
+if v.needArg and CH[v.key].Text:match("^%s*$") then return false end
 task.wait(1.5)
 end
 return false
 end
 task.delay(5,function()
 for _,v in ipairs(VIP) do
-if BY[v.key] then
-Bx(v)
+if Bc[v.key] then
+CI(v)
 task.wait(1.2)
 end
 end
 end)
 task.spawn(function()
-local Gk=""
+local Gx=""
 while true do
 task.wait(2)
 pcall(function()
@@ -2724,74 +3116,74 @@ local sh,vip={},{}
 for k,v in pairs(M) do
 if typeof(v)=="Color3" then sh[k]=v:ToHex() elseif type(v)=="number" then sh[k]=v end
 end
-for _,v in ipairs(VIP) do vip[v.key]={t=Bw[v.key].Text,a=BY[v.key]==true} end
-local j=AE:JSONEncode({shader=sh,fov=BV,cross=Ac,shot=BX,menu=BH,vip=vip})
-if j~=Gk then
-Gk=j
+for _,v in ipairs(VIP) do vip[v.key]={t=CH[v.key].Text,a=Bc[v.key]==true} end
+local j=V:JSONEncode({shader=sh,fov=Ap,cross=Al,shot=Bb,menu=BP,vip=vip})
+if j~=Gx then
+Gx=j
 writefile("FluxState.json",j)
 end
 end)
 end
 end)
-K.CharacterAdded:Connect(function()
+I.CharacterAdded:Connect(function()
 task.wait(2)
 for _,v in ipairs(VIP) do
-if BY[v.key] then
-Bx(v)
+if Bc[v.key] then
+CI(v)
 task.wait(1.2)
 end
 end
 end)
 end
-local DP=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),Parent=Fu})
-new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=DP})
-new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=DP})
-I(DP,"Drag to rotate",{Size=UD(1,0,0,16),Color=C.dim,TextSize=12,LayoutOrder=1})
-local vp=new("ViewportFrame",{Size=UD(1,0,0,150),BackgroundColor3=Uq(9,9,11),BorderSizePixel=0,Ambient=Uq(170,170,180),LightColor=Color3.new(1,1,1),LightDirection=Vector3.new(-1,-1,-.6),Active=true,LayoutOrder=2,Parent=DP})
-H(vp,6)
-local EB=new("Camera",{FieldOfView=35,Parent=vp})
-vp.CurrentCamera=EB
-local EC=new("WorldModel",{Parent=vp})
-local EX=btn(vp,"<",{Size=UF(28,40),Position=UD(0,4,.5,-20),bg=Uq(8,8,9),TextSize=16})
-local EY=btn(vp,">",{Size=UF(28,40),Position=UD(1,-32,.5,-20),bg=Uq(8,8,9),TextSize=16})
-EX.BackgroundTransparency,EY.BackgroundTransparency=0.2,0.2
-local Fl=I(vp,"",{Position=UD(0,36,1,-20),Size=UD(1,-72,0,16),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
-local EZ=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,30),LayoutOrder=3,Parent=DP})
-local DQ=btn(EZ,"Auto Spin",{Size=UD(.48,0,1,0)})
-local FU=btn(EZ,"Reset Angle",{Size=UD(.48,0,1,0),Position=UDim2.fromScale(.52,0)})
-local E_=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=4,Parent=DP})
-I(E_,"Beam",{Size=UD(0,44,1,0),TextSize=14})
-local function Dn(Ah,FV,pos,Cw)
-local f=new("Frame",{BackgroundColor3=C.field,Position=pos,Size=Cw,Parent=Ah})
-H(f,5) N(f)
+local Da=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),Parent=GF})
+new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=Da})
+new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Da})
+K(Da,"Drag to rotate",{Size=UD(1,0,0,16),Color=C.dim,TextSize=12,LayoutOrder=1})
+local vp=new("ViewportFrame",{Size=UD(1,0,0,150),BackgroundColor3=Uq(9,9,11),BorderSizePixel=0,Ambient=Uq(170,170,180),LightColor=Color3.new(1,1,1),LightDirection=Vector3.new(-1,-1,-.6),Active=true,LayoutOrder=2,Parent=Da})
+E(vp,6)
+local EN=new("Camera",{FieldOfView=35,Parent=vp})
+vp.CurrentCamera=EN
+local EO=new("WorldModel",{Parent=vp})
+local Eh=btn(vp,"<",{Size=UF(28,40),Position=UD(0,4,.5,-20),bg=Uq(8,8,9),TextSize=16})
+local Ei=btn(vp,">",{Size=UF(28,40),Position=UD(1,-32,.5,-20),bg=Uq(8,8,9),TextSize=16})
+Eh.BackgroundTransparency,Ei.BackgroundTransparency=0.2,0.2
+local Fw=K(vp,"",{Position=UD(0,36,1,-20),Size=UD(1,-72,0,16),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
+local Ej=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,30),LayoutOrder=3,Parent=Da})
+local Db=btn(Ej,"Auto Spin",{Size=UD(.48,0,1,0)})
+local Fe=btn(Ej,"Reset Angle",{Size=UD(.48,0,1,0),Position=UDim2.fromScale(.52,0)})
+local Ek=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=4,Parent=Da})
+K(Ek,"Beam",{Size=UD(0,44,1,0),TextSize=14})
+local function Dz(Aq,Ff,pos,CB)
+local f=new("Frame",{BackgroundColor3=C.field,Position=pos,Size=CB,Parent=Aq})
+E(f,5) O(f)
 local l=btn(f,"<",{Size=UD(0,32,1,0),bg=Uq(8,8,9)})
 local r=btn(f,">",{Size=UD(0,32,1,0),Position=UD(1,-32,0,0),bg=Uq(8,8,9)})
-local txt=I(f,"",{Position=UD(0,36,0,0),Size=UD(1,-72,1,0),Align=Enum.TextXAlignment.Center,TextSize=14})
-l.MouseButton1Click:Connect(function() FV(-1) end)
-r.MouseButton1Click:Connect(function() FV(1) end)
+local txt=K(f,"",{Position=UD(0,36,0,0),Size=UD(1,-72,1,0),Align=Enum.TextXAlignment.Center,TextSize=14})
+l.MouseButton1Click:Connect(function() Ff(-1) end)
+r.MouseButton1Click:Connect(function() Ff(1) end)
 return txt
 end
-local function Do(V,cur,d)
-local idx=table.find(V,cur) or 1
-idx=(idx - 1+d)%#V+1
-return V[idx]
+local function EA(AC,cur,d)
+local idx=table.find(AC,cur) or 1
+idx=(idx - 1+d)%#AC+1
+return AC[idx]
 end
-W.beam=Dn(E_,function(d)
-E.beam=Do(GR,E.beam,d)
-E.preset=nil
-AC()
+W.beam=Dz(Ek,function(d)
+H.beam=EA(Ge,H.beam,d)
+H.preset=nil
+AG()
 end,UD(0,48,0,0),UD(1,-48,1,0))
-local Ax=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,12),LayoutOrder=5,Parent=DP})
-H(Ax,5) N(Ax)
-W.beamBar=new("Frame",{AnchorPoint=Vector2.new(0,.5),Position=UD(0,6,.5,0),Size=UD(1,-12,0,3),BorderSizePixel=0,Parent=Ax})
-I(DP,"Color Presets",{Size=UD(1,0,0,20),TextSize=14,LayoutOrder=6})
-local Cq=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,92),LayoutOrder=7,Parent=DP})
-new("UIGridLayout",{CellSize=UD(.25,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Cq})
+local BF=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,12),LayoutOrder=5,Parent=Da})
+E(BF,5) O(BF)
+W.beamBar=new("Frame",{AnchorPoint=Vector2.new(0,.5),Position=UD(0,6,.5,0),Size=UD(1,-12,0,3),BorderSizePixel=0,Parent=BF})
+K(Da,"Color Presets",{Size=UD(1,0,0,20),TextSize=14,LayoutOrder=6})
+local DE=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,92),LayoutOrder=7,Parent=Da})
+new("UIGridLayout",{CellSize=UD(.25,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=DE})
 W.presets={}
-for i,p in ipairs(Fb) do
-local b=btn(Cq,"",{LayoutOrder=i})
+for i,p in ipairs(Fm) do
+local b=btn(DE,"",{LayoutOrder=i})
 b.Text=""
-local t=I(b,p.n,{Size=UD(1,-4,0,28),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
+local t=K(b,p.n,{Size=UD(1,-4,0,28),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
 t.TextScaled=true
 new("UITextSizeConstraint",{MaxTextSize=13,MinTextSize=7,Parent=t})
 local b1=new("Frame",{BackgroundColor3=Color3.fromHex(p.body),BorderSizePixel=0,Position=UD(0,0,1,-4),Size=UD(.5,0,0,4),Parent=b})
@@ -2799,496 +3191,496 @@ local b2=new("Frame",{BackgroundColor3=Color3.fromHex(p.core),BorderSizePixel=0,
 local st=b:FindFirstChildOfClass("UIStroke")
 W.presets[p.n]=st
 b.MouseButton1Click:Connect(function()
-E.body.color,E.body.colorSet=Color3.fromHex(p.body),true
-E.core.color,E.core.colorSet=Color3.fromHex(p.core),true
-E.body.mat,E.core.mat=p.bm or "Default",p.cm or "Default"
-E.body.tex,E.core.tex="",""
-E.scopeColor=""
-E.preset=p.n
-AC()
+H.body.color,H.body.colorSet=Color3.fromHex(p.body),true
+H.core.color,H.core.colorSet=Color3.fromHex(p.core),true
+H.body.mat,H.core.mat=p.bm or "Default",p.cm or "Default"
+H.body.tex,H.core.tex="",""
+H.scopeColor=""
+H.preset=p.n
+AG()
 end)
 end
-local function CW(Bs,O)
-local sec=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=O,Parent=Dy})
+local function Cl(CA,Q)
+local sec=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=Q,Parent=EJ})
 new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=sec})
 new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=sec})
 new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,0),Parent=sec})
-local Bg=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=sec})
-I(Bg,Bs,{Size=UD(.4,0,1,0),TextSize=15})
-local DR=I(Bg,"",{Position=UDim2.fromScale(.4,0),Size=UDim2.fromScale(.6,1),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
-return sec,DR
+local Bn=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=sec})
+K(Bn,CA,{Size=UD(.4,0,1,0),TextSize=15})
+local Dc=K(Bn,"",{Position=UDim2.fromScale(.4,0),Size=UDim2.fromScale(.6,1),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
+return sec,Dc
 end
-local function row(sec,CZ,O)
-local r=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=O,Parent=sec})
-I(r,CZ,{Size=UD(0,72,1,0),Color=C.dim})
+local function row(sec,CM,Q)
+local r=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=Q,Parent=sec})
+K(r,CM,{Size=UD(0,72,1,0),Color=C.dim})
 return new("Frame",{BackgroundTransparency=1,Position=UD(0,76,0,0),Size=UD(1,-76,1,0),Parent=r})
 end
-local Ea=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=1,Parent=Dy})
-new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=Ea})
-new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Ea})
-local ED=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=Ea})
-I(ED,"Shot Cooldown",{Size=UD(.4,0,1,0),TextSize=15})
-I(ED,string.format("Server-enforced (%.1fs to %.1fs)",AP.MinCooldown,AP.MaxCooldown),{Position=UDim2.fromScale(.38,0),Size=UDim2.fromScale(.45,1),Color=C.dim,TextSize=11})
-W.cdVal=I(ED,"1.0s",{Position=UDim2.fromScale(.8,0),Size=UDim2.fromScale(.2,1),Align=Enum.TextXAlignment.Right,TextSize=15})
-local Eb=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,38),LayoutOrder=2,Parent=Ea})
-local Gl=btn(Eb,"-",{Size=UF(36,36),Position=UF(0,1)})
-local Gu=btn(Eb,"+",{Size=UF(36,36),Position=UD(1,-36,0,1)})
-local At=new("Frame",{BackgroundColor3=C.field,BorderSizePixel=0,Position=UD(0,46,.5,-3),Size=UD(1,-92,0,6),Parent=Eb})
-H(At,3)
-W.cdFill=new("Frame",{BackgroundColor3=C.text,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=At})
-H(W.cdFill,3)
-W.cdKnob=new("Frame",{BackgroundColor3=C.text,AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(10,22),BorderSizePixel=0,Parent=At})
-H(W.cdKnob,3)
-local Gm=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(0,46,0,0),Size=UD(1,-92,1,0),Parent=Eb})
-local function A_(v)
-E.cooldown=math.floor(math.clamp(v,AP.MinCooldown,AP.MaxCooldown)*10+0.5)/10
-AC()
+local El=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=1,Parent=EJ})
+new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=El})
+new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=El})
+local EP=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=El})
+K(EP,"Shot Cooldown",{Size=UD(.4,0,1,0),TextSize=15})
+K(EP,string.format("Server-enforced (%.1fs to %.1fs)",AU.MinCooldown,AU.MaxCooldown),{Position=UDim2.fromScale(.38,0),Size=UDim2.fromScale(.45,1),Color=C.dim,TextSize=11})
+W.cdVal=K(EP,"1.0s",{Position=UDim2.fromScale(.8,0),Size=UDim2.fromScale(.2,1),Align=Enum.TextXAlignment.Right,TextSize=15})
+local Em=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,38),LayoutOrder=2,Parent=El})
+local Gy=btn(Em,"-",{Size=UF(36,36),Position=UF(0,1)})
+local HJ=btn(Em,"+",{Size=UF(36,36),Position=UD(1,-36,0,1)})
+local BC=new("Frame",{BackgroundColor3=C.field,BorderSizePixel=0,Position=UD(0,46,.5,-3),Size=UD(1,-92,0,6),Parent=Em})
+E(BC,3)
+W.cdFill=new("Frame",{BackgroundColor3=C.text,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=BC})
+E(W.cdFill,3)
+W.cdKnob=new("Frame",{BackgroundColor3=C.text,AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(10,22),BorderSizePixel=0,Parent=BC})
+E(W.cdKnob,3)
+local Gz=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(0,46,0,0),Size=UD(1,-92,1,0),Parent=Em})
+local function Ai(v)
+H.cooldown=math.floor(math.clamp(v,AU.MinCooldown,AU.MaxCooldown)*10+0.5)/10
+AG()
 end
-Gl.MouseButton1Click:Connect(function() A_(E.cooldown - 0.1) end)
-Gu.MouseButton1Click:Connect(function() A_(E.cooldown+0.1) end)
-BN(Gm,function(pos)
-local f=math.clamp((pos.X - At.AbsolutePosition.X)/math.max(At.AbsoluteSize.X,1),0,1)
-A_(AP.MinCooldown+(AP.MaxCooldown - AP.MinCooldown)*f)
-end,Dy)
-local Ab=new("Frame",{Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(250,270),BackgroundColor3=Uq(16,16,18),BorderSizePixel=0,ZIndex=50,Parent=gui})
-H(Ab,8) N(Ab)
-I(Ab,"Color Picker",{Position=UF(14,8),Size=UD(1,-60,0,24),TextSize=15})
-local GM=btn(Ab,"X",{Size=UF(28,28),Position=UD(1,-38,0,8)})
-local Bc=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,42),Size=UD(1,-28,0,130),BorderSizePixel=0,BackgroundColor3=Color3.new(1,0,0),ClipsDescendants=true,Parent=Ab})
-H(Bc,4)
-local wf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Bc})
+Gy.MouseButton1Click:Connect(function() Ai(H.cooldown - 0.1) end)
+HJ.MouseButton1Click:Connect(function() Ai(H.cooldown+0.1) end)
+BW(Gz,function(pos)
+local f=math.clamp((pos.X - BC.AbsolutePosition.X)/math.max(BC.AbsoluteSize.X,1),0,1)
+Ai(AU.MinCooldown+(AU.MaxCooldown - AU.MinCooldown)*f)
+end,EJ)
+local Ak=new("Frame",{Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(250,270),BackgroundColor3=Uq(16,16,18),BorderSizePixel=0,ZIndex=50,Parent=gui})
+E(Ak,8) O(Ak)
+K(Ak,"Color Picker",{Position=UF(14,8),Size=UD(1,-60,0,24),TextSize=15})
+local G_=btn(Ak,"X",{Size=UF(28,28),Position=UD(1,-38,0,8)})
+local Bh=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,42),Size=UD(1,-28,0,130),BorderSizePixel=0,BackgroundColor3=Color3.new(1,0,0),ClipsDescendants=true,Parent=Ak})
+E(Bh,4)
+local wf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Bh})
 new("UIGradient",{Transparency=NumberSequence.new(0,1),Parent=wf})
-local bf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(0,0,0),Parent=Bc})
+local bf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(0,0,0),Parent=Bh})
 new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(1,0),Parent=bf})
-local FW=new("Frame",{Size=UF(12,12),BackgroundTransparency=1,Parent=Bc})
-H(FW,6) N(FW,Color3.new(1,1,1),2)
-local CK=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,182),Size=UD(1,-28,0,18),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Ab})
-H(CK,4)
+local Fg=new("Frame",{Size=UF(12,12),BackgroundTransparency=1,Parent=Bh})
+E(Fg,6) O(Fg,Color3.new(1,1,1),2)
+local CV=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,182),Size=UD(1,-28,0,18),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Ak})
+E(CV,4)
 new("UIGradient",{Color=ColorSequence.new({
 ColorSequenceKeypoint.new(0,Color3.fromHSV(0,1,1)),ColorSequenceKeypoint.new(1/6,Color3.fromHSV(1/6,1,1)),
 ColorSequenceKeypoint.new(2/6,Color3.fromHSV(2/6,1,1)),ColorSequenceKeypoint.new(3/6,Color3.fromHSV(3/6,1,1)),
 ColorSequenceKeypoint.new(4/6,Color3.fromHSV(4/6,1,1)),ColorSequenceKeypoint.new(5/6,Color3.fromHSV(5/6,1,1)),
-ColorSequenceKeypoint.new(1,Color3.fromHSV(0,1,1))}),Parent=CK})
-local EE=new("Frame",{Size=UD(0,4,1,4),Position=UD(0,0,0,-2),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=CK})
-H(EE,2) N(EE,Color3.new(0,0,0),1)
-local EF=new("Frame",{Position=UF(14,214),Size=UF(40,40),BorderSizePixel=0,Parent=Ab})
-H(EF,6) N(EF)
-local GN=I(Ab,"#FFFFFF",{Position=UF(64,214),Size=UD(1,-78,0,40),TextSize=16})
-local By,ph,ps,pv="body",0,0,1
-local function Cr(key,c)
-local d=E[key]
+ColorSequenceKeypoint.new(1,Color3.fromHSV(0,1,1))}),Parent=CV})
+local EQ=new("Frame",{Size=UD(0,4,1,4),Position=UD(0,0,0,-2),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=CV})
+E(EQ,2) O(EQ,Color3.new(0,0,0),1)
+local ER=new("Frame",{Position=UF(14,214),Size=UF(40,40),BorderSizePixel=0,Parent=Ak})
+E(ER,6) O(ER)
+local Ga=K(Ak,"#FFFFFF",{Position=UF(64,214),Size=UD(1,-78,0,40),TextSize=16})
+local CJ,ph,ps,pv="body",0,0,1
+local function DF(key,c)
+local d=H[key]
 d.color,d.colorSet=c,true
-E.preset=nil
-AC()
+H.preset=nil
+AG()
 end
-local function Bd()
+local function Bi()
 local c=Color3.fromHSV(ph,ps,pv)
-Bc.BackgroundColor3=Color3.fromHSV(ph,1,1)
-FW.Position=UD(ps,-6,1 - pv,-6)
-EE.Position=UD(ph,-2,0,-2)
-EF.BackgroundColor3=c
-GN.Text="#" .. c:ToHex():upper()
+Bh.BackgroundColor3=Color3.fromHSV(ph,1,1)
+Fg.Position=UD(ps,-6,1 - pv,-6)
+EQ.Position=UD(ph,-2,0,-2)
+ER.BackgroundColor3=c
+Ga.Text="#" .. c:ToHex():upper()
 end
-local function DD()
-Cr(By,Color3.fromHSV(ph,ps,pv))
-Bd()
+local function DP()
+DF(CJ,Color3.fromHSV(ph,ps,pv))
+Bi()
 end
-BN(Bc,function(pos)
-ps=math.clamp((pos.X - Bc.AbsolutePosition.X)/Bc.AbsoluteSize.X,0,1)
-pv=1 - math.clamp((pos.Y - Bc.AbsolutePosition.Y)/Bc.AbsoluteSize.Y,0,1)
-DD()
+BW(Bh,function(pos)
+ps=math.clamp((pos.X - Bh.AbsolutePosition.X)/Bh.AbsoluteSize.X,0,1)
+pv=1 - math.clamp((pos.Y - Bh.AbsolutePosition.Y)/Bh.AbsoluteSize.Y,0,1)
+DP()
 end)
-BN(CK,function(pos)
-ph=math.clamp((pos.X - CK.AbsolutePosition.X)/CK.AbsoluteSize.X,0,.999)
-DD()
+BW(CV,function(pos)
+ph=math.clamp((pos.X - CV.AbsolutePosition.X)/CV.AbsoluteSize.X,0,.999)
+DP()
 end)
-GM.MouseButton1Click:Connect(function() Ab.Visible=false end)
-local function EG(key)
-By=key
-ph,ps,pv=E[key].color:ToHSV()
-Bd()
-Ab.Visible=true
+G_.MouseButton1Click:Connect(function() Ak.Visible=false end)
+local function ES(key)
+CJ=key
+ph,ps,pv=H[key].color:ToHSV()
+Bi()
+Ak.Visible=true
 end
-local function Bz(Bs,key,O)
-local sec,DR=CW(Bs,O)
+local function CK(CA,key,Q)
+local sec,Dc=Cl(CA,Q)
 local w=W[key]
-w.note=DR
+w.note=Dc
 local r1=row(sec,"Color",2)
 local box=new("Frame",{BackgroundColor3=C.field,Size=UD(0,112,1,0),Parent=r1})
-H(box,5) N(box)
+E(box,5) O(box)
 w.sw=new("TextButton",{Text="",AutoButtonColor=false,Position=UD(0,6,.5,-11),Size=UF(22,22),BorderSizePixel=0,Parent=box})
-H(w.sw,4) N(w.sw)
-w.hex=new("TextBox",{Text="",PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=Dr,TextSize=13,TextColor3=C.text,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Position=UD(0,34,0,0),Size=UD(1,-38,1,0),Parent=box})
+E(w.sw,4) O(w.sw)
+w.hex=new("TextBox",{Text="",PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=Df,TextSize=13,TextColor3=C.text,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Position=UD(0,34,0,0),Size=UD(1,-38,1,0),Parent=box})
 local sc=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=UD(0,120,0,0),Size=UD(1,-120,1,0),ScrollBarThickness=0,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.X,ScrollingDirection=Enum.ScrollingDirection.X,Parent=r1})
 new("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,Padding=UDim.new(0,5),VerticalAlignment=Enum.VerticalAlignment.Center,Parent=sc})
-for i,hx in ipairs(Er) do
+for i,hx in ipairs(FC) do
 local s=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.fromHex(hx),Size=UF(24,24),BorderSizePixel=0,LayoutOrder=i,Parent=sc})
-H(s,5)
-s.MouseButton1Click:Connect(function() Cr(key,Color3.fromHex(hx)) end)
+E(s,5)
+s.MouseButton1Click:Connect(function() DF(key,Color3.fromHex(hx)) end)
 end
-w.sw.MouseButton1Click:Connect(function() EG(key) end)
+w.sw.MouseButton1Click:Connect(function() ES(key) end)
 w.hex.FocusLost:Connect(function()
 local t=w.hex.Text:gsub("#",""):gsub("%s","")
 local ok,c=pcall(Color3.fromHex,t)
-if ok and #t==6 then Cr(key,c) else BU() end
+if ok and #t==6 then DF(key,c) else B_() end
 end)
 local r2=row(sec,"Texture ID",3)
-w.tex=new("TextBox",{Text="",PlaceholderText="Default mask (Image or Decal ID)",PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=Dr,TextSize=12,TextColor3=C.text,BackgroundColor3=C.field,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-68,1,0),Parent=r2})
-H(w.tex,5) N(w.tex)
+w.tex=new("TextBox",{Text="",PlaceholderText="Default mask (Image or Decal ID)",PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=Df,TextSize=12,TextColor3=C.text,BackgroundColor3=C.field,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-68,1,0),Parent=r2})
+E(w.tex,5) O(w.tex)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=w.tex})
 local clr=btn(r2,"Clear",{Size=UD(0,60,1,0),Position=UD(1,-60,0,0)})
 w.tex.FocusLost:Connect(function()
-E[key].tex=w.tex.Text:match("%d+") or ""
-E.preset=nil
-AC()
+H[key].tex=w.tex.Text:match("%d+") or ""
+H.preset=nil
+AG()
 end)
-clr.MouseButton1Click:Connect(function() E[key].tex="" AC() end)
+clr.MouseButton1Click:Connect(function() H[key].tex="" AG() end)
 local r3=row(sec,"Material",4)
-w.mat=Dn(r3,function(d)
-E[key].mat=Do(Ef,E[key].mat,d)
-E.preset=nil
-AC()
+w.mat=Dz(r3,function(d)
+H[key].mat=EA(Eq,H[key].mat,d)
+H.preset=nil
+AG()
 end,UD(),UD(1,0,1,0))
 end
-Bz("Body","body",2)
-Bz("Core","core",3)
+CK("Body","body",2)
+CK("Core","core",3)
 do
-local sec,DR=CW("Scope Colors",4)
-W.scope={note=DR,btns={}}
-local Dp=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,144),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(1/6,-5,0,30),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Dp})
-local function Gn(AU,O,bg,CZ)
-local b=btn(Dp,CZ,{LayoutOrder=O,bg=bg,TextSize=11})
-W.scope.btns[AU]=b:FindFirstChildOfClass("UIStroke")
+local sec,Dc=Cl("Scope Colors",4)
+W.scope={note=Dc,btns={}}
+local EB=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,144),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(1/6,-5,0,30),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EB})
+local function HA(AZ,Q,bg,CM)
+local b=btn(EB,CM,{LayoutOrder=Q,bg=bg,TextSize=11})
+W.scope.btns[AZ]=b:FindFirstChildOfClass("UIStroke")
 b.MouseButton1Click:Connect(function()
-E.scopeColor=AU=="NONE" and "" or AU
-E.preset=nil
-AC()
+H.scopeColor=AZ=="NONE" and "" or AZ
+H.preset=nil
+AG()
 end)
 end
-Gn("NONE",1,C.field,"OFF")
-for i,n in ipairs(DU) do Gn(n,i+1,AD[n].color,"") end
+HA("NONE",1,C.field,"OFF")
+for i,n in ipairs(Dg) do HA(n,i+1,AI[n].color,"") end
 local sr=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=3,Parent=sec})
-W.scope.solidT=Ar(sr,true,function(v)
-E.solid=v
-AC()
+W.scope.solidT=BA(sr,true,function(v)
+H.solid=v
+AG()
 end,{Position=UD(0,0,.5,-15)})
-I(sr,"Plain colour on the weapon (no pattern)",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
+K(sr,"Plain colour on the weapon (no pattern)",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
 local pr=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=4,Parent=sec})
-W.scope.plasticT=Ar(pr,false,function(v)
-E.plastic=v
-AC()
+W.scope.plasticT=BA(pr,false,function(v)
+H.plastic=v
+AG()
 end,{Position=UD(0,0,.5,-15)})
-I(pr,"Hidden / see-through weapon",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
+K(pr,"Hidden / see-through weapon",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
 end
 do
-local sec,DR=CW("Ready Textures",5)
-W.tex={note=DR,btns={},tiles={}}
-local GO=math.ceil(#AL/2)
-local Dp=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,GO*58),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(.5,-4,0,52),CellPadding=UF(8,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Dp})
-for i,t in ipairs(AL) do
-local b=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,LayoutOrder=i,Parent=Dp})
-H(b,7)
+local sec,Dc=Cl("Ready Textures",5)
+W.tex={note=Dc,btns={},tiles={}}
+local Gb=math.ceil(#AP/2)
+local EB=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gb*58),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(.5,-4,0,52),CellPadding=UF(8,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EB})
+for i,t in ipairs(AP) do
+local b=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,LayoutOrder=i,Parent=EB})
+E(b,7)
 new("UIGradient",{Color=ColorSequence.new(t.c1,t.c2),Rotation=35,Parent=b})
-W.tex.btns[t.id]=N(b)
+W.tex.btns[t.id]=O(b)
 W.tex.tiles[t.id]=b
-local nm=I(b,t.n,{Position=UF(8,6),Size=UD(1,-16,0,18),TextSize=13})
+local nm=K(b,t.n,{Position=UF(8,6),Size=UD(1,-16,0,18),TextSize=13})
 nm.TextStrokeTransparency=0.4
-local Gv=I(b,t.id,{Position=UF(8,28),Size=UD(1,-16,0,16),TextSize=10})
-Gv.TextStrokeTransparency=0.5
+local HK=K(b,t.id,{Position=UF(8,28),Size=UD(1,-16,0,16),TextSize=10})
+HK.TextStrokeTransparency=0.5
 b.MouseButton1Click:Connect(function()
-local d=E.body
+local d=H.body
 d.tex,d.mat,d.colorSet=t.id,"Default",false
-E.core.tex=""
-E.scopeColor=""
-E.preset=nil
-AC()
+H.core.tex=""
+H.scopeColor=""
+H.preset=nil
+AG()
 end)
 end
 end
 do
-local function GA(Bs,O,Gw,GO,V)
-local sec,DR=CW(Bs,O)
-DR.Text="selected item"
-local Dp=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,GO*48),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(1/Gw,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Dp})
-for i,l in ipairs(V) do
-local b=btn(Dp,"",{LayoutOrder=i})
-local t=I(b,l[1],{Size=UD(1,-4,0,34),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
+local function GM(CA,Q,GY,Gb,AC)
+local sec,Dc=Cl(CA,Q)
+Dc.Text="selected item"
+local EB=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gb*48),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(1/GY,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EB})
+for i,l in ipairs(AC) do
+local b=btn(EB,"",{LayoutOrder=i})
+local t=K(b,l[1],{Size=UD(1,-4,0,34),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
 t.TextScaled=true
 new("Frame",{BackgroundColor3=Color3.fromHex(l[2]),BorderSizePixel=0,Position=UD(0,0,1,-5),Size=UD(1,0,0,5),Parent=b})
 b.MouseButton1Click:Connect(function()
-if not E then J.Text="Pick an item first" return end
-E.scopeColor,E.preset,E.core.tex="",nil,""
-E.body.tex,E.body.mat,E.body.colorSet=l[3],"Default",false
-AC()
+if not H then J.Text="Pick an item first" return end
+H.scopeColor,H.preset,H.core.tex="",nil,""
+H.body.tex,H.body.mat,H.body.colorSet=l[3],"Default",false
+AG()
 end)
 end
 end
-GA("Broom Textures",6,4,2,{
+GM("Broom Textures",6,4,2,{
 {"Lime","3CD02A","104437472764242"},{"Ice Blue","6AB6F0","126412563030728"},
 {"Pink Kitty","FF7FB8","86455199887917"},{"Egypt","E0A92E","136986804955130"},
 {"Candy Blue","2F6FE0","125024384568496"},{"Shiny Gold","F1C75A","101383258539327"},
 {"Starry Gold","1830A8","116904316378100"},{"Snowman","BFE4F7","122628158301623"}})
-GA("C4 Textures",7,5,2,{
+GM("C4 Textures",7,5,2,{
 {"Starry Gold","1830A8","102292839957728"},{"Lime","5CD535","125742465532490"},
 {"Snowman","BFE4F7","111747285388398"},{"Midas Green","1E8C4A","115785730265919"},
 {"Green Black","0F5A32","91866262913387"},{"Purple Gold","7B4FC8","128349867705217"},
 {"Kitty","FF7FB8","85669436514953"},{"Egypt","E0A92E","134703304774187"},
 {"Red Silver","D02A3A","81352833478713"},{"Candy Pink","F59AB8","94668114517132"}})
 end
-local Ec=I(gui,"A SELECT    L1 / R1 COOLDOWN    X SPIN    RS ROTATE    B CLOSE",{Visible=false,AnchorPoint=Vector2.new(.5,1),Position=UD(.5,0,1,-8),Size=UF(520,24),Align=Enum.TextXAlignment.Center,TextSize=14})
-Ec.Visible=false
-Ec.AnchorPoint=Vector2.new(.5,1)
-local DS=btn(gui,"FLUX",{Size=UF(50,34),Position=UD(0,8,.5,70),TextSize=12})
-function BU()
-if not E then return end
+local En=K(gui,"A SELECT    L1 / R1 COOLDOWN    X SPIN    RS ROTATE    B CLOSE",{Visible=false,AnchorPoint=Vector2.new(.5,1),Position=UD(.5,0,1,-8),Size=UF(520,24),Align=Enum.TextXAlignment.Center,TextSize=14})
+En.Visible=false
+En.AnchorPoint=Vector2.new(.5,1)
+local Dd=btn(gui,"FLUX",{Size=UF(50,34),Position=UD(0,8,.5,70),TextSize=12})
+function B_()
+if not H then return end
 for _,key in ipairs({"body","core"}) do
-local d,w=E[key],W[key]
-local BC=d.mat~="Default"
+local d,w=H[key],W[key]
+local BL=d.mat~="Default"
 w.sw.BackgroundColor3=d.color
 w.hex.Text="#" .. d.color:ToHex():upper()
-w.tex.TextEditable=not BC
-w.tex.Text=BC and "" or d.tex
-w.tex.PlaceholderText=BC and "Hidden while material is active" or "Default mask (Image or Decal ID)"
+w.tex.TextEditable=not BL
+w.tex.Text=BL and "" or d.tex
+w.tex.PlaceholderText=BL and "Hidden while material is active" or "Default mask (Image or Decal ID)"
 w.mat.Text=d.mat
 if key=="body" then
-w.note.Text=BC and ("Texture hidden: " .. d.mat) or ""
+w.note.Text=BL and ("Texture hidden: " .. d.mat) or ""
 else
 w.note.Text="Tinted finish (shared mesh)"
 end
 end
-local f=(E.cooldown - AP.MinCooldown)/(AP.MaxCooldown - AP.MinCooldown)
-W.cdVal.Text=string.format("%.1fs",E.cooldown)
+local f=(H.cooldown - AU.MinCooldown)/(AU.MaxCooldown - AU.MinCooldown)
+W.cdVal.Text=string.format("%.1fs",H.cooldown)
 W.cdFill.Size=UD(f,0,1,0)
 W.cdKnob.Position=UD(f,0,.5,0)
-W.beam.Text=E.beam
-W.beamBar.BackgroundColor3=Ei(E)
-W.beamBar.Size=UD(1,-12,0,math.clamp(math.floor(2*(CY[E.beam] or 1)+0.5),1,7))
+W.beam.Text=H.beam
+W.beamBar.BackgroundColor3=Es(H)
+W.beamBar.Size=UD(1,-12,0,math.clamp(math.floor(2*(Cn[H.beam] or 1)+0.5),1,7))
 for n,st in pairs(W.presets) do
-st.Color=(E.preset==n) and C.text or C.stroke
-st.Thickness=(E.preset==n) and 2 or 1
+st.Color=(H.preset==n) and C.text or C.stroke
+st.Thickness=(H.preset==n) and 2 or 1
 end
 for n,st in pairs(W.scope.btns) do
-local on=(n=="NONE" and E.scopeColor=="") or E.scopeColor==n
+local on=(n=="NONE" and H.scopeColor=="") or H.scopeColor==n
 st.Color=on and C.text or C.stroke
 st.Thickness=on and 2 or 1
 end
-W.scope.plasticT.set(E.plastic)
-W.scope.solidT.set(E.solid~=false)
-local Ed
-for _,t in ipairs(AL) do
-local on=E.body.tex==t.id and E.scopeColor=="" and E.body.mat=="Default" and not E.body.colorSet
+W.scope.plasticT.set(H.plastic)
+W.scope.solidT.set(H.solid~=false)
+local Eo
+for _,t in ipairs(AP) do
+local on=H.body.tex==t.id and H.scopeColor=="" and H.body.mat=="Default" and not H.body.colorSet
 W.tex.btns[t.id].Color=on and C.text or C.stroke
 W.tex.btns[t.id].Thickness=on and 2 or 1
-if on then Ed=t.n end
+if on then Eo=t.n end
 end
-W.tex.note.Text=Ed or "Tap one to apply"
-Fl.Text=(U and U.Name or "No item") .. CE
-W.scope.note.Text=E.scopeColor~="" and (E.scopeColor:gsub("_"," ")) or "Scope skin / solid colour on other items"
-local FX=AK and sig(E)==sig(AK)
-FE.Text=FX and "SAVED" or "MODIFIED"
-FE.TextColor3=FX and C.dim or C.text
-Bt.Text=FX and "Applied" or ("Apply to " .. (U and U.Name or "weapon"))
-Bt.BackgroundColor3=FX and C.field or Color3.new(1,1,1)
-Bt.TextColor3=FX and C.dim or Color3.new(0,0,0)
-Bs.Text=U and U.Name:upper() or "FLUXSCOPE"
+W.tex.note.Text=Eo or "Tap one to apply"
+Fw.Text=(T and T.Name or "No item") .. CQ
+W.scope.note.Text=H.scopeColor~="" and (H.scopeColor:gsub("_"," ")) or "Scope skin / solid colour on other items"
+local Fh=AJ and sig(H)==sig(AJ)
+FO.Text=Fh and "SAVED" or "MODIFIED"
+FO.TextColor3=Fh and C.dim or C.text
+CC.Text=Fh and "Applied" or ("Apply to " .. (T and T.Name or "weapon"))
+CC.BackgroundColor3=Fh and C.field or Color3.new(1,1,1)
+CC.TextColor3=Fh and C.dim or Color3.new(0,0,0)
+CA.Text=T and T.Name:upper() or "FLUXSCOPE"
 end
-function AC()
-BU()
-if Q.model then pcall(Am,Q.model,E) end
+function AG()
+B_()
+if u.model then pcall(AL,u.model,H) end
 end
-local function DT()
-if Q.model then Q.model:Destroy() Q.model=nil end
+local function De()
+if u.model then u.model:Destroy() u.model=nil end
 end
-local function Af()
-DT()
-if not U then return end
-pcall(Ak,U)
-local Cs
-pcall(function() U.Archivable=true Cs=U:Clone() end)
-if not Cs then return end
-local Go={}
-for _,d in ipairs(Cs:GetDescendants()) do
+local function Ac()
+De()
+if not T then return end
+pcall(A_,T)
+local Az
+pcall(function() T.Archivable=true Az=T:Clone() end)
+if not Az then return end
+local FB={}
+for _,d in ipairs(Az:GetDescendants()) do
 if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("Humanoid") or d:IsA("Animator") or d:IsA("AnimationController") then
-table.insert(Go,d)
+table.insert(FB,d)
 end
 end
-for _,d in ipairs(Go) do d:Destroy() end
-local CA=Instance.new("Model")
-if Cs:IsA("BasePart") then
-Cs.Parent=CA
+for _,d in ipairs(FB) do d:Destroy() end
+local AY=Instance.new("Model")
+if Az:IsA("BasePart") then
+Az.Parent=AY
 else
-for _,c in ipairs(Cs:GetChildren()) do c.Parent=CA end
-Cs:Destroy()
+for _,c in ipairs(Az:GetChildren()) do c.Parent=AY end
+Az:Destroy()
 end
-for _,d in ipairs(CA:GetDescendants()) do
+for _,d in ipairs(AY:GetDescendants()) do
 if d:IsA("BasePart") then d.Anchored=true d.CanCollide=false d.Massless=true end
 end
-CA.Parent=EC
-local ok,cf,Cw=pcall(function() return CA:GetBoundingBox() end)
-if not ok then CA:Destroy() return end
-CA.WorldPivot=cf
-CA:PivotTo(CFrame.new())
-local GP=math.max(Cw.Magnitude/2,0.5)
-local Fi=GP/math.tan(math.rad(EB.FieldOfView/2))*1.1
-EB.CFrame=CFrame.lookAt(Vector3.new(0,0,Fi),Vector3.zero)
-Q.base=Cw.Z>Cw.X and math.rad(90) or 0
-Q.yaw,Q.pitch=Q.base,0.1
-Q.model=CA
+AY.Parent=EO
+local ok,cf,CB=pcall(function() return AY:GetBoundingBox() end)
+if not ok then AY:Destroy() return end
+AY.WorldPivot=cf
+AY:PivotTo(CFrame.new())
+local EM=math.max(CB.Magnitude/2,0.5)
+local Ew=EM/math.tan(math.rad(EN.FieldOfView/2))*1.1
+EN.CFrame=CFrame.lookAt(Vector3.new(0,0,Ew),Vector3.zero)
+u.base=CB.Z>CB.X and math.rad(90) or 0
+u.yaw,u.pitch=u.base,0.1
+u.model=AY
 end
-local BZ
-BN(vp,function(pos)
-if BZ then
-Q.yaw+=(pos.X - BZ.X)*0.012
-Q.pitch=math.clamp(Q.pitch+(pos.Y - BZ.Y)*0.012,-1.2,1.2)
+local Bd
+BW(vp,function(pos)
+if Bd then
+u.yaw+=(pos.X - Bd.X)*0.012
+u.pitch=math.clamp(u.pitch+(pos.Y - Bd.Y)*0.012,-1.2,1.2)
 end
-BZ=Vector2.new(pos.X,pos.Y)
-end,Fu,function() BZ=nil end)
-local Ct
-local BT
-local BB=""
-local FY=0
-local Dq=0
-local function Gx(dt)
-FY+=dt
-if FY>0.5 then
-FY=0
-if SET.autoSwitch and DY(U) and U.Parent~=K.Character and not DY(AR) and AK and sig(E)==sig(AK) then
-local CF=Cc(false,nil)
-if CF and CF~=U and DF(CF)>DF(U) then
-BT(false,CF)
-Af()
-J.Text="Weapon found." .. BB
-AC()
+Bd=Vector2.new(pos.X,pos.Y)
+end,GF,function() Bd=nil end)
+local DG
+local BJ
+local BK=""
+local Fi=0
+local EC=0
+local function HL(dt)
+Fi+=dt
+if Fi>0.5 then
+Fi=0
+if SET.autoSwitch and Cq(T) and T.Parent~=I.Character and not Cq(AM) and AJ and sig(H)==sig(AJ) then
+local CR=Cs(false,nil)
+if CR and CR~=T and DQ(CR)>DQ(T) then
+BJ(false,CR)
+Ac()
+J.Text="Weapon found." .. BK
+AG()
 end
 end
-if not DY(U) then
-local Ee=os.clock() - Dq>3
-if Ee then Dq=os.clock() end
+if not Cq(T) then
+local Ep=os.clock() - EC>3
+if Ep then EC=os.clock() end
 local t
 if next(MM.last) then
-for _,e in ipairs(Bn(false)) do
+for _,e in ipairs(Bu(false)) do
 for id in pairs(MM.idsOf(e.inst)) do
 if MM.last[id] then t=e.inst break end
 end
 if t then break end
 end
 end
-t=t or Cc(Ee,Br)
+t=t or Cs(Ep,Bz)
 if t then
-AR=nil
-BT(false,t)
-Af()
-J.Text="Weapon found." .. BB
-AC()
+AM=nil
+BJ(false,t)
+Ac()
+J.Text="Weapon found." .. BK
+AG()
 end
 end
 end
-if not Q.model then return end
-if Ao and not BZ then Q.yaw+=dt*0.9 end
+if not u.model then return end
+if Au and not Bd then u.yaw+=dt*0.9 end
 if UIS.GamepadEnabled then
-local ok,GQ=pcall(function() return UIS:GetGamepadState(Enum.UserInputType.Gamepad1) end)
+local ok,Gc=pcall(function() return UIS:GetGamepadState(Enum.UserInputType.Gamepad1) end)
 if ok then
-for _,s in ipairs(GQ) do
+for _,s in ipairs(Gc) do
 if s.KeyCode==Enum.KeyCode.Thumbstick2 then
-Q.yaw+=s.Position.X*dt*3
-Q.pitch=math.clamp(Q.pitch - s.Position.Y*dt*2,-1.2,1.2)
+u.yaw+=s.Position.X*dt*3
+u.pitch=math.clamp(u.pitch - s.Position.Y*dt*2,-1.2,1.2)
 end
 end
 end
 end
-Q.model:PivotTo(CFrame.Angles(0,Q.yaw,0)*CFrame.Angles(Q.pitch,0,0))
+u.model:PivotTo(CFrame.Angles(0,u.yaw,0)*CFrame.Angles(u.pitch,0,0))
 end
-function BT(CC,FZ)
-CE=""
-if FZ then
-U=FZ
-elseif DY(AR) then
-U=AR
+function BJ(CO,Fj)
+CQ=""
+if Fj then
+T=Fj
+elseif Cq(AM) then
+T=AM
 else
-AR=nil
-U=Cc(CC,Br)
+AM=nil
+T=Cs(CO,Bz)
 end
-BB=""
-if U then
-Br=Av(U.Name)
-MM.last=MM.idsOf(U)
-Ak(U)
-local b,c=Cd(U)
-local DE=""
-for _,d in ipairs(Aj(U)) do
+BK=""
+if T then
+Bz=Am(T.Name)
+MM.last=MM.idsOf(T)
+A_(T)
+local b,c=Ct(T)
+local AO=""
+for _,d in ipairs(AQ(T)) do
 if d:IsA("MeshPart") and d:GetAttribute("FluxScope") then
-DE=" [" .. d:GetAttribute("FluxScope") .. "]"
+AO=" [" .. d:GetAttribute("FluxScope") .. "]"
 break
 end
 end
-BB=string.format(" (%d body / %d core parts)%s",#b,#c,DE)
-local def=BE(U)
-AK=AI[Br] and DV(AI[Br]) or def
+BK=string.format(" (%d body / %d core parts)%s",#b,#c,AO)
+local def=Aa(T)
+AJ=N[Bz] and C_(N[Bz]) or def
 else
-AK=BE(nil)
+AJ=Aa(nil)
 end
-E=DV(AK)
+H=C_(AJ)
 end
-local function GB(dir)
-local V=Bn(true)
-if #V==0 then
+local function GN(dir)
+local AC=Bu(true)
+if #AC==0 then
 J.Text="No items found. Equip something first."
 return
 end
-table.sort(V,function(a,b)
-local ra,rb=Bm[a.src],Bm[b.src]
+table.sort(AC,function(a,b)
+local ra,rb=Bt[a.src],Bt[b.src]
 if ra~=rb then return ra>rb end
 local na,nb=a.inst.Name:lower(),b.inst.Name:lower()
 if na~=nb then return na<nb end
 return a.ord<b.ord
 end)
 local idx=0
-for i,e in ipairs(V) do
-if e.inst==U then idx=i break end
+for i,e in ipairs(AC) do
+if e.inst==T then idx=i break end
 end
 if idx==0 and dir<0 then idx=1 end
-idx=(idx - 1+dir)%#V+1
-local FQ=V[idx]
-AR=FQ.inst
-BT(false,AR)
-CE=string.format("  %d/%d",idx,#V)
-Af()
-AC()
-J.Text=string.format("%s [%s]%s",FQ.inst.Name,FQ.src,BB)
+idx=(idx - 1+dir)%#AC+1
+local FZ=AC[idx]
+AM=FZ.inst
+BJ(false,AM)
+CQ=string.format("  %d/%d",idx,#AC)
+Ac()
+AG()
+J.Text=string.format("%s [%s]%s",FZ.inst.Name,FZ.src,BK)
 end
-local function Aw()
-BT(true)
-Af()
-Aa.Visible=true
-Ec.Visible=UIS.GamepadEnabled
-J.Text=U and ("Ready." .. BB) or "Waiting for your weapon... (use the < > arrows)"
-AC()
-if not Ct then Ct=AG.RenderStepped:Connect(Gx) end
+local function BE()
+BJ(true)
+Ac()
+Aj.Visible=true
+En.Visible=UIS.GamepadEnabled
+J.Text=T and ("Ready." .. BK) or "Waiting for your weapon... (use the < > arrows)"
+AG()
+if not DG then DG=AF.RenderStepped:Connect(HL) end
 end
-local function F_()
-Aa.Visible=false
+local function Fk()
+Aj.Visible=false
 AN.Visible=false
-Ab.Visible=false
-Ec.Visible=false
-if Ct then Ct:Disconnect() Ct=nil end
+Ak.Visible=false
+En.Visible=false
+if DG then DG:Disconnect() DG=nil end
 end
-local function Fa() if Aa.Visible then F_() else Aw() end end
-FD.MouseButton1Click:Connect(F_)
-DS.MouseButton1Click:Connect(function()
+local function Fl() if Aj.Visible then Fk() else BE() end end
+FN.MouseButton1Click:Connect(Fk)
+Dd.MouseButton1Click:Connect(function()
 if BR.moved then BR.moved=false return end
-Fa()
+Fl()
 end)
 BR.mid={}
 task.spawn(function()
 while true do
 pcall(function()
-for _,c in ipairs({K.Character or false,K:FindFirstChildOfClass("Backpack") or false}) do
+for _,c in ipairs({I.Character or false,I:FindFirstChildOfClass("Backpack") or false}) do
 if c then
 for _,t in ipairs(c:GetChildren()) do
-local st=t:IsA("Tool") and AI[Av(t.Name)]
+local st=t:IsA("Tool") and N[Am(t.Name)]
 if st then
 for _,d in ipairs(t:GetDescendants()) do
 if (d:IsA("MeshPart") or d:IsA("SpecialMesh")) and d.MeshId~="" then BR.mid[d.MeshId]=st end
@@ -3304,90 +3696,145 @@ end)
 workspace.DescendantAdded:Connect(function(d)
 local m,sm=d:IsA("MeshPart"),d:IsA("SpecialMesh")
 if not (m or sm or d:IsA("Model")) then return end
-local ch=K.Character
+local ch=I.Character
 if (ch and d:IsDescendantOf(ch)) or d:FindFirstAncestorOfClass("Tool") then return end
 local st=(m or sm) and BR.mid[d.MeshId]
 if not st then
 local l=d.Name:lower()
 if not (l:find("bomb") or l:find("grenade") or l:find("c4") or l:find("dynamite") or l:find("explosive") or l:find("molotov")) then return end
-local n=Av(d.Name)
-st=AI[n]
+local n=Am(d.Name)
+st=N[n]
 if not st then
-for k,v in pairs(AI) do
+for k,v in pairs(N) do
 if #k>1 and n:find(k,1,true) then st=v break end
 end
 end
 end
 if not st then return end
-local Cl=sm and d.Parent or d
-local AA=d:FindFirstAncestorOfClass("Model")
-if d:IsA("Model") then AA=d end
+local Bl=sm and d.Parent or d
+local AE=d:FindFirstAncestorOfClass("Model")
+if d:IsA("Model") then AE=d end
 for _,w in ipairs({0,0.15,0.4,0.8}) do
 if w>0 then task.wait(w) end
-if AA and #AA:GetDescendants()<40 then pcall(Am,AA,st,true)
-elseif Cl:IsA("BasePart") then pcall(CD,Cl,st.body,st) end
+if AE and #AE:GetDescendants()<40 then pcall(AL,AE,st,true)
+elseif Bl:IsA("BasePart") then pcall(CP,Bl,st.body,st) end
 end
 end)
-BR.drag(Aa,CG)
-BR.drag(DS,DS)
+BR.drag(Aj,CS)
+BR.drag(Dd,Dd)
 task.defer(function()
 if SET.theme~="Black" then BR.applyTheme(SET.theme) end
 if SET.broom then BR.enable(true) end
 pcall(makefolder,"FluxFonts")
 if SET.sky~="" then task.spawn(BR.skySet,SET.sky) end
-if SET.shader then pcall(Au) end
+if SET.shader then pcall(AR) end
 if SET.snow then BR.snow(true) end
+if SET.xmas then pcall(BR.xmasFx,true) end
 if SET.font~="" then BR.setFont(SET.font) elseif SET.fontScale~=1 then BR.fontAll() end
 end)
-EX.MouseButton1Click:Connect(function() GB(-1) end)
-EY.MouseButton1Click:Connect(function() GB(1) end)
-Dg.MouseButton1Click:Connect(function()
-Ab.Visible=false
+Eh.MouseButton1Click:Connect(function() GN(-1) end)
+Ei.MouseButton1Click:Connect(function() GN(1) end)
+Dr.MouseButton1Click:Connect(function()
+Ak.Visible=false
 AN.Visible=true
 end)
-ER.MouseButton1Click:Connect(function() AN.Visible=false end)
-DQ.MouseButton1Click:Connect(function()
-Ao=not Ao
-DQ.Text=Ao and "Auto Spin: ON" or "Auto Spin"
+Ea.MouseButton1Click:Connect(function() AN.Visible=false end)
+Db.MouseButton1Click:Connect(function()
+Au=not Au
+Db.Text=Au and "Auto Spin: ON" or "Auto Spin"
 end)
-FU.MouseButton1Click:Connect(function() Q.yaw,Q.pitch=Q.base,0.1 end)
-Bt.MouseButton1Click:Connect(function()
-if not U or sig(E)==sig(AK) then return end
-AK=DV(E)
-AI[Av(U.Name)]=DV(AK)
+Fe.MouseButton1Click:Connect(function() u.yaw,u.pitch=u.base,0.1 end)
+CC.MouseButton1Click:Connect(function()
+if not T or sig(H)==sig(AJ) then return end
+AJ=C_(H)
+N[Am(T.Name)]=C_(AJ)
 local idl={}
-for id in pairs(MM.idsOf(U)) do
-MM.ids[id]=Av(U.Name)
+for id in pairs(MM.idsOf(T)) do
+MM.ids[id]=Am(T.Name)
 idl[#idl+1]=id
 end
-AI[Av(U.Name)].__ids=idl
+N[Am(T.Name)].__ids=idl
+local AO
+for _,d in ipairs(AQ(T)) do
+if d:IsA("MeshPart") and AB(d) then AO=d:GetAttribute("FluxScope") break end
+end
+N[Am(T.Name)].__scope=AO
+if AO then
+N["gun"]=C_(AJ)
+N["gun"].__scope=AO
+N["gundisplay"]=C_(AJ)
+N["gundisplay"].__scope=AO
+end
 MM.persist()
-BR.log("Look applied: " .. U.Name)
-for _,d in ipairs(Aj(U)) do
-if d:IsA("MeshPart") and AJ(d) then
-AI["gun"]=DV(AK)
-AI["gundisplay"]=DV(AK)
-break
-end
-end
-local ok=pcall(Am,U,AK)
-DH(AK.cooldown)
-J.Text=ok and ("Applied to " .. U.Name .. ".") or "Could not apply to the weapon."
-BU()
+BR.log("Look applied: " .. T.Name .. (AO and (" [" .. AO .. "]") or ""))
+local ok=pcall(AL,T,AJ)
+Bv(AJ.cooldown)
+J.Text=ok and ("Applied to " .. T.Name .. ".") or "Could not apply to the weapon."
+B_()
 end)
-FG.MouseButton1Click:Connect(function()
-E=BE(U)
-J.Text="Defaults restored. Press Apply to keep them."
-AC()
+function BR.reload()
+BJ(false,Cq(AM) and AM or nil)
+Ac()
+AG()
+end
+BR.resetArm=0
+CD.MouseButton1Click:Connect(function()
+if not T then J.Text="No weapon found." return end
+if os.clock() - BR.resetArm>3 then
+BR.resetArm=os.clock()
+CD.Text="Sure?"
+task.delay(3,function() CD.Text="Reset Defaults" end)
+J.Text="Press Reset again within 3s: the saved look of this weapon is deleted (a backup file is kept)."
+return
+end
+BR.resetArm=0
+CD.Text="Reset Defaults"
+pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",V:JSONEncode(enc(N))) end end)
+local key,sc=Am(T.Name),nil
+for _,d in ipairs(AQ(T)) do
+if d:IsA("MeshPart") and AB(d) then sc=d:GetAttribute("FluxScope") break end
+end
+local Gd={}
+local function HB(k)
+if N[k] then
+Gd[N[k]]=true
+N[k]=nil
+for id,kk in pairs(MM.ids) do if kk==k then MM.ids[id]=nil end end
+end
+end
+HB(key)
+if sc then
+for k,v in pairs(N) do
+if type(v)=="table" and v.__scope==sc then HB(k) end
+end
+end
+for _,e in ipairs(Cf) do
+if e.inst.Parent and (Gd[e.st] or (sc and e.st.__scope==sc)) then
+local ok,d=pcall(Aa,e.inst)
+pcall(AL,e.inst,ok and d or Aa(nil))
+end
+end
+for k,v in pairs(BR.mid) do
+if Gd[v] then BR.mid[k]=nil end
+end
+MM.persist()
+local def=Aa(T)
+AJ=def
+H=C_(def)
+pcall(AL,T,def)
+Bv(def.cooldown)
+BR.log("Reset to original: " .. T.Name .. (sc and (" [" .. sc .. "]") or "") .. " (saved look deleted)")
+J.Text="Back to the original " .. T.Name .. ". Saved look deleted."
+AG()
 end)
 UIS.InputBegan:Connect(function(i,gp)
-if i.KeyCode==AP.OpenKey and not UIS:GetFocusedTextBox() then Fa() return end
-if not Aa.Visible or UIS:GetFocusedTextBox() then return end
-if i.KeyCode==Enum.KeyCode.ButtonB then F_()
-elseif i.KeyCode==Enum.KeyCode.ButtonR1 then A_(E.cooldown+0.5)
-elseif i.KeyCode==Enum.KeyCode.ButtonL1 then A_(E.cooldown - 0.5)
+if i.KeyCode==AU.OpenKey and not UIS:GetFocusedTextBox() then Fl() return end
+if not Aj.Visible or UIS:GetFocusedTextBox() then return end
+if i.KeyCode==Enum.KeyCode.ButtonB then Fk()
+elseif i.KeyCode==Enum.KeyCode.ButtonR1 then Ai(H.cooldown+0.5)
+elseif i.KeyCode==Enum.KeyCode.ButtonL1 then Ai(H.cooldown - 0.5)
 elseif i.KeyCode==Enum.KeyCode.ButtonX then
-Ao=not Ao
-DQ.Text=Ao and "Auto Spin: ON" or "Auto Spin"
+Au=not Au
+Db.Text=Au and "Auto Spin: ON" or "Auto Spin"
 end
 end)

@@ -40,15 +40,15 @@ rt="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAd
 up="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCAIAAgADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFB//EADEQAAICAgIBAwQCAQMDBQAAAAABAhEDIRIxQQRRYRMicYEykaEUQrHB0eEFIzNS8f/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABETEh/9oADAMBAAIRAxEAPwD43QqKaBIqJaBppL5NXB0JQGDEDb6YcBgmFPRGSPFg7jIucuUEvYDICuLqzSEVOJFYiG01fwK9V4KlAAAQAAeX0woDwAgA0x5XGSaMhoivVhNZIXe2JOnXg89TcXaZ1RyKSTvZrWcbLYS8GbyJNGvaKhJWSy/4xbJg1LyAkhl8aFJARQinolgDEMTAjK6jZyuN9GuefSRg3RmtQUdfpZ0qT2chUW4u0B6WbLwx2cWTNzjRE5ufbIGmOn081FUzswzuWn0eWtM6IeoUOlsFejmko4+Xk5cMnNkL1PKP3JOn0x4cnDb6LqY6GhrSObLn/wDqy4Z4yxRiovmm+Um+/YupjaOykqVmUG7NWgCU6Rm232Emk9kZM6WkgNILZqkTgSast6YBQikrFSoCWJspksBAAAAAADQyQAbAQWBQybCyjj+jrZUcaNgJi6ycROFo1asVUBko0TWzZoTSCObNj8oWNKWmdFXoyeJp6I0r6dIxmnjejoV0tEZcTkrFRyPbEW47oTVGVSHddD6EUAwAgTEUyf32FAAAAVy3rRIAa45OTpvR6eOuCo8c6cHqOEeLLKljb1U2lSWno5lNw3YTzTfbMm7A9DBm5rfZptOmcno3bcWdk0q0WJSkjJupULFnUpOD7XXyLJKMZxdWy6NaInFr8G0ZRXbOf1ORLSYowm03sxl2OUrJMNGmMSGADEMoPwAMQFx/kr6NnKNJHODbINIfdkUfcuCcZVFWjBPyacnF97RUd/OtGcszUqMI5HpsUJXL8jTGsptsjudLZLk71sSduwPS9NGsZTW9mHpcrX2vo25XL4Kik6BkqX3UynoqBkNjkyLAYAJsBgTY7AYE2DYDsLJACrCxIGwFYCGACGACaE1ZdCAzrZVe462VQE0TPSLomStUBwz/AJto1UVxukyZ4+MqZthSapkjTnnCNNpGJ1ZoOMX7M5SUgenXkc4yhNwnFxlF001TTE3dX4LjkccsckkptSTqatSrw/dEELYcGilKNydJXtJdIVtO+0FQA2tiAAAAAAW+gAbYgDoDTFNw2joxZm5Pl0zkTrQ+b1XgDr+ioyeR6SOSeSUpXf4KnmnNU3r2Myotzk92yZScux6jH5Je7ZFAIPbyNAMADwAwEMAABFDEAEAMQAUpMpycu2QgA0jOUG3CTTaadez7LnBYpqPOM7incXaVroyV6NowSScuyo0hKjVZeMaoxfWhQbm6T37AdGJznLR1NUiMEOFW9m8qLErBks0kZlQrBhQMIkBtCCixAAAMm9jsBiAAKoRbJYCAfgRQ0FCKRAmtlAAATJFCewOfK7VMzxTSdM3yRTRyStMlWN8mVcaas45tOVpUipOyGRS8UJsf5E+iBDQvA0rT2tLy+wosH2IAAAAATppptNbTXuDbbbe2xAADEAAAAA0rEO9CAdgIYADEMCkBI21qlQDKUJSxyyJfbFpN373X/BFgnfsAwFYgKEIAhoZPnQ0wGMQBVxe79ipT5dmdgBrHK1dnV6eUFJS91/RxNRUYtSuTvlGuvbfk0xTUeyxHqpcpUvATlxdUL081wX+SsiTVorKbtE1bGhpUURJUiTSZnQA+hAAAxDHTAynJRM3mRPqYtMzhG2rJq46cbczVx1QoUqS0GSVaA0SsfHyRjncTT6jSoqIbCiVJSbRaToCCog0MAAAATENkgZ526tHLKdnRmUl10csrvZmtRMmQUxEUhMYASA2IAABAMAEAAP8AAgAYh0AgAYCAYJtO1pgIAABgIqEZZJxhBOUpNJJeWAgKyY545cZqn7EAMACwAAEADEADAQ+wHYyQAoBWMBnR6bHGcqb/AAcxrgyOMlQHVOMscnVm+HMnGn2QpOa2tkV9Lbv+jTLqu5FN+xhjyqXRtEqE1oXHRQpMDKS8CscxJAUnRSmkT4MMk+LoaHlrJJ29GeJJSpGTnb0aYaU7T0ZadS+38i4OTs0xwUtmrSSKjhxy+TVyqF9nKtFfsimpXLo7sauPycmLs7YLjTssSpcRUbSVmbRURQmW0RJAS3ZL6FOXFGP17Gh5JUu6OaTtl5JcjNma0kT2xsfgipEMQEvsBsQAIYMBAPboQDEMABAAAACABiGFpStL5pgIYN22xAAxAAAAwEMQAMQAA/t4vb5Xr2DXkQAAAAAAD9tAAIA8gUtnfgwRULl2cvp1c7fg74q+tIsStlBKKonLBSjQ+aqoiU7RWWUYKJVspJPrYcaKGmyXKyZZUtUZfWV1aGmNhNpEykklswnNydRC40yZaVpHLKbl2auDfbBwSMqySKg6kkPiVGCUtgeliacFRbSZhhao3TNMvMilex1bryNxT2tglTtGWhjfGR6EJxlFJnL9NSjfkWLIo6l0B3V7CcR4JRmtM14orLnkZtHRUeVMJYijiyY+RzZMag9nX6qX0kcM8rmqZKsQxMqaSbSlGSXleSbIpNCKYqIEyWiuuhBUtCS0MAJAbF4YAAAAAAAAUA7VNVv3AkBpXfwACAYgHTq6dXViAa26AQDap1f9CABiABiAYCAYgABiAAAYCGIqS40m09Xp2AhoQAa458GaT9TKS4x0jmHdlR2Y8kljtsPqpx7o5HLVWK6Gjux+op8U7fuVkzN9HnxlT0dKa4aGjSe0mzPHDlK27/ARVpq7N8ONRjfkoymm3vRcY0tDyRctUPjxjthArsmTTM55a6ezKMnKe7ZNXHZBX4KlBBjtQSZdFRWNI1cqVEQdilJWVGCXHoX+7RdWuhRjRFTKT6M5M0ydGTIrbBmljfVnR/rt7RwoGwOnN6nlK4LrtmcfWZ1f32c4AVknLI7k7Zm15KEBID8iIoAVDYEsllskCRptNNNprygEAmgr8DABULtlAAUJqikmuWk6W78EsBAAAAhhri9Plf6oBAMQAAAADHGbipJVUlT147/6EgAwTra7EAAA/FAIAABrsQxAAAAAADAQxDQAkAAgAQwACubIGBpjk+XZ3+mk5ro86D4uzv8ARZl/F6ZYldEonLnXzR1zkm+KezKWK+yo86apl4I/dZ0ZMXhIuGNRikTF1cNItsjpaJ5Ns0ytS3RSryRHvooCeQOWtmU5BGTr4IuB14CCbfBf76VWJp3pBpoiq9Tgy+lzSw54OE49pmUnYpOTdybb62xAgFYMkinYAoScJTSuMat+19AioKAaQ2BIMAa+2+Su64+fyBDEU17kMimIPbYAIBiYAAAACfQxMBB4u/0DEAAAAAAAAN1qk1rdvyIAGIAAAAAH4EAAAAAAAAA27SWtfAgAAGODknce6fjwLwAePkAEA7q17gCGtgIbeuheAsAHdKqCKCm+gC66Rr6efGdsyoqPaA74LlPk3Xwa5HSM8EHJW2byikjTLJa2+yWy5L4JcSoFsdpCWkEYJuwKT10KmzWkkQ3b0Bzz/l4ZK0J9Csw0u34YiUwsAb1sndWXHb2ipw+3RRjYA014AAaVXe76oaQIqqeyBAy8v0/qS+kpKF/apO3XyZthSsT+AsJJp0/a+wEJqhsTAUu9CBiAdiAAAAAAJKJABDEAAAAMQAAAAAAAP8gIAAB0IAAAAAAAAAAAAAAAAAH34AQAAAAwSt0BcFKSpGigox32yKcarsbbdXsBSjXRt6bHznbWkQ4uP/Y7PTNRVfsqV144pLXQSVkxyLo00zTLJxIcDaSM2BjJCTroqTRLVAXy0BA0wOZoTNHFrwQ12YbSOxFQvloC8a8mumgjFVQKLs0yzlHZjKLizslEhx90Ka5h2GRcSFt1rfuZaNsmwYvAQWwTJfi+i8eRQhOLhCXNVcluO+17BSboVlY8ii5XCE04tfcuvlfJmAyWMAEhkgA7CxAA2IBAAAAAAAAAAAAAAAAAAAAAAAAAPwIAAAAAABrvYCAAAAAYA1VbTtXp9CAAAadMQAa8uXdIp3BJ+DO15C71YFubezfFJNbl+jKEYy+22i4xjB938lR0Ry8dG+KTfbOVVNpRd62axx8dt7KjpnNGM5+ETythW9lQkrKrVFJJ9D4tAZNUKtdjk96QgNfWJRlxS2ccjp9Tl+rPmlRz9GWkBHtAxJhXTG+zWLOeGTVM25L2LGapsyla6LuwqwOTLK3szZ0ZYowlS0ZqkuiWN10mSwoYgCgAAAAAAATBppKXh9A2FWAgAAAQxAAAAAAAAAAAAAAAMQAAAAAA0r/SsQDW3SLjTVPRPH3C6ATVCNFFzpIpenle+gMQNMuPgZgAAAAADTrwmAe2w1W7+BAADEAFcnxrxdhHbJKjp2BvBcYuT7apGPKVmkJKepWdvp/T49S0yoy9Mr3WzqnqNyNYwitrRy+rzV9tF4nXPP1DjLoqGbn5ps5Ju3s19KuWSr0TVenhpK+zSTXkyhFx/A27WzTLOat2iEW3RDdgJoiWrSei5S1Rm2YaRKNJP3JotkMKSZam/JmwtJL3KjqhUvJsk0qOXFOLr3OxbhaKjGalFySl2qdeUc8sT7OtrexKCewOFw+CGmdmTjC3/g5pNNsis0nViLT9+i3iSj7sisQsJKtMkC1tq3S9/YeSKjOUYzjNJ0pRun87Mx+AEwG+yQGAW3Vt66EAAA2q7VfkBAAAAAAANVaTdL3EADdJtJ2r79xAAAAAAAAABTVJMkpbAVsBFa4gdnplFQ12bUcPppNZUr0z0mtfBqM1x+pSce6OTo6vVNbWtHISrABUJcZKVJ14krTJIp00k2u+hFJdbB/yAkBiAYAWkqtAQ9t0q+C4Y5S/Btixp7lE2k4QjS0XE1zrFx00aY5cZVeiZS5K30ZSkk7A755JKK49HH6iXJ+bNcfqItU1sb4vUkkBxpNs19OuORM0ff2pWVixvywO9vWiLvyRG0tuxWaZUyBgBjJiKZLMNpsJxlCTjNOMl2n4KSsTToDNkvsqSFdAVCPlM7MWRcaZx6UYuMrbX3Kqr/uXidssR05JUjN5UvGilFu3RzZk06KicsuTbVmRTtavsky0vG10KTadXZNg3ewCnK+tK9uia2MAFQh2IAEUJgIAAABv3AAAAAAAAAAAAAAABpabta8e4gAAAB0ALQN2I3wYue676AxEdOTDT8fJhVPQF42lJWdMvUaro42+qJtgVklzlZIDVbv9ACjabtKle33+C4RT/JCNccG6fQFRwOrloiUKO5x5QXZhPE3/AOSo5H2A2qbERQXjaTtkIcVbdgdP1UuiW7mpZVyje1dWhY4Lvs0lBOr6Kjmk7dpUr0rslnXLElD7Xs5nFt9APDbmkn5PRjjiqvZx+ni4yto6o5fcQq3CPhBxpk/UTHzo0ydC/IOSCMk2lYFJD4v2NVFIYHCxA07p9jow2TJZQ5Jcnxba8NqgMpJrsyZrJENARbLxzqVoccbl0rCUXHtfsDrw5lkdS0zXJijwtHnx+NnRF5ZJR3RUV/p07b/pGEvTurSpfJ2YcUou23TNpQk1vaGGvHeNpEtNHpZfTtLSOHLBxb8ENZAAr3oKGhDsQAAAAgAAAAAAG68KtCAAAaW6/wCRAMQAAAAAAAAANppJtafQgAa7OnA8kHylfE5Tu9FNU+bssSnnl9tp032ccU+fSf56PQ9SoSSdfg4qlxdIUjOSp0SNprsRFAFePkVMBySU2oSco+G1V/o1hKltkqo/kSlQR3Y8jlBslypPeznhk4psUZOTt9F0LJbd0ZM3yW0uJMFafJaQVkuy00nQScfBDduyDeORexcJ8nTaMYTtcWrDHNRk3RdR6GLHa6KeKC8b8HPg9RWpM1+tB/KKhZXGMbOZScpUv2bZOM06MlCm3HpAEpJPspNtXYpQT3WyeeuLAc8mtF+lnc9oxeNrZcJ8GtbCvSTsG0jCMnVoTbZWWaKo6cXp4Sj9zIlDjKtmGmHETVGzREwMJGbRs738ipf/AKFRitO0PLNz7SBScWTK393gBJce9Hd6RqNtnDyl4Y45JRXYR7LzYkly1ZfKFdqjwcmWcn2S55KVuSXa+S6Y92XHzRy+sWNRXVnFjzSqm21+TpzJ58SSe0taBjz58b+0hvrSVL+zWeGcXTRnVEVIDpBXsAN29deBADAQDEAANppJtNJ9P3EAAAAAAAAADQCAf+1b/VCAf5DwIAAAAANMXL/aQb+nhJtV0BUcc5u/+ppKKitMvJljj+05MmRydoqIyvZA5Nt7ERWuKn2rNJRj3G/2Z4ZOL06+S5ddlRjPvyKxyfgkineqLimokI1hPi0/8AdGLFKrkhZcUo3S7I/1U+deDbJm5YvkqOJxFxfsawncqZvwco6QHE1XYG2TFJ29a8Fenx6cpbroYMVjk1ZvjjxiPk29Gj2uiiFSfZm5PwKSqXQ4pX7ED5SYQjuyrjH5ZPNJ/JRpKaitmM6lTQSm5eC8PBJynVPpEFYM1OpM7oRU42jihGOSa06O7FDgqXRYlZqbXkpSb7dmNlQZlpbM5l2RJhEOhU3ZVFJaAycTOS0dCaUk5JuN7SdWZSrv/AVg0LpGkkRICW/cTbdW3rS+AEA06Z2YM21F6XucXjtd0Vza2v8AIHfPJCTVNs5s8KlpaMVN2NycnbYEtUI6sOCM1uRE/TyjYGDXRLKZICGAAIYgABiAAAAAAAAAAKa+6lT8a8gSP82CVujaOFzV3VAYDRc8bQuADx8bWv7O7Gq66OLjR04ZPjTLEpeoXLwcvHdUdz2L6cXb8lxJXE4vqiUdk01B0qfuc0URRBfcbOF7X9GSdM6YbjsDknF30ya3R2t2jlzL7xRDbfbsBARVQaT2VL4Zma40pP7vAGdtM2wZpRmrk6NX6eM4coHNKDiyo7eacypOKVVo4Ocoqg+pLyxpjtxuK/20OUopdnLjbnJJHQoprbLEZTcX5pkKkrNJ4lKzCcXj0Sqc5omalFuMtSXgnViWutEVVsFrsVFTlKcuU3b+QNMOZ4vFnQvXtNNKq8M4QCY9Olrvrd+4RVb3vqhNuqY4v+kBW6q9C7KVMUmrukvhBUdBY5NurfXQgiW1ZLReSLiot1Ula2RfuFRLRnI0l2Q+wI8USynp6JAQmMAEtDQn0C7A9DDkUIKNUq7NHOOT+SuvY89ZHVMpZZLoqYM6ip1DoxZc3y+4mla5XXwRUsQ2ACGIbdvYCAYgABgAgG/xQgAfgQ0gN/SwU5OzqUWmR6VKGL5Zbds1IzamcbZLivYtiKjJw2XBUiqAKZS0SUkEY+pyaSicvKjX1EfvatdXt0YGa0vH90lbXZ0yejDE1HxbNGpN/AguKbi3HwYZpctPtGqcoPXRjmdyutijIBiIoOj0+L6kZLyc5phyPHK/AHp4sajFJeEY+ogn1SF/q3NNQjpK3Q3LHKK5S2aZc08ek1+zBr3OvJHj/F2jll2SqqEkr0dGKXJUzkWi4TfLWgOzhW/Bz+oTva0axyV30Z5pRl5FHMMbhJRUmvtfT9xEUACKUbi5XHVab2/wBI321X6EAHo3Zol9tydGUWldr8fANuQFuRLkCg2XHCpP+a/AGfITkVPHx8mbArl4RMhCbATJaKYgM2mgcXRso2ikl0XE1ytCOieP2M1C20RdZoKNHikldEK70gBJmihcH7+DTDhlOVyTpHQsfB01oDi+nKroSXZ3TxtwaRyvG4NtlxGEu+hUXJWwpPois6GotmqST9zSqj4LiObi/Ypxb7N60r6Mpd0hghqtB8FSVPYcdAQ6FXsN/BWOLb0RUxi2+johiS7KhBJfJdbNSJaa0qAYismACABgACKTEIDL1EeW/wDJzqLs6skbZlLT6M2NRMF2aLiuyeWjOTb0B0Jxd7synRjbQcn7jQPsQARTEAwBOjXHkfTVsxADrlNqJzS3ZX1XVf8AJLfICS4rx5JN8M4RdTjsCHjnW+jNtN6ta8s9DKoyxpxaOCSphF88ksKxPJL6cXag3pP3ozp+xunjpWv6Lcsax1FJMo5fIDsRFAAAHbejTDjlkdR7CMYyfsd3po/TVxcRiOTLgy41cr/ROJqLq9noZct2efkklP7Uii8qpUZFxjKT2m1exTg1J8YtLwm+iKil5JaG37iAlglYOhW/AFtNArQk3W7LV+SoXm2rXlGauNtI1nkSjXkwWVxlva9hSNVmk/B1enjGUbcFZHp448u2qZ0LHKGoKkwNYwSj1SFNR8pBy4xp9+TDLO1RULJOMejnm/qWNpsIxr9gcso03QJVGzfJC3aKjFNbRMXXNWrNYK0W8dsaikXE1GRNx0c0ovkdrM5x5XpIUc0U+x+DXgop6X/YlP7iYrNRbN8UV2Cj7FKLRcRUVQwQFQAAAAAAAAAACYxAS2zKSNZENEqoivLHOLi9qhx2+jRxtAcbtsVau13VeTbIqMun7mWkgXKK7Qkn2AqfsI04viTLsCQAAAYgABrQhgX9RvTeiZNPoT0xAOw/Iar5EAwAAAAADtuujXHllVW+tFxjCK6TQZHDjySUfwEZObbq6OiHopSgpKVtr3MI+oeLNDJi1KLTVq9hL1eWUnLltu2Fd8PTuOPjJ18nJmxyjuM01+SJ+tzZIcMkrX4Mvq/a1XYEtu+xchMkBuQrEJgawkU3RheqLUvAQSbb0TTT+TROK/Jbh9qlV2FdH/p0eVynLo7Z5KRy4lxj7IJybNSM05zsybGIqFWxgIBSt9DoGS5UBWgIi0ywJfYMb7EFZtWxfTTdmiiOgEloBgEIAAoAARAwEMBDAAEDAjI/AESyK9FQakc04tM0x3eia03S2UKL0DaKjLItmElvs6JMwnVszVhY3UjZxitnPFpPZcslrQFzuTSivwYsalqhN2AgACKAAAABgAgAAAYAAAAAAAPx8gdjm0kkRKTfbH472TIBWFiYgKbEFe4AOyWMTTAQhtMKrvoIPmqQ27eq/RPkvHBuaT0FdHpsDm1atHdKEYKklo1wwUMejLI9mpGbWMnZIMDSATGJkACEADMMqdmxlmTfQpGcW15L+okYrbotRt7RGminqxp2Q4Ak0gjaLD5JjpFlQmIaCgJAdCKAAABDEBAwJbBO+wpmU+y5OjKU0KKpPscUvcyc6WgjO+iaOhCaEr7Dsozm60YzTN5QsxkmnszVjMC3rwQRQAFQjKc4xgrlJ0l7sBUIe02v7EAAAAPtdCAAAAABgCDV/AAaYMixZFOWKGVJNcZrTMwAAAAPVnjjCN2rORr3Np21p2YtgTemqW33WxdsGCdAXGJrGKMoy7NIS2vkqHKCRHFexbTk+w4OgI4WKWO1aN4JnTiwp7l/RR52LE3JI7Mfo3zUpeDsx4YJ3xVm0oomJqEqj8nNlOmb0cuRmojJiGxADJY2IBeRgAAROLa0WAHNVdlRZrbi+UXT8NGMY09kVem9LQNoGyHTAPqUzVZF15OWca2EJPlb8k1cdlpjIgUaZHQmNoPAEgMRQAAAJoznfa7NAZFc8ptx2tmLdt6OmVdGLiltGaqF5Lxx/sI15Lir2uwNYXdF0KEX2WzSJqiJJN7RoJx3YGE8aa0YyhXg7GjOUNEw1yvTEaSg099ENUZaIYhsBAVjhLJkjCCcpSdJLyxNNNp9oABu3b7ENedWAgH4AAAYgAAAABgAHXbRI2ICX2KpceVOrq61Y2hNtKr0AkzWDMTTFyclSA7cUVqzojhi1bM/Txi5fcdOSeNpY4x3W9l1HNiUXn4+Dpypx1FC9PijFNjyZF5KlRHJT32bKdqzGNN2Kcq6KiskrMJsbZD2BLEN6EACAAAAHQCE7KoQGcnQkrKmldkxChRFKBdjSsDNx1TDHjp2a0NDDToQwCEJDEAEjEAAAFCfRm212aMiekRWc5bFUaeycjpiinLSMqriqsrGkmmXCD0hyg9Je4GtpaDs5pS4y2aQmmXUaAwTtAVCFJWihAc+RGMtaOucL6MnibT11tmbGnOBbiSRSAB9AIAH4+QEMECAAAf7QCAdOr8CAB018WvckaA6ylOKwyh9OLk2nzd2l7LwSyWApEeSmJNq2pU+gFdG2Cai0m+zF03rR3+iwxkvuivt3dbA6sWLljttRZDx44ttJt+9lRumo9Iyl2akZ1pGTitMzk29snk1oX7KjfkkkDdmSVujbjoCJVRmzZx0ZuIGbAbQgAKGACABgAmMTKM8hMS5b1ZKpIiguPRmuzRBDABoAAYmAhdjEAmIYigAAACMlVssjJtUSkc2SkyoX4QSjqn2XhTS+DLTTHkpU+y3JJGMkuRpVlRhlq7Kh1dFrGrtjlGlSCiDKFFDKgAYggsibDyPsKwl2ZSOlxMZx8GasZAMRFAwAAAAAAAabTtOmgEACAaV38AAFR1shlMhkUgoevY3w4nLeqXuBnixObvwd3psbT70a4HCMeNJmkkl0IglGoulSOWS2dLmnFpMiOPnH5NsucqMHL8GssPGvJpDA5xW+gM8ONPrtG8ovo1hCGNUTPsDCSMptGmTRhJgS2IGxAUAgAaQ6EFgKXWjNyaZc5ezMl3bCiafZLds1bTjRMaemiBRgy0igKgAAAYmArAGJPQSEAxABQCGCIAmXuUTICY02XoiCp2WwrOSNIdJkOP3WaLSAegbEBUAhgQIBiATQqaKJbCk+jGTo2b0c82SkZsEAeDLQAAAd6rQgAAAB+AECrdh5D8+NABeOPJ7INsKKjRkyKZDZFD7OrBk44t0cg03a3oDd+oklKMa+746L+tkUFbbfuYxiuy4N+egNo5VCPl/Jpg9Q5TSjo5Z3xbSfFPb8CwycXZUe1ON032OEklo4sfqrSUn0XH1EK3IqOmUrZjKT5NISyQlu9BLdOJUZyfuZSRpMhbAzaEaNENAILB6Jk6QFWBjK+0axl9myKzmT1s1jFNW0NQV7AzbqOxxW20bNJoIr4AldAU0JlQgAGACoHYFCYMH0KyAALJkwHYEL8lc1dBTYPaE5JISkn+ACKplmd7otdAMAAqAAAAAAAAARAGcnRoY5AoTtXZllTspPZM3syrMBsRFaLE3hllUoVGSi48vu35r2MwG6vV18gIAAATpjk022klfheCQAYABUM6sMowgm0cydGsci4010BQmhDvRFKrY3BrsRcZ29vQCc31VFY1yqte50YVgyJ6dpds0wRxwbpXYRnwpcabNFgVezOjHKEpUlsucUVHn5cLhFtPZyxm0/wCW99o7/U7ieZNVJirGsMknJJOkerg/+JHj4mlLqz2vSxvCmxCokjOtnVKGtGEo1+TTLOVIl1deSMnJTVtL8mcZS5fatk1catNukgcE+y4Wo/d2KTKiVBeSJRaWkaJlKrGKwgpXb0jatKi2k9MhtWQTOdJX0GNSbbYSXLRpEBb6E0ayhRlaTKiWhGkkY81YFC6Jc0jLJl9hq41lIyc97FBuT1sMkJJVb76JoHPWiJZNUZttOh5ZrJNNQjBKKVR+FV/smqbk30EXRKEyK152PlSMSk6a0teGXUaJtm0XaOfFt0dEVSLEqkAAaQAAAAAAAIYEoRM1a0WIDHhowlHZ2NWS8aZMXXKo+4pKmdThFoxnCutkxWQDfYiKAe2HjsvFhyZnJYoSk4xcpUuku2BCV/kdFQ07KlUtlRkM0klEhqtgDrxfXkTHVV0dOPEpVyWgIe3pUvCFTKi0mntSW7+TXEk1cv0RWNMl9O1/4OmoubT6Q5xxwV9t9ICPTQcl7bO3DHlPilSOf0ylOVRfFHp+n9PTSTCNI+njjVqrMckGztkqVGElbNI8v1TaVHnS3I9j1MFKVPo831KUJUlRKsZR07XZ3en9TOKqUv0cHauy9LzZB6i9TKcmn0iM2avg4YZWnYs2Vyl7F0x0vJ9SL2h4cTX3P9GfosfPcna9jsmtUukWepWUmSNiKgBMAAqzOTp2yvBEtsC0y8f87ZlbLUtAbynd/Bx5p0W5HL6h60+yVYH6mXTM1kM3b23YURVzm2vwdM/SSw+sl6bLKEpRq3jlyW0n3+zkLxTePJGce0yK9ZYYYMXWzjlkTbrR1+ozRliVVtHmTbc3btfBakZ5Hc2Sqff6B9gtEU26FYh0ALZUrQ40hWVGmA6Ec0U1R0xdosSgYAVAAAUAAAAAAAAAECALBuuwJa0ZyVLsc5peTCU7JVS/3Ymq8/oAMtGloOnq0gTKtvwEHGm6dr3Gouvk0hyitK0GSN1KOvdFGTk+gUqVBkST0qskBt2zuwZF9NWcBSk0qQGh0RVcbrREILSbSvy/A7oitZJcbS/LOebbkaX9u2ZSkrA6fTrgrb7PUx5OMU17HiKTe/B0L1UowSYR68s1x32YZc/CPyzz4eoblbar5NVKOS3doozy5pqLkrv/AIOCTcncnbOn1M6fCL/JzMglae1ZVJt09e7JotBVSjGM5fTk5RT+1tVf6M27dsqT1SJA39Jk4SUffyejyi13o8dNro0WWS7ZZUx35FQkc79TeLfaKwZlLbdF1MasRclX4MM2VQXyVGjM55Iox+v7kODnK479yauNVltl5J0jDFik3d0l7j9QtqnaJq4qM+032ZZ/5V7CU+MiW+UrfkaJHYMKogABCbCqeSVJXpApaslu+wfsAgAAAAADSEb7ZfFexOKLlZpGEnSrdlQoxd7RvHSCrKUaLEpMBodFRIFUJooQDoQAAAAAOhWBlK0rRLm3E0lSOd6M1pMuyGjfUkTKHsQZx7HKNdCaoblaAS0zfFON9UYDV/r3A70sb3yRpPHF46R5nJrVnXD1CcFFa1Tt+SoxzqqXkxLmvvuW18MgimlfQ1F9cf8AA8e5Ud/p0pL7u0Bzu0TZUd9ktU6ZFJvRLG1QgKhPiOeVyZFCCCy4ZXGNIgAL5OTcmuuyHvYgAa7AQ0ABQxANadilcpN0tvpI3w401bWjf6cFFumpeK6A4eDi6kq+Cscfu4l548U2Z43UrA6vUZuGOMfJxOTk9sc5Ocm2SFVGPJSfKK4q9vv4XydHpHSk30cptiyKMQOycf8A26VI56XF/AT9R9tIyjPvZUZz7EW0r+5guKWmRUAAAAmMGBIDfXyIAAAfwAD1YgA6fSyqaTppnbn4wjdHm4ZVNfk6pznOH39FQYZ8pu0buSs5sCd34Nn2WJRLTLirFOOiYvi6ZUXKNdEm1XGvJnxAkKKaBLYE0LRpRz5W09AW3RnOW9C5OrZlPJ7E1Vt2xONrrZkpuzfHlShKLinfT8oKyinbTNIpVsWm9DSZBnOK3RkbumtGUuwJAda7/QggHb/oQAHY6Kpxa5Jq1atdoblrRFTDUl+Ts+pHHPvTOJOnY5ScnbLo6I0ld79g5KnKr2ZiIq+S9iW9iDyAWt2r1rYtV1v3AbbffgIItp2nTEAwE0r07QgG0l07CkNCpVd79gAYWIAOz081JxjRvlcUjzoZHBpxVNIuWdyir7KmFmnylV0jLfdg3YK26W2RSAOwAAAADwNqUXUk06TpqtMQ5zlOXKcnJ0lbfhdAJl/TfDl4Hjav71a80PLJzlrSXSAMeFzi9dEpVLZt6RtOTfTRjk/k66CFKukTWhxjykkduP09pp+AOFoFFNSblVK0q7fsbephwa12ZKLZRHQFSjxdCIpU6vwIYLQFY21JUbTyuTVdHP10VdMo7cMkqKnKmmjkxT3TNpTT2isuhzTRnKcfc5p5n0jLk3JDVx6q3jT+CFJ3s0wbwoiSorJqQ0zOxcqVgayejlnNWaSyJo5ZzTbJashyldpGfG+xXs0x/doisuylrRr9FpozlFp0BcKfaLVPZEH9rEslNpgaabtfsyzJXoTbW0JybAgBv4EAAMCGG23Vt60hAAUA1VbT1/QAB//Z",
 },
 }
-local UD,UF,Uq=UDim2.new,UDim2.fromOffset,Color3.fromRGB
-local Bc=game:GetService("Players")
-local FC={}
-local function svc(GS)
+local UD,Uq,Ux=UDim2.new,UDim2.fromOffset,Color3.fromRGB
+local Bd=game:GetService("Players")
+local FE={}
+local function svc(GT)
 local function sig(sg)
 return setmetatable({},{
 __index=function(_,k)
 if k=="Connect" or k=="connect" then
-return function(_,f) local c=sg:Connect(f) FC[#FC+1]=c return c end
+return function(_,f) local c=sg:Connect(f) FE[#FE+1]=c return c end
 end
 local v=sg[k]
 if type(v)=="function" then return function(_,...) return v(sg,...) end end
@@ -57,18 +57,18 @@ end})
 end
 return setmetatable({},{
 __index=function(_,k)
-local v=GS[k]
+local v=GT[k]
 if typeof(v)=="RBXScriptSignal" then return sig(v) end
-if type(v)=="function" then return function(_,...) return v(GS,...) end end
+if type(v)=="function" then return function(_,...) return v(GT,...) end end
 return v
 end,
-__newindex=function(_,k,v) GS[k]=v end})
+__newindex=function(_,k,v) GT[k]=v end})
 end
 local UIS=svc(game:GetService("UserInputService"))
 local AB=svc(game:GetService("RunService"))
-local Cm=game:GetService("ReplicatedStorage")
-local Bu=game:GetService("TweenService")
-local AX={
+local Cn=game:GetService("ReplicatedStorage")
+local Bt=game:GetService("TweenService")
+local AW={
 ToolNames={
 "Goldy","Goldie","Golden","Gold","Gold Gun","Gold Revolver","Gold Knife","Gold Blade","Gold Scope","Gold Void",
 "Chroma Goldy","Ancient Goldy","Godly Goldy","Vintage Goldy","Legendary Goldy",
@@ -104,19 +104,19 @@ MinCooldown=1,
 MaxCooldown=10,
 }
 local C={
-bg=Uq(0,0,0),
-panel=Uq(12,12,14),
-field=Uq(20,20,22),
-stroke=Uq(50,50,54),
-text=Uq(255,255,255),
-dim=Uq(150,150,156),
+bg=Ux(0,0,0),
+panel=Ux(12,12,14),
+field=Ux(20,20,22),
+stroke=Ux(50,50,54),
+text=Ux(255,255,255),
+dim=Ux(150,150,156),
 }
-local DH=Enum.Font.GothamBold
-local FD={"FFFFFF","1B1B22","FF3B3B","FF9A2E","FFE23B","57E65A","3BD9E8","4F86FF","A24BFF","FF6FC8"}
-local Eq={"Default","Plastic","SmoothPlastic","Neon","Metal","Glass","Ice","Foil","Marble","Granite","DiamondPlate","Wood","Slate","Concrete","ForceField"}
-local Gj={"Classic","Laser","Heavy"}
-local Cn={Classic=1,Laser=0.4,Heavy=2.4}
-local Fq={
+local DR=Enum.Font.GothamBold
+local FF={"FFFFFF","1B1B22","FF3B3B","FF9A2E","FFE23B","57E65A","3BD9E8","4F86FF","A24BFF","FF6FC8"}
+local Es={"Default","Plastic","SmoothPlastic","Neon","Metal","Glass","Ice","Foil","Marble","Granite","DiamondPlate","Wood","Slate","Concrete","ForceField"}
+local Gk={"Classic","Laser","Heavy"}
+local Co={Classic=1,Laser=0.4,Heavy=2.4}
+local Fr={
 {n="Flux",body="FFFFFF",core="9B4DFF"},
 {n="Crimson",body="1B1B22",core="FF3B3B"},
 {n="Toxic",body="26352A",core="5CFF4F"},
@@ -126,35 +126,35 @@ local Fq={
 {n="Chrome",body="C8C8CE",core="33333F",bm="Metal",cm="Metal"},
 {n="Ember",body="2A1510",core="FF8A1F"},
 }
-local DK={["125806303939871"]="VOIDSCOPE",["115264692533866"]="MATRIXSCOPE"}
+local DL={["125806303939871"]="VOIDSCOPE",["115264692533866"]="MATRIXSCOPE"}
 local AI={
-RED={tex="rbxassetid://79908965595599",color=Uq(255,0,0)},
-DARK_BLUE={tex="rbxassetid://116708828152021",color=Uq(0,45,160)},
-BLUE={tex="rbxassetid://103806035089697",color=Uq(0,120,255)},
-WHITE={tex="rbxassetid://126161683645981",color=Uq(255,255,255),keep=true},-- keeps the game's beam colour
-AQUAMARINE={tex="rbxassetid://118286314935916",color=Uq(127,255,212)},
-MATTE_DARK_BLUE={tex="rbxassetid://135557446714129",color=Uq(16,43,99)},
-LIGHT_PINK={tex="rbxassetid://76296142295658",color=Uq(247,182,210)},
-LIGHT_BLUE={tex="rbxassetid://86452393442703",color=Uq(135,206,250)},
-FOREST_GREEN={tex="rbxassetid://122652485385373",color=Uq(20,83,45)},
-PINK={tex="rbxassetid://94064058591379",color=Uq(255,105,180)},
-FUCHSIA={tex="rbxassetid://79322010219289",color=Uq(255,0,255)},
-VIVID_LIGHT_GREEN={tex="rbxassetid://94440027009198",color=Uq(124,252,0)},
-DARK_BURGUNDY={tex="rbxassetid://119300256162924",color=Uq(75,16,28)},
-LIGHT_PURPLE={tex="rbxassetid://89069301887727",color=Uq(190,130,255)},
-PURPLE={tex="rbxassetid://132594158672222",color=Uq(128,0,255)},
-BROWN={tex="rbxassetid://76233638702174",color=Uq(120,65,25)},
-LIGHT_BROWN={tex="rbxassetid://126072621246861",color=Uq(185,130,85)},
-BLACK={tex="rbxassetid://119894828200182",color=Uq(12,12,12)},
-GRAY={tex="rbxassetid://111842080287101",color=Uq(140,140,145)},
-YELLOW={tex="rbxassetid://107472181345417",color=Uq(255,230,0)},
-ORANGE={tex="rbxassetid://74966537090986",color=Uq(255,130,0)},
+RED={tex="rbxassetid://79908965595599",color=Ux(255,0,0)},
+DARK_BLUE={tex="rbxassetid://116708828152021",color=Ux(0,45,160)},
+BLUE={tex="rbxassetid://103806035089697",color=Ux(0,120,255)},
+WHITE={tex="rbxassetid://126161683645981",color=Ux(255,255,255),keep=true},-- keeps the game's beam colour
+AQUAMARINE={tex="rbxassetid://118286314935916",color=Ux(127,255,212)},
+MATTE_DARK_BLUE={tex="rbxassetid://135557446714129",color=Ux(16,43,99)},
+LIGHT_PINK={tex="rbxassetid://76296142295658",color=Ux(247,182,210)},
+LIGHT_BLUE={tex="rbxassetid://86452393442703",color=Ux(135,206,250)},
+FOREST_GREEN={tex="rbxassetid://122652485385373",color=Ux(20,83,45)},
+PINK={tex="rbxassetid://94064058591379",color=Ux(255,105,180)},
+FUCHSIA={tex="rbxassetid://79322010219289",color=Ux(255,0,255)},
+VIVID_LIGHT_GREEN={tex="rbxassetid://94440027009198",color=Ux(124,252,0)},
+DARK_BURGUNDY={tex="rbxassetid://119300256162924",color=Ux(75,16,28)},
+LIGHT_PURPLE={tex="rbxassetid://89069301887727",color=Ux(190,130,255)},
+PURPLE={tex="rbxassetid://132594158672222",color=Ux(128,0,255)},
+BROWN={tex="rbxassetid://76233638702174",color=Ux(120,65,25)},
+LIGHT_BROWN={tex="rbxassetid://126072621246861",color=Ux(185,130,85)},
+BLACK={tex="rbxassetid://119894828200182",color=Ux(12,12,12)},
+GRAY={tex="rbxassetid://111842080287101",color=Ux(140,140,145)},
+YELLOW={tex="rbxassetid://107472181345417",color=Ux(255,230,0)},
+ORANGE={tex="rbxassetid://74966537090986",color=Ux(255,130,0)},
 }
-local Df={
+local Dh={
 "RED","DARK_BLUE","BLUE","WHITE","AQUAMARINE","MATTE_DARK_BLUE","LIGHT_PINK","LIGHT_BLUE","FOREST_GREEN",
 "PINK","FUCHSIA","VIVID_LIGHT_GREEN","DARK_BURGUNDY","LIGHT_PURPLE","PURPLE","BROWN","LIGHT_BROWN","BLACK","GRAY","YELLOW","ORANGE",
 }
-local AS={}
+local AR={}
 for _,r in ipairs({
 "Celestiscope|111494800218236|0e1678|ebba46|f0be46",
 "Madoka Scope|106970566447032|ecc8ee|684abe|d782eb",
@@ -219,17 +219,17 @@ for _,r in ipairs({
 "Gloomy Bear Vibrant|74935588846726|ff8fb0|6b3a2a|ff4d7a",
 }) do
 local n,id,a,b,c=r:match("(.-)|(%d+)|(%x+)|(%x+)|(%x+)")
-local function col(h) return Uq(tonumber(h:sub(1,2),16),tonumber(h:sub(3,4),16),tonumber(h:sub(5,6),16)) end
-AS[#AS+1]={n=n,id=id,c1=col(a),c2=col(b),bc=col(c)}
+local function col(h) return Ux(tonumber(h:sub(1,2),16),tonumber(h:sub(3,4),16),tonumber(h:sub(5,6),16)) end
+AR[#AR+1]={n=n,id=id,c1=col(a),c2=col(b),bc=col(c)}
 end
 pcall(function()
 local bad="," .. readfile("FluxBadTextures.txt") .. ","
-for i=#AS,1,-1 do
-if bad:find("," .. AS[i].id .. ",",1,true) and not ({["129474129389036"]=1,["85860157378751"]=1,["78645862058803"]=1,["111471073467942"]=1,["74935588846726"]=1})[AS[i].id] then table.remove(AS,i) end
+for i=#AR,1,-1 do
+if bad:find("," .. AR[i].id .. ",",1,true) and not ({["129474129389036"]=1,["85860157378751"]=1,["78645862058803"]=1,["111471073467942"]=1,["74935588846726"]=1})[AR[i].id] then table.remove(AR,i) end
 end
 end)
-local BI={}
-for _,t in ipairs(AS) do BI[t.id]=t end
+local BH={}
+for _,t in ipairs(AR) do BH[t.id]=t end
 local SET={
 autoSwitch=true,
 displays=false,
@@ -265,13 +265,14 @@ rainbowSpeed=3,
 xmas=false,
 trail=false,
 guiJ="{}",
-users="[]",
+snowAmt=5,
+sakuraAmt=3,
 }
-local Gk={}
-for k,v in pairs(SET) do Gk[k]=v end
-local DI,Bk=0.03,0.25
-local T=game:GetService("HttpService")
-local BJ="FluxscopeSettings.json"
+local Gl={}
+for k,v in pairs(SET) do Gl[k]=v end
+local DJ,Bl=0.03,0.25
+local u=game:GetService("HttpService")
+local BI="FluxscopeSettings.json"
 local Cf={screenshot=true}
 local function U()
 pcall(function()
@@ -280,30 +281,30 @@ local t={}
 for k,v in pairs(SET) do
 if not Cf[k] then t[k]=v end
 end
-writefile(BJ,T:JSONEncode(t))
+writefile(BI,u:JSONEncode(t))
 end)
 end
 pcall(function()
-if isfile and readfile and isfile(BJ) then
-local t=T:JSONDecode(readfile(BJ))
+if isfile and readfile and isfile(BI) then
+local t=u:JSONDecode(readfile(BI))
 for k,v in pairs(t) do
 if SET[k]~=nil and type(v)==type(SET[k]) and not Cf[k] then SET[k]=v end
 end
 end
 end)
-local H=Bc.LocalPlayer
-local AV=H:WaitForChild("PlayerGui")
+local H=Bd.LocalPlayer
+local AU=H:WaitForChild("PlayerGui")
 do
 local ok,h=pcall(function() return gethui() end)
-if ok and h then AV=h end
+if ok and h then AU=h end
 end
-if AV:FindFirstChild("FluxCustomizer") then AV.FluxCustomizer:Destroy() end
-local function new(FE,AL,FF)
-local o=Instance.new(FE)
+if AU:FindFirstChild("FluxCustomizer") then AU.FluxCustomizer:Destroy() end
+local function new(FG,AL,FH)
+local o=Instance.new(FG)
 for k,v in pairs(AL or {}) do
 if k~="Parent" then o[k]=v end
 end
-for _,c in ipairs(FF or {}) do c.Parent=o end
+for _,c in ipairs(FH or {}) do c.Parent=o end
 if AL and AL.Parent then o.Parent=AL.Parent end
 return o
 end
@@ -311,23 +312,23 @@ local function E(p,r) return new("UICorner",{CornerRadius=UDim.new(0,r or 6),Par
 local function O(p,c,t)
 return new("UIStroke",{Color=c or C.stroke,Thickness=t or 1,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=p})
 end
-local function K(As,Bi,AL)
+local function K(Ar,Bj,AL)
 AL=AL or {}
 local l=new("TextLabel",{
-Text=Bi,Font=DH,TextSize=AL.TextSize or 13,TextColor3=AL.Color or C.text,
+Text=Bj,Font=DR,TextSize=AL.TextSize or 13,TextColor3=AL.Color or C.text,
 BackgroundTransparency=1,TextXAlignment=AL.Align or Enum.TextXAlignment.Left,
 Size=AL.Size or UD(1,0,1,0),Position=AL.Position or UD(),
-LayoutOrder=AL.LayoutOrder or 0,TextTruncate=Enum.TextTruncate.AtEnd,Parent=As,
+LayoutOrder=AL.LayoutOrder or 0,TextTruncate=Enum.TextTruncate.AtEnd,Parent=Ar,
 })
 return l
 end
-local function btn(As,Bi,AL)
+local function btn(Ar,Bj,AL)
 AL=AL or {}
 local b=new("TextButton",{
-Text=Bi,Font=DH,TextSize=AL.TextSize or 13,TextColor3=AL.Color or C.text,
+Text=Bj,Font=DR,TextSize=AL.TextSize or 13,TextColor3=AL.Color or C.text,
 BackgroundColor3=AL.bg or C.field,AutoButtonColor=true,BorderSizePixel=0,
-Size=AL.Size or UF(60,30),Position=AL.Position or UD(),
-LayoutOrder=AL.LayoutOrder or 0,Parent=As,
+Size=AL.Size or Uq(60,30),Position=AL.Position or UD(),
+LayoutOrder=AL.LayoutOrder or 0,Parent=Ar,
 })
 E(b,5)
 O(b)
@@ -339,120 +340,120 @@ for k,v in pairs(t) do r[k]=type(v)=="table" and Ca(v) or v end
 return r
 end
 local function sig(s)
-local GB={string.format("%.1f",s.cooldown),s.beam,tostring(s.scopeColor),tostring(s.plastic),tostring(s.solid)}
+local GC={string.format("%.1f",s.cooldown),s.beam,tostring(s.scopeColor),tostring(s.plastic),tostring(s.solid)}
 for _,k in ipairs({"body","core"}) do
 local d=s[k]
-table.insert(GB,tostring(d.colorSet) .. d.color:ToHex() .. d.tex .. d.mat)
+table.insert(GC,tostring(d.colorSet) .. d.color:ToHex() .. d.tex .. d.mat)
 end
-return table.concat(GB,"|")
+return table.concat(GC,"|")
 end
-local function B_(hit,FG,At,GC)
-local BO=false
+local function Ba(hit,FI,As,GD)
+local BN=false
 hit.InputBegan:Connect(function(i)
 if i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch then
-BO=true
-if At then At.ScrollingEnabled=false end
-FG(i.Position)
+BN=true
+if As then As.ScrollingEnabled=false end
+FI(i.Position)
 end
 end)
 UIS.InputChanged:Connect(function(i)
-if BO and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
-FG(i.Position)
+if BN and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
+FI(i.Position)
 end
 end)
 UIS.InputEnded:Connect(function(i)
-if BO and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
-BO=false
-if At then At.ScrollingEnabled=true end
-if GC then GC() end
+if BN and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
+BN=false
+if As then As.ScrollingEnabled=true end
+if GD then GD() end
 end
 end)
 end
-local Bn,ES=Uq(52,199,89),Uq(58,58,64)
-local function BC(As,Fr,Dg,AL)
+local Bo,EV=Ux(52,199,89),Ux(58,58,64)
+local function BC(Ar,Fs,Di,AL)
 AL=AL or {}
-local Bv=Fr and true or false
+local Bu=Fs and true or false
 local t=new("TextButton",{
-Text="",AutoButtonColor=false,BorderSizePixel=0,Size=UF(52,30),
-Position=AL.Position or UD(1,-52,.5,-15),BackgroundColor3=Bv and Bn or ES,
-BackgroundTransparency=0.12,LayoutOrder=AL.LayoutOrder or 0,Parent=As,
+Text="",AutoButtonColor=false,BorderSizePixel=0,Size=Uq(52,30),
+Position=AL.Position or UD(1,-52,.5,-15),BackgroundColor3=Bu and Bo or EV,
+BackgroundTransparency=0.12,LayoutOrder=AL.LayoutOrder or 0,Parent=Ar,
 })
 E(t,15)
 local st=O(t,Color3.new(1,1,1),1)
 st.Transparency=0.72
-local GD=new("Frame",{BackgroundColor3=Color3.new(1,1,1),BackgroundTransparency=0.75,BorderSizePixel=0,Position=UD(0,4,0,2),Size=UD(1,-8,0.45,0),Parent=t})
-E(GD,12)
-new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(0.1,1),Parent=GD})
-local EC=new("Frame",{AnchorPoint=Vector2.new(0,.5),Size=UF(26,26),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,ZIndex=2,Parent=t})
-E(EC,13)
-O(EC,Color3.new(0,0,0),1).Transparency=0.85
+local GE=new("Frame",{BackgroundColor3=Color3.new(1,1,1),BackgroundTransparency=0.75,BorderSizePixel=0,Position=UD(0,4,0,2),Size=UD(1,-8,0.45,0),Parent=t})
+E(GE,12)
+new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(0.1,1),Parent=GE})
+local EE=new("Frame",{AnchorPoint=Vector2.new(0,.5),Size=Uq(26,26),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,ZIndex=2,Parent=t})
+E(EE,13)
+O(EE,Color3.new(0,0,0),1).Transparency=0.85
 local ti=TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.EasingDirection.Out)
-local function Ba(Fs)
-local pos=UD(0,Bv and 24 or 2,.5,0)
-local col=Bv and Bn or ES
-if Fs then
-Bu:Create(EC,ti,{Position=pos}):Play()
-Bu:Create(t,ti,{BackgroundColor3=col}):Play()
+local function Bb(Ft)
+local pos=UD(0,Bu and 24 or 2,.5,0)
+local col=Bu and Bo or EV
+if Ft then
+Bt:Create(EE,ti,{Position=pos}):Play()
+Bt:Create(t,ti,{BackgroundColor3=col}):Play()
 else
-EC.Position=pos
+EE.Position=pos
 t.BackgroundColor3=col
 end
 end
-Ba(false)
+Bb(false)
 t.MouseButton1Click:Connect(function()
-Bv=not Bv
-Ba(true)
-if Dg then Dg(Bv) end
+Bu=not Bu
+Bb(true)
+if Di then Di(Bu) end
 end)
 return {
 frame=t,
-get=function() return Bv end,
+get=function() return Bu end,
 set=function(v)
 v=v and true or false
-if v~=Bv then Bv=v Ba(true) end
+if v~=Bu then Bu=v Bb(true) end
 end,
 }
 end
 local function An(s)
 return (tostring(s):lower():gsub("[^%w]",""))
 end
-local Cg,Dh={},{}
-for _,n in ipairs(AX.ToolNames) do
+local Cg,Dj={},{}
+for _,n in ipairs(AW.ToolNames) do
 local k=An(n)
 if k~="" and not Cg[k] then
 Cg[k]=true
-table.insert(Dh,k)
+table.insert(Dj,k)
 end
 end
-local GE={}
-for _,b in ipairs(AX.BlockKeywords) do table.insert(GE,An(b)) end
-local function Ae(AN)
+local GF={}
+for _,b in ipairs(AW.BlockKeywords) do table.insert(GF,An(b)) end
+local function Ae(Aa)
 if SET.allowBombs then return false end
-local k=An(AN)
-for _,b in ipairs(GE) do
+local k=An(Aa)
+for _,b in ipairs(GF) do
 if b~="" and k:find(b,1,true) then return true end
 end
 return false
 end
-local Co={}
-local function Cp(AN)
-local FH=Co[AN]
-if FH then return FH end
-local k=An(AN)
-local ET=0
+local Cp={}
+local function Cq(Aa)
+local FJ=Cp[Aa]
+if FJ then return FJ end
+local k=An(Aa)
+local EW=0
 if k~="" then
 if Cg[k] then
-ET=100
+EW=100
 else
-for _,n in ipairs(Dh) do
-if #n>=5 and k:find(n,1,true) then ET=50 break end
+for _,n in ipairs(Dj) do
+if #n>=5 and k:find(n,1,true) then EW=50 break end
 end
 end
 end
-Co[AN]=ET
-return ET
+Cp[Aa]=EW
+return EW
 end
-local Bw={Character=3,Equipped=3,Backpack=2,Camera=1,Workspace=0,Display=0}
+local Bv={Character=3,Equipped=3,Backpack=2,Camera=1,Workspace=0,Display=0}
 local CO={
 head=true,torso=true,uppertorso=true,lowertorso=true,humanoidrootpart=true,
 leftarm=true,rightarm=true,leftleg=true,rightleg=true,
@@ -460,7 +461,7 @@ lefthand=true,righthand=true,leftfoot=true,rightfoot=true,
 leftupperarm=true,rightupperarm=true,leftlowerarm=true,rightlowerarm=true,
 leftupperleg=true,rightupperleg=true,leftlowerleg=true,rightlowerleg=true,
 }
-local function Cq(i)
+local function Cr(i)
 return i~=nil and i.Parent~=nil and i:IsDescendantOf(game)
 end
 local function AD(p)
@@ -468,78 +469,78 @@ if not p:IsA("MeshPart") then return false end
 if p:GetAttribute("FluxScope") then return true end
 local Cb=p:GetAttribute("FluxOrigTex")
 local id=tostring(Cb~=nil and Cb or p.TextureID):match("%d+") or ""
-local AN=DK[id]
-if AN then
-p:SetAttribute("FluxScope",AN)
+local Aa=DL[id]
+if Aa then
+p:SetAttribute("FluxScope",Aa)
 return true
 end
 return false
 end
-local function DQ(i)
-local sc=Cp(i.Name)
+local function DS(i)
+local sc=Cq(i.Name)
 if i:IsA("Tool") then
 local h=i:FindFirstChild("Handle")
 if h and AD(h) then sc+=100 end
 end
 return sc
 end
-local BP,DL={},0
-local function Di()
+local BO,DM={},0
+local function Dk()
 if not SET.displays then return {} end
-if os.clock() - DL>2 then
-DL=os.clock()
-table.clear(BP)
-local FI=workspace:FindFirstChild("WeaponDisplays")
-if FI then
-for _,d in ipairs(FI:GetDescendants()) do
+if os.clock() - DM>2 then
+DM=os.clock()
+table.clear(BO)
+local FK=workspace:FindFirstChild("WeaponDisplays")
+if FK then
+for _,d in ipairs(FK:GetDescendants()) do
 if d.Name=="GunDisplay" and d:IsA("MeshPart") and AD(d) then
-table.insert(BP,d)
+table.insert(BO,d)
 end
 end
 end
 end
 local out={}
-for _,d in ipairs(BP) do
+for _,d in ipairs(BO) do
 if d.Parent then table.insert(out,d) end
 end
 return out
 end
-local function Cr(i)
+local function Cs(i)
 return i:IsA("Tool") or i:IsA("Model") or i:IsA("Accessory")
 end
-local function GT(i)
+local function GU(i)
 if i:IsA("BasePart") then return true end
-if i:IsA("Model") and Bc:GetPlayerFromCharacter(i) then return false end
+if i:IsA("Model") and Bd:GetPlayerFromCharacter(i) then return false end
 return i:FindFirstChildWhichIsA("BasePart",true)~=nil
 end
-local function Bx(Ft,Gl)
-local AE,Er={},{}
+local function Bw(Fu,Gm)
+local AE,Et={},{}
 local function add(i,src)
-if Er[i] or Ae(i.Name) then return end
-if not Gl and not GT(i) then return end
-Er[i]=true
-table.insert(AE,{inst=i,src=src,score=(src=="Display") and 60 or DQ(i),ord=#AE+1})
+if Et[i] or Ae(i.Name) then return end
+if not Gm and not GU(i) then return end
+Et[i]=true
+table.insert(AE,{inst=i,src=src,score=(src=="Display") and 60 or DS(i),ord=#AE+1})
 end
-local function Dj(AC,src)
+local function Dl(AC,src)
 for _,d in ipairs(AC:GetDescendants()) do
-if not Er[d] and (Cr(d) or d:IsA("BasePart")) then
-local sc=Cp(d.Name)
+if not Et[d] and (Cs(d) or d:IsA("BasePart")) then
+local sc=Cq(d.Name)
 if d:IsA("Accessory") and sc<100 then sc=0 end
 if sc>0 and not Ae(d.Name) then
-local FJ=false
+local FL=false
 local a=d.Parent
 while a and a~=AC do
-if Er[a] then FJ=true break end
+if Et[a] then FL=true break end
 a=a.Parent
 end
-if not FJ then add(d,src) end
+if not FL then add(d,src) end
 end
 end
 end
 end
-local AY=H.Character
-if AY then
-for _,t in ipairs(AY:GetChildren()) do
+local AX=H.Character
+if AX then
+for _,t in ipairs(AX:GetChildren()) do
 if t:IsA("Tool") then add(t,"Character") end
 end
 end
@@ -552,80 +553,80 @@ end
 local cam=workspace.CurrentCamera
 if cam then
 for _,c in ipairs(cam:GetChildren()) do
-if Cr(c) then add(c,"Camera") end
+if Cs(c) then add(c,"Camera") end
 for _,g in ipairs(c:GetChildren()) do
-if Cr(g) then add(g,"Camera") end
+if Cs(g) then add(g,"Camera") end
 end
 end
 end
-if AY then Dj(AY,"Equipped") end
-if cam then Dj(cam,"Camera") end
-if AY then
-for _,d in ipairs(AY:GetDescendants()) do
-if not Er[d] and (d:IsA("Model") or d:IsA("BasePart")) and not CO[An(d.Name)] and not Ae(d.Name) then
-local Dk=false
+if AX then Dl(AX,"Equipped") end
+if cam then Dl(cam,"Camera") end
+if AX then
+for _,d in ipairs(AX:GetDescendants()) do
+if not Et[d] and (d:IsA("Model") or d:IsA("BasePart")) and not CO[An(d.Name)] and not Ae(d.Name) then
+local Dm=false
 local a=d.Parent
-while a and a~=AY do
-if Er[a] or a:IsA("Accessory") or a:IsA("Tool") then Dk=true break end
+while a and a~=AX do
+if Et[a] or a:IsA("Accessory") or a:IsA("Tool") then Dm=true break end
 a=a.Parent
 end
-if not Dk then add(d,"Equipped") end
+if not Dm then add(d,"Equipped") end
 end
 end
 end
-for _,d in ipairs(Di()) do add(d,"Display") end
-if Ft then
+for _,d in ipairs(Dk()) do add(d,"Display") end
+if Fu then
 local n=0
 for _,d in ipairs(workspace:GetDescendants()) do
 if n>=30 then break end
-if Cr(d) and Cg[An(d.Name)] then
-local Dk=false
+if Cs(d) and Cg[An(d.Name)] then
+local Dm=false
 local a=d.Parent
 while a and a~=workspace do
-if a:IsA("Model") and a:FindFirstChildOfClass("Humanoid") then Dk=true break end
+if a:IsA("Model") and a:FindFirstChildOfClass("Humanoid") then Dm=true break end
 a=a.Parent
 end
-if not Dk then
-local GU=#AE
+if not Dm then
+local GV=#AE
 add(d,"Workspace")
-if #AE>GU then n+=1 end
+if #AE>GV then n+=1 end
 end
 end
 end
 end
 return AE
 end
-local function Dl(AE)
+local function Dn(AE)
 table.sort(AE,function(a,b)
-local ka=a.score*10+Bw[a.src]
-local kb=b.score*10+Bw[b.src]
+local ka=a.score*10+Bv[a.src]
+local kb=b.score*10+Bv[b.src]
 if ka~=kb then return ka>kb end
 return a.ord<b.ord
 end)
 end
-local function Cs(CP,EU)
-local AE=Bx(false)
-Dl(AE)
+local function Ct(CP,EX)
+local AE=Bw(false)
+Dn(AE)
 if CP and (#AE==0 or AE[1].score==0) then
-local Fu=Bx(true)
-Dl(Fu)
-if #Fu>0 and (#AE==0 or Fu[1].score>AE[1].score) then AE=Fu end
+local Fv=Bw(true)
+Dn(Fv)
+if #Fv>0 and (#AE==0 or Fv[1].score>AE[1].score) then AE=Fv end
 end
-if EU then
+if EX then
 for _,e in ipairs(AE) do
-if An(e.inst.Name)==EU then return e.inst end
+if An(e.inst.Name)==EX then return e.inst end
 end
 end
 return AE[1] and AE[1].inst
 end
-local AZ=setmetatable({},{__mode="k"})
+local AY=setmetatable({},{__mode="k"})
 local Q={}
-local ED={
+local EF={
 head=true,torso=true,uppertorso=true,lowertorso=true,humanoidrootpart=true,
 leftarm=true,rightarm=true,leftleg=true,rightleg=true,lefthand=true,righthand=true,
 leftfoot=true,rightfoot=true,leftupperarm=true,rightupperarm=true,leftlowerarm=true,rightlowerarm=true,
 }
-local function AU(AC)
+local function AT(AC)
 local AE=AC:GetDescendants()
 if AC:IsA("BasePart") then table.insert(AE,1,AC) end
 return AE
@@ -641,7 +642,7 @@ return false
 end
 local BR={}
 BR.ps={}
-pcall(function() if isfile and readfile and isfile("FluxState.json") then BR.ps=T:JSONDecode(readfile("FluxState.json")) end end)
+pcall(function() if isfile and readfile and isfile("FluxState.json") then BR.ps=u:JSONDecode(readfile("FluxState.json")) end end)
 if type(BR.ps)~="table" then BR.ps={} end
 BR.logs={}
 function BR.log(msg)
@@ -652,7 +653,7 @@ BR.log("Script started")
 local MM={regAt=setmetatable({},{__mode="k"}),ids={},cache=setmetatable({},{__mode="k"}),last={}}
 function MM.idsOf(AC)
 local ids={}
-for _,d in ipairs(AU(AC)) do
+for _,d in ipairs(AT(AC)) do
 if d:IsA("MeshPart") or d:IsA("SpecialMesh") then
 local num=tostring(d.MeshId):match("%d+")
 if num then ids[num]=true end
@@ -662,12 +663,12 @@ return ids
 end
 function MM.same(Cd,st)
 if type(st)=="table" and st.__scope then
-for _,d in ipairs(AU(Cd)) do
+for _,d in ipairs(AT(Cd)) do
 if d:IsA("MeshPart") and AD(d) and d:GetAttribute("FluxScope")==st.__scope then return true end
 end
 local ids=st.__ids   -- copies whose texture was swapped/changed by the game but still use the scope weapon's mesh
 if type(ids)=="table" and #ids>0 then
-for _,d in ipairs(AU(Cd)) do
+for _,d in ipairs(AT(Cd)) do
 if d:IsA("MeshPart") then
 local n=tostring(d.MeshId):match("%d+")
 if n then for _,id in ipairs(ids) do if id==n then return true end end end
@@ -679,14 +680,14 @@ end
 if not SET.strict then return true end
 local ids=type(st)=="table" and st.__ids
 if type(ids)~="table" or #ids==0 then return true end
-local GV=MM.idsOf(Cd)
+local GW=MM.idsOf(Cd)
 if Cd:IsA("MeshPart") then
 local n=tostring(Cd.MeshId):match("%d+")
-if n then GV[n]=true end
+if n then GW[n]=true end
 end
-if not next(GV) then return true end
+if not next(GW) then return true end
 for _,id in ipairs(ids) do
-if GV[id] then return true end
+if GW[id] then return true end
 end
 return false
 end
@@ -694,35 +695,35 @@ MM.scanAt,MM.near=0,{}
 function MM.scanWorld()
 local out,AC={},H.Character and H.Character:FindFirstChild("HumanoidRootPart")
 if not AC then return out end
-local GW,EV,i,n,EW=AC.Position,{{workspace,0}},1,0,{}
-while i<=#EV and n<9000 do
-local HM,GF=EV[i][1],EV[i][2]
+local GX,EY,i,n,EZ=AC.Position,{{workspace,0}},1,0,{}
+while i<=#EY and n<9000 do
+local HK,GG=EY[i][1],EY[i][2]
 i=i+1
-for _,c in ipairs(HM:GetChildren()) do
+for _,c in ipairs(HK:GetChildren()) do
 n=n+1
 if c:IsA("MeshPart") then
 local num=tostring(c.MeshId):match("%d+")
 local key=num and MM.ids[num] or (Q.gun and AD(c) and MM.same(c,Q.gun) and "gun") or nil
-if key and Q[key] and MM.same(c,Q[key]) and (c.Position - GW).Magnitude<15 and not Ae(c.Name) and not c:FindFirstAncestor("WeaponDisplays") then
+if key and Q[key] and MM.same(c,Q[key]) and (c.Position - GX).Magnitude<15 and not Ae(c.Name) and not c:FindFirstAncestor("WeaponDisplays") then
 local top,a=c,c.Parent
 while a and a~=workspace do
 if a:IsA("Model") or a:IsA("Tool") or a:IsA("Accessory") then top=a end
 a=a.Parent
 end
-local FK=top:IsA("Model") and Bc:GetPlayerFromCharacter(top)
-if FK and FK~=H then
+local FM=top:IsA("Model") and Bd:GetPlayerFromCharacter(top)
+if FM and FM~=H then
 top=nil
-elseif FK then
+elseif FM then
 top=c
 end
-if top and not EW[top] then
-EW[top]=true
+if top and not EZ[top] then
+EZ[top]=true
 table.insert(out,{inst=top,key=key})
 end
 end
-elseif GF<4 and c~=workspace.CurrentCamera and not c:IsA("Terrain") and not c:IsA("Script") and not c:IsA("LocalScript") then
-if not (c:IsA("Model") and Bc:GetPlayerFromCharacter(c)) then
-table.insert(EV,{c,GF+1})
+elseif GG<4 and c~=workspace.CurrentCamera and not c:IsA("Terrain") and not c:IsA("Script") and not c:IsA("LocalScript") then
+if not (c:IsA("Model") and Bd:GetPlayerFromCharacter(c)) then
+table.insert(EY,{c,GG+1})
 end
 end
 end
@@ -748,22 +749,22 @@ end
 MM.cache[Cd]={t=now,key=key}
 return key
 end
-local function Ab(u)
-for _,d in ipairs(AU(u)) do
+local function Ab(V)
+for _,d in ipairs(AT(V)) do
 if d:IsA("BasePart") then
 if d:GetAttribute("FluxRole")==nil then
 local n=d.Name:lower()
-local EE=d.Material==Enum.Material.Neon
-for _,k in ipairs(AX.CoreKeywords) do
-if n:find(k) then EE=true break end
+local EG=d.Material==Enum.Material.Neon
+for _,k in ipairs(AW.CoreKeywords) do
+if n:find(k) then EG=true break end
 end
-local BK=d:IsA("MeshPart") and AD(d)
-if (ED[An(d.Name)] or Cc(d,u)) and not BK then
+local BJ=d:IsA("MeshPart") and AD(d)
+if (EF[An(d.Name)] or Cc(d,V)) and not BJ then
 d:SetAttribute("FluxRole","skip")
-elseif d.Transparency>=0.95 and not EE and not BK then
+elseif d.Transparency>=0.95 and not EG and not BJ then
 d:SetAttribute("FluxRole","skip")
 else
-d:SetAttribute("FluxRole",EE and "core" or "body")
+d:SetAttribute("FluxRole",EG and "core" or "body")
 d:SetAttribute("FluxOrigColor",d.Color)
 d:SetAttribute("FluxOrigMat",d.Material.Name)
 d:SetAttribute("FluxOrigTex",d:IsA("MeshPart") and d.TextureID or "")
@@ -791,38 +792,38 @@ end
 end
 end
 end
-local function Ct(AC)
-local EF,EG={},{}
-for _,d in ipairs(AU(AC)) do
+local function Cu(AC)
+local EH,EI={},{}
+for _,d in ipairs(AT(AC)) do
 if d:IsA("BasePart") then
 local r=d:GetAttribute("FluxRole")
-if r=="core" then table.insert(EG,d) elseif r=="body" then table.insert(EF,d) end
+if r=="core" then table.insert(EI,d) elseif r=="body" then table.insert(EH,d) end
 end
 end
-return EF,EG
+return EH,EI
 end
 local function BD(st)
 local sd=st.scopeColor~="" and AI[st.scopeColor]
 if sd then return sd.color end
 if st.body.colorSet then return st.body.color end
-local td=st.body.mat=="Default" and BI[st.body.tex]
+local td=st.body.mat=="Default" and BH[st.body.tex]
 if td then return td.bc end
 return Color3.new(1,1,1)
 end
-local function Es(st)
+local function Eu(st)
 if st.plastic then return BD(st) end
 local sd=st.scopeColor~="" and AI[st.scopeColor]
 if sd and not sd.keep then return sd.color end
-local td=st.scopeColor=="" and st.body.mat=="Default" and not st.body.colorSet and BI[st.body.tex]
+local td=st.scopeColor=="" and st.body.mat=="Default" and not st.body.colorSet and BH[st.body.tex]
 if td then return td.bc end
 return st.core.color
 end
 local function CQ(p,cfg,st)
-local DM=p:GetAttribute("FluxOrigColor") or p.Color
-local EX=Enum.Material[p:GetAttribute("FluxOrigMat") or "Plastic"]
-local Fv=p:GetAttribute("FluxOrigTex") or ""
-local Bo=cfg.colorSet or cfg.tex~="" or cfg.mat~="Default"
-local BK=st~=nil and p:IsA("MeshPart") and AD(p)
+local DN=p:GetAttribute("FluxOrigColor") or p.Color
+local E_=Enum.Material[p:GetAttribute("FluxOrigMat") or "Plastic"]
+local Fw=p:GetAttribute("FluxOrigTex") or ""
+local Bp=cfg.colorSet or cfg.tex~="" or cfg.mat~="Default"
+local BJ=st~=nil and p:IsA("MeshPart") and AD(p)
 if st~=nil and st.plastic and p:IsA("BasePart") then
 if p:GetAttribute("FluxOrigTr")==nil then
 p:SetAttribute("FluxOrigTr",p.Transparency)
@@ -837,7 +838,7 @@ for _,c in ipairs(p:GetChildren()) do
 if c:IsA("Decal") or c:IsA("Texture") then
 if c:GetAttribute("FluxOrigT")~=nil then c.Transparency=1 end
 elseif c:IsA("SurfaceAppearance") then
-AZ[p]=c
+AY[p]=c
 c.Parent=nil
 end
 end
@@ -849,41 +850,41 @@ p.MaterialVariant=p:GetAttribute("FluxOrigMV") or ""
 p:SetAttribute("FluxOrigTr",nil)
 p:SetAttribute("FluxOrigMV",nil)
 end
-local DN=BK and st.scopeColor~="" and not st.solid and AI[st.scopeColor] or nil
-if DN then
-p.Color=DM
-p.Material=EX
-p.TextureID=DN.tex
+local DO=BJ and st.scopeColor~="" and not st.solid and AI[st.scopeColor] or nil
+if DO then
+p.Color=DN
+p.Material=E_
+p.TextureID=DO.tex
 for _,c in ipairs(p:GetChildren()) do
 if c:IsA("Decal") or c:IsA("Texture") then
 local o=c:GetAttribute("FluxOrigT")
 if o~=nil then c.Transparency=o end
 end
 end
-if AZ[p] and not p:FindFirstChildOfClass("SurfaceAppearance") then
-AZ[p].Parent=p
-AZ[p]=nil
+if AY[p] and not p:FindFirstChildOfClass("SurfaceAppearance") then
+AY[p].Parent=p
+AY[p]=nil
 end
 return
 end
-if st~=nil and st.scopeColor~="" and (st.solid or not BK) and AI[st.scopeColor] then
+if st~=nil and st.scopeColor~="" and (st.solid or not BJ) and AI[st.scopeColor] then
 cfg={colorSet=true,color=AI[st.scopeColor].color,tex="",mat=cfg.mat}
-Bo=true
+Bp=true
 end
-local FL=cfg.colorSet or cfg.mat~="Default"
-local GX=FL or cfg.tex~=""
-p.Color=cfg.colorSet and cfg.color or DM
+local FN=cfg.colorSet or cfg.mat~="Default"
+local GY=FN or cfg.tex~=""
+p.Color=cfg.colorSet and cfg.color or DN
 if p:IsA("MeshPart") and cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet then
 p.Color=Color3.new(1,1,1)
 end
-p.Material=cfg.mat~="Default" and Enum.Material[cfg.mat] or EX
+p.Material=cfg.mat~="Default" and Enum.Material[cfg.mat] or E_
 if p:IsA("MeshPart") then
 if cfg.mat=="Default" and cfg.tex~="" then
 p.TextureID="rbxassetid://" .. cfg.tex
-elseif FL then
+elseif FN then
 p.TextureID=""
 else
-p.TextureID=Fv
+p.TextureID=Fw
 end
 end
 for _,c in ipairs(p:GetChildren()) do
@@ -891,13 +892,13 @@ if c:IsA("SpecialMesh") then
 local o=c:GetAttribute("FluxOrigTex") or c.TextureId
 if cfg.mat=="Default" and cfg.tex~="" then
 c.TextureId="rbxassetid://" .. cfg.tex
-elseif FL then
+elseif FN then
 c.TextureId=""
 else
 c.TextureId=o
 end
 local vc=c:GetAttribute("FluxOrigVC")
-if vc then c.VertexColor=FL and Vector3.new(1,1,1) or vc end
+if vc then c.VertexColor=FN and Vector3.new(1,1,1) or vc end
 elseif c:IsA("Decal") or c:IsA("Texture") then
 local o=c:GetAttribute("FluxOrigT")
 if c:GetAttribute("FluxOrigDT")==nil then c:SetAttribute("FluxOrigDT",c.Texture) end
@@ -906,62 +907,62 @@ c.Texture="rbxassetid://" .. cfg.tex
 if o~=nil then c.Transparency=o end
 else
 c.Texture=c:GetAttribute("FluxOrigDT")
-if o~=nil then c.Transparency=FL and 1 or o end
+if o~=nil then c.Transparency=FN and 1 or o end
 end
 end
 end
-local EY=cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet
-local Cu=p:FindFirstChildOfClass("SurfaceAppearance")
-if not Cu and AZ[p] and (EY or not Bo) then
-AZ[p].Parent=p
-Cu=AZ[p]
-AZ[p]=nil
+local Ea=cfg.tex~="" and cfg.mat=="Default" and not cfg.colorSet
+local Cv=p:FindFirstChildOfClass("SurfaceAppearance")
+if not Cv and AY[p] and (Ea or not Bp) then
+AY[p].Parent=p
+Cv=AY[p]
+AY[p]=nil
 end
-if Cu then
-if Cu:GetAttribute("FluxOrigCM")==nil then Cu:SetAttribute("FluxOrigCM",Cu.ColorMap) end
-if EY then
-Cu.ColorMap="rbxassetid://" .. cfg.tex
+if Cv then
+if Cv:GetAttribute("FluxOrigCM")==nil then Cv:SetAttribute("FluxOrigCM",Cv.ColorMap) end
+if Ea then
+Cv.ColorMap="rbxassetid://" .. cfg.tex
 else
-Cu.ColorMap=Cu:GetAttribute("FluxOrigCM")
-if Bo then
-AZ[p]=Cu
-Cu.Parent=nil
+Cv.ColorMap=Cv:GetAttribute("FluxOrigCM")
+if Bp then
+AY[p]=Cv
+Cv.Parent=nil
 end
 end
 end
 end
-local function EH(AC,st,Au)
-local GG=Cn[st.beam] or 1
-local EZ=st.scopeColor~="" and AI[st.scopeColor] or nil
-local DR=(st.scopeColor=="" and not st.plastic and st.body.mat=="Default" and not st.body.colorSet) and BI[st.body.tex] or nil
-for _,d in ipairs(AU(AC)) do
+local function EJ(AC,st,At)
+local GH=Co[st.beam] or 1
+local Eb=st.scopeColor~="" and AI[st.scopeColor] or nil
+local DT=(st.scopeColor=="" and not st.plastic and st.body.mat=="Default" and not st.body.colorSet) and BH[st.body.tex] or nil
+for _,d in ipairs(AT(AC)) do
 if d:IsA("Beam") then
 if d:GetAttribute("FluxW0")==nil then
 d:SetAttribute("FluxW0",d.Width0)
 d:SetAttribute("FluxW1",d.Width1)
 d:SetAttribute("FluxColor",d.Color)
 end
-d.Width0=d:GetAttribute("FluxW0")*GG
-d.Width1=d:GetAttribute("FluxW1")*GG
-local FM=(not Au) or d.Name=="CustomBeam" or d:FindFirstAncestor("CustomBeam")~=nil
+d.Width0=d:GetAttribute("FluxW0")*GH
+d.Width1=d:GetAttribute("FluxW1")*GH
+local FO=(not At) or d.Name=="CustomBeam" or d:FindFirstAncestor("CustomBeam")~=nil
 local CX
-if Au and FM and st.plastic then
+if At and FO and st.plastic then
 CX=BD(st)
-elseif FM and EZ and not EZ.keep then
-CX=EZ.color
-elseif DR then
-CX=DR.bc
+elseif FO and Eb and not Eb.keep then
+CX=Eb.color
+elseif DT then
+CX=DT.bc
 elseif st.core.colorSet then
 CX=st.core.color
-elseif not Au and st.body.colorSet then
+elseif not At and st.body.colorSet then
 CX=st.body.color
 end
 d.Color=CX and ColorSequence.new(CX,CX) or d:GetAttribute("FluxColor")
-elseif (d:IsA("Script") or d:IsA("LocalScript")) and Au and d:FindFirstAncestor("CustomBeam")~=nil then
+elseif (d:IsA("Script") or d:IsA("LocalScript")) and At and d:FindFirstAncestor("CustomBeam")~=nil then
 if d:GetAttribute("FluxOrigDis")==nil then
 d:SetAttribute("FluxOrigDis",d.Disabled)
 end
-if EZ or st.plastic or DR then
+if Eb or st.plastic or DT then
 d.Disabled=true
 else
 d.Disabled=d:GetAttribute("FluxOrigDis")
@@ -969,116 +970,116 @@ end
 end
 end
 end
-local function AJ(AC,st,Et)
-local EF,EG=Ct(AC)
-for _,p in ipairs(EF) do CQ(p,st.body,st) end
-for _,p in ipairs(EG) do
+local function AJ(AC,st,Ev)
+local EH,EI=Cu(AC)
+for _,p in ipairs(EH) do CQ(p,st.body,st) end
+for _,p in ipairs(EI) do
 local cfg=st.core
 if p:IsA("MeshPart") and AD(p) then
 cfg=st.body       -- a scope mesh is always styled with the Body settings,even if it was tagged as "core"
 elseif cfg.tex=="" and st.body.tex~="" and st.body.mat=="Default"
-and ((p:GetAttribute("FluxOrigTex") or "")~="" or p:FindFirstChildOfClass("SurfaceAppearance") or AZ[p]) then
+and ((p:GetAttribute("FluxOrigTex") or "")~="" or p:FindFirstChildOfClass("SurfaceAppearance") or AY[p]) then
 cfg={color=cfg.color,colorSet=cfg.colorSet,mat=cfg.mat,tex=st.body.tex}
 end
 CQ(p,cfg,st)
 end
-local Au=false
-for _,d in ipairs(AU(AC)) do
-if d:IsA("MeshPart") and AD(d) then Au=true break end
+local At=false
+for _,d in ipairs(AT(AC)) do
+if d:IsA("MeshPart") and AD(d) then At=true break end
 end
-if not Et then EH(AC,st,Au) end
+if not Ev then EJ(AC,st,At) end
 end
-local function AO(u)
-local function GH(AE)
+local function AO(V)
+local function GI(AE)
 local p=AE[1]
 return p and (p:GetAttribute("FluxOrigColor") or p.Color) or Color3.new(1,1,1)
 end
-local EF,EG={},{}
-if u then EF,EG=Ct(u) end
+local EH,EI={},{}
+if V then EH,EI=Cu(V) end
 return {
-cooldown=AX.MinCooldown,beam="Classic",preset=nil,scopeColor="",plastic=false,solid=true,
-body={color=GH(EF),colorSet=false,tex="",mat="Default"},
-core={color=GH(EG),colorSet=false,tex="",mat="Default"},
+cooldown=AW.MinCooldown,beam="Classic",preset=nil,scopeColor="",plastic=false,solid=true,
+body={color=GI(EH),colorSet=false,tex="",mat="Default"},
+core={color=GI(EI),colorSet=false,tex="",mat="Default"},
 }
 end
-local function By(v)
+local function Bx(v)
 H:SetAttribute("ShotCooldown",v)
-local r=Cm:FindFirstChild(AX.CooldownRemote)
+local r=Cn:FindFirstChild(AW.CooldownRemote)
 if r and r:IsA("RemoteEvent") then r:FireServer(v) end
 end
-local BQ
-pcall(function() BQ=game.Workspace.Retargeting end)
+local BP
+pcall(function() BP=game.Workspace.Retargeting end)
 local function BF()
 pcall(function()
 if SET.noRetarget then
 game.Workspace.Retargeting=Enum.AnimatorRetargetingMode.Disabled
-elseif BQ~=nil then
-game.Workspace.Retargeting=BQ
+elseif BP~=nil then
+game.Workspace.Retargeting=BP
 end
 end)
 end
-local DS=game:GetService("SoundService")
-local DT="rbxassetid://6968135315"
+local DU=game:GetService("SoundService")
+local DV="rbxassetid://6968135315"
 local Af="Gun"
-local Bz=2
-local CA=Instance.new("Sound")
-CA.SoundId=DT
-CA.Volume=1
-CA.Parent=DS
-local function CB()
-if SET.gunSound then CA:Play() end
+local By=2
+local Bz=Instance.new("Sound")
+Bz.SoundId=DV
+Bz.Volume=1
+Bz.Parent=DU
+local function CA()
+if SET.gunSound then Bz:Play() end
 end
-local function Cv(AY)
-local hum=AY:WaitForChild("Humanoid",10)
-local Dm=hum and hum:WaitForChild("Animator",10)
-local Av=-math.huge
-if Dm then
-Dm.AnimationPlayed:Connect(function(BE)
+local function Cw(AX)
+local hum=AX:WaitForChild("Humanoid",10)
+local Do=hum and hum:WaitForChild("Animator",10)
+local Au=-math.huge
+if Do then
+Do.AnimationPlayed:Connect(function(BE)
 if not SET.reloadSkip or BE.Priority~=Enum.AnimationPriority.Action then return end
-local Cw,DO=false,false
-for _,t in ipairs(AY:GetChildren()) do
+local Cx,DP=false,false
+for _,t in ipairs(AX:GetChildren()) do
 if t:IsA("Tool") then
-if t.Name==Af then Cw=true else DO=true end
+if t.Name==Af then Cx=true else DP=true end
 end
 end
-local Cx=(os.clock() - Av<=Bz) and not DO
-if Cw or Cx then
+local Cy=(os.clock() - Au<=By) and not DP
+if Cx or Cy then
 BE:Stop()
 end
 end)
 end
-AY.ChildAdded:Connect(function(Dn)
-if not Dn:IsA("Tool") then return end
-if Dn.Name==Af then
-CB()
+AX.ChildAdded:Connect(function(Dp)
+if not Dp:IsA("Tool") then return end
+if Dp.Name==Af then
+CA()
 else
-Av=-math.huge
+Au=-math.huge
 end
 end)
-AY.ChildRemoved:Connect(function(Dn)
-if Dn:IsA("Tool") and Dn.Name==Af then
-CB()
-Av=os.clock()
+AX.ChildRemoved:Connect(function(Dp)
+if Dp:IsA("Tool") and Dp.Name==Af then
+CA()
+Au=os.clock()
 end
 end)
 end
-local DU=Vector3.new(1.2,0.8,0)
-local BS=false
+local DW=Vector3.new(1.2,0.8,0)
+local BQ=false
 AB.RenderStepped:Connect(function()
-local AY=H.Character
-local hum=AY and AY:FindFirstChildOfClass("Humanoid")
+local AX=H.Character
+local hum=AX and AX:FindFirstChildOfClass("Humanoid")
 if not hum then return end
 if SET.oldShiftlock then
-hum.CameraOffset=(UIS.MouseBehavior==Enum.MouseBehavior.LockCenter) and DU or Vector3.zero
-BS=true
-elseif BS then
+hum.CameraOffset=(UIS.MouseBehavior==Enum.MouseBehavior.LockCenter) and DW or Vector3.zero
+BQ=true
+elseif BQ then
 hum.CameraOffset=Vector3.zero
-BS=false
+BQ=false
 end
 end)
-local function Fw(t)
+local function Fx(t)
 if BR.off then return end
-if not Cr(t) or Ae(t.Name) then return end
+if not Cs(t) or Ae(t.Name) then return end
 local st=Q[An(t.Name)]
 if st then
 task.delay(0.2,function()
@@ -1090,45 +1091,45 @@ end)
 end)
 end
 end
-local function Eu(Ev)
-Ev.ChildAdded:Connect(Fw)
+local function Ew(Ex)
+Ex.ChildAdded:Connect(Fx)
 end
-local function GI(AY)
+local function GJ(AX)
 if BR.off then return end
-Eu(AY)
-task.spawn(Cv,AY)
-Eu(H:WaitForChild("Backpack"))
+Ew(AX)
+task.spawn(Cw,AX)
+Ew(H:WaitForChild("Backpack"))
 end
-local function Do()
+local function Dq()
 local cam=workspace.CurrentCamera
-if cam then Eu(cam) end
+if cam then Ew(cam) end
 end
-Do()
-workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(Do)
-local u,AK,J
-local AP,CC
+Dq()
+workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(Dq)
+local V,AK,I
+local AP,CB
 local CR=""
-local Aw=false
+local Av=false
 local AA={model=nil,yaw=0,pitch=0.1,base=0}
 local W={body={},core={}}
-local AG,Bd
-local function Cy(AE)
-local AY=H.Character
-local AC=AY and AY:FindFirstChild("HumanoidRootPart")
+local AG,Be
+local function Cz(AE)
+local AX=H.Character
+local AC=AX and AX:FindFirstChild("HumanoidRootPart")
 if not AC then return nil end
-local CS,Ew=nil,math.huge
+local CS,Ey=nil,math.huge
 for _,e in ipairs(AE) do
 if e.src=="Display" then
 local dd=(e.inst.Position - AC.Position).Magnitude
-if dd<Ew then CS,Ew=e.inst,dd end
+if dd<Ey then CS,Ey=e.inst,dd end
 end
 end
 return CS
 end
-local CD={}
-local function Ax()
-local AE=Bx(false,true)
-local DV,Ch,DW,out=nil,{},{},{}
+local CC={}
+local function Aw()
+local AE=Bw(false,true)
+local DX,Ch,DY,out=nil,{},{},{}
 if not MM.loaded then
 MM.loaded=true
 for k,v in pairs(Q) do
@@ -1148,7 +1149,7 @@ if e.src=="Character" and e.inst:IsA("Tool") then
 local idl,sc={},nil
 for id in pairs(MM.idsOf(e.inst)) do idl[#idl+1]=id end
 table.sort(idl)
-for _,d in ipairs(AU(e.inst)) do
+for _,d in ipairs(AT(e.inst)) do
 if d:IsA("MeshPart") and AD(d) then sc=d:GetAttribute("FluxScope") break end
 end
 local old=type(st.__ids)=="table" and table.concat(st.__ids,",") or ""
@@ -1174,8 +1175,8 @@ if mk and MM.same(e.inst,Q[mk]) then st=Q[mk] end
 end
 if st then
 if st.plastic and e.src=="Display" then
-DV=DV or Cy(AE)
-if e.inst~=DV then
+DX=DX or Cz(AE)
+if e.inst~=DX then
 if not Ch[key] then
 Ch[key]=Ca(st)
 Ch[key].plastic=false
@@ -1183,17 +1184,17 @@ end
 st=Ch[key]
 end
 end
-DW[e.inst]=true
+DY[e.inst]=true
 pcall(Ab,e.inst)
 table.insert(out,{inst=e.inst,st=st})
 end
 end
 if next(MM.ids) and H.Character then
 for _,c in ipairs(H.Character:GetChildren()) do
-if not DW[c] and (c:IsA("Accessory") or c:IsA("Model") or c:IsA("BasePart")) and not CO[An(c.Name)] and not Ae(c.Name) then
+if not DY[c] and (c:IsA("Accessory") or c:IsA("Model") or c:IsA("BasePart")) and not CO[An(c.Name)] and not Ae(c.Name) then
 local mk=MM.key(c)
 if mk and Q[mk] and MM.same(c,Q[mk]) then
-DW[c]=true
+DY[c]=true
 pcall(Ab,c)
 table.insert(out,{inst=c,st=Q[mk]})
 end
@@ -1202,17 +1203,17 @@ end
 end
 if next(MM.ids) and H.Character then
 for _,d in ipairs(H.Character:GetDescendants()) do
-if d:IsA("MeshPart") and not DW[d] then
+if d:IsA("MeshPart") and not DY[d] then
 local num=tostring(d.MeshId):match("%d+")
 local mk=num and MM.ids[num]
 if mk and Q[mk] and MM.same(d,Q[mk]) and not Ae(d.Name) then
-local Dk,a=false,d.Parent
+local Dm,a=false,d.Parent
 while a and a~=H.Character do
-if DW[a] then Dk=true break end
+if DY[a] then Dm=true break end
 a=a.Parent
 end
-if not Dk then
-DW[d]=true
+if not Dm then
+DY[d]=true
 pcall(Ab,d)
 table.insert(out,{inst=d,st=Q[mk]})
 end
@@ -1229,36 +1230,36 @@ MM.near=ok and res or {}
 end
 for _,r in ipairs(MM.near) do
 local st=Q[r.key]
-if st and r.inst.Parent and not DW[r.inst] then
-DW[r.inst]=true
+if st and r.inst.Parent and not DY[r.inst] then
+DY[r.inst]=true
 pcall(Ab,r.inst)
 table.insert(out,{inst=r.inst,st=st})
 end
 end
 end
-if Cq(u) and not DW[u] then
-local st=Q[An(u.Name)]
+if Cr(V) and not DY[V] then
+local st=Q[An(V.Name)]
 if st then
-pcall(Ab,u)
-table.insert(out,{inst=u,st=st})
+pcall(Ab,V)
+table.insert(out,{inst=V,st=st})
 end
 end
-CD=out
+CC=out
 end
 task.spawn(function()
 local CY=0
 while not BR.off do
-task.wait(SET.fastRefresh and DI or Bk)
+task.wait(SET.fastRefresh and DJ or Bl)
 if next(Q) then
 local now=os.clock()
-local Dp=now - CY>=Bk
-if Dp then
+local Dr=now - CY>=Bl
+if Dr then
 CY=now
-pcall(Ax)
+pcall(Aw)
 end
-for _,t in ipairs(CD) do
+for _,t in ipairs(CC) do
 if t.inst.Parent then
-pcall(AJ,t.inst,SET.rainbow and BR.rainbowSt(t.st) or t.st,(not SET.beamLock) and not Dp)
+pcall(AJ,t.inst,SET.rainbow and BR.rainbowSt(t.st) or t.st,(not SET.beamLock) and not Dr)
 end
 end
 end
@@ -1268,7 +1269,7 @@ function MM.bullet(st)
 local sd=st.scopeColor~="" and AI[st.scopeColor]
 if st.plastic then return BD(st) end
 if sd and not sd.keep then return sd.color end
-local td=st.body.mat=="Default" and not st.body.colorSet and BI[st.body.tex]
+local td=st.body.mat=="Default" and not st.body.colorSet and BH[st.body.tex]
 if td then return td.bc end
 if st.core.colorSet then return st.core.color end
 if st.body.colorSet then return st.body.color end
@@ -1276,19 +1277,19 @@ end
 workspace.DescendantAdded:Connect(function(d)
 if not (d:IsA("Beam") or d:IsA("Trail")) then return end
 task.defer(function()
-local AY=H.Character
+local AX=H.Character
 local a0=d.Attachment0 or (d:IsA("Beam") and d.Attachment1) or nil
-local FN=a0 and a0.Parent
-if not (AY and FN and FN:IsDescendantOf(AY)) then return end
-local Fx=AY:FindFirstChildWhichIsA("Tool")
-local key=Fx and (Q[An(Fx.Name)] and An(Fx.Name) or MM.key(Fx))
+local FP=a0 and a0.Parent
+if not (AX and FP and FP:IsDescendantOf(AX)) then return end
+local Fy=AX:FindFirstChildWhichIsA("Tool")
+local key=Fy and (Q[An(Fy.Name)] and An(Fy.Name) or MM.key(Fy))
 local c=key and Q[key] and MM.bullet(Q[key])
 if c then d.Color=ColorSequence.new(c,c) end
 end)
 end)
-if H.Character then task.spawn(GI,H.Character) end
-H.CharacterAdded:Connect(GI)
-local gui=new("ScreenGui",{Name="FluxCustomizer",ResetOnSpawn=false,IgnoreGuiInset=true,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,DisplayOrder=50,Parent=AV})
+if H.Character then task.spawn(GJ,H.Character) end
+H.CharacterAdded:Connect(GJ)
+local gui=new("ScreenGui",{Name="FluxCustomizer",ResetOnSpawn=false,IgnoreGuiInset=true,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,DisplayOrder=50,Parent=AU})
 local Ak=new("Frame",{
 Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),
 Size=UDim2.fromScale(.8,.9),BackgroundColor3=C.bg,BorderSizePixel=0,Parent=gui,
@@ -1296,62 +1297,62 @@ Size=UDim2.fromScale(.8,.9),BackgroundColor3=C.bg,BorderSizePixel=0,Parent=gui,
 new("UISizeConstraint",{MaxSize=Vector2.new(880,560),MinSize=Vector2.new(320,220),Parent=Ak})
 O(Ak,C.stroke)
 local CT=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,46),Parent=Ak})
-local CE=K(CT,"FLUXSCOPE",{Size=UD(.5,0,1,0),Position=UD(0,14,0,0),TextSize=22})
-local FO=btn(CT,"Close",{Size=UF(70,30),Position=UD(1,-80,.5,-15)})
-local Dq=btn(CT,"Settings",{Size=UF(78,30),Position=UD(1,-164,.5,-15)})
-local FP=btn(CT,"SAVED",{Size=UF(90,30),Position=UD(1,-262,.5,-15),Color=C.dim})
-FP.AutoButtonColor=false
+local CD=K(CT,"FLUXSCOPE",{Size=UD(.5,0,1,0),Position=UD(0,14,0,0),TextSize=22})
+local FQ=btn(CT,"Close",{Size=Uq(70,30),Position=UD(1,-80,.5,-15)})
+local Ds=btn(CT,"Settings",{Size=Uq(78,30),Position=UD(1,-164,.5,-15)})
+local FR=btn(CT,"SAVED",{Size=Uq(90,30),Position=UD(1,-262,.5,-15),Color=C.dim})
+FR.AutoButtonColor=false
 new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=CT})
-local FQ=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,0,46),Size=UD(1,0,1,-98),Parent=Ak})
-local function At(As,pos,CF)
+local FS=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,0,46),Size=UD(1,0,1,-98),Parent=Ak})
+local function As(Ar,pos,CE)
 local s=new("ScrollingFrame",{
-BackgroundTransparency=1,BorderSizePixel=0,Position=pos,Size=CF,ScrollBarThickness=3,
-CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,ScrollingDirection=Enum.ScrollingDirection.Y,Parent=As,
+BackgroundTransparency=1,BorderSizePixel=0,Position=pos,Size=CE,ScrollBarThickness=3,
+CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,ScrollingDirection=Enum.ScrollingDirection.Y,Parent=Ar,
 })
 new("UIListLayout",{Padding=UDim.new(0,0),SortOrder=Enum.SortOrder.LayoutOrder,Parent=s})
 return s
 end
-local GJ=At(FQ,UD(),UD(.38,0,1,0))
-local EI=At(FQ,UD(.38,0,0,0),UD(.62,0,1,0))
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(.38,0,0,0),Size=UD(0,1,1,0),Parent=FQ})
-local Cz=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,52),Parent=Ak})
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,1),Parent=Cz})
-local I=K(Cz,"Ready. Changes preview live before applying.",{Size=UD(.3,0,1,0),Position=UD(0,14,0,0),TextSize=12})
-I.TextWrapped=true
-I.TextTruncate=Enum.TextTruncate.None
-local CG=btn(Cz,"Applied",{Size=UF(130,34),Position=UD(1,-140,.5,-17)})
-local FR=btn(Cz,"Reset Defaults",{Size=UF(112,34),Position=UD(1,-262,.5,-17)})
-btn(Cz,"GitHub  E5UW",{Size=UF(100,26),Position=UD(1,-372,.5,-13),TextSize=11}).MouseButton1Click:Connect(function()
+local GK=As(FS,UD(),UD(.38,0,1,0))
+local EK=As(FS,UD(.38,0,0,0),UD(.62,0,1,0))
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(.38,0,0,0),Size=UD(0,1,1,0),Parent=FS})
+local DA=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,52),Parent=Ak})
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,1),Parent=DA})
+local J=K(DA,"Ready. Changes preview live before applying.",{Size=UD(.3,0,1,0),Position=UD(0,14,0,0),TextSize=12})
+J.TextWrapped=true
+J.TextTruncate=Enum.TextTruncate.None
+local CF=btn(DA,"Applied",{Size=Uq(130,34),Position=UD(1,-140,.5,-17)})
+local FT=btn(DA,"Reset Defaults",{Size=Uq(112,34),Position=UD(1,-262,.5,-17)})
+btn(DA,"GitHub  E5UW",{Size=Uq(100,26),Position=UD(1,-372,.5,-13),TextSize=11}).MouseButton1Click:Connect(function()
 pcall(setclipboard,"https://github.com/E5UW")
-I.Text="Link copied: github.com/E5UW"
+J.Text="Link copied: github.com/E5UW"
 end)
-local AQ,E_
+local AQ,Ec
 do
 local AF=game:GetService("Lighting")
-local function Bb()
+local function Bc()
 return {tint=Color3.new(1,1,1),k=1,brightness=0,contrast=0,saturation=0,bloom=0,sun=0,
 dof=0,focus=70,blur=0,vig=0,warm=0,moodK=0}
 end
-local M=Bb()
+local N=Bc()
 pcall(function()
 local t=BR.ps.shader
 if type(t)=="table" then
 for k,v in pairs(t) do
 if k=="tint" then
-if type(v)=="string" then M.tint=Color3.fromHex(v) end
+if type(v)=="string" then N.tint=Color3.fromHex(v) end
 elseif type(v)=="number" then
-M[k]=v
+N[k]=v
 end
 end
 end
 end)      -- optional keys (nil=the game's own value): exposure,light,time,refl,shadow
-local DA={exposure="ExposureCompensation",light="Brightness",time="ClockTime",refl="EnvironmentSpecularScale",shadow="ShadowSoftness",diffuse="EnvironmentDiffuseScale"}
+local DB={exposure="ExposureCompensation",light="Brightness",time="ClockTime",refl="EnvironmentSpecularScale",shadow="ShadowSoftness",diffuse="EnvironmentDiffuseScale"}
 local function SP(n,r,g,b,o)
 o=o or {}
-o.n,o.tint=n,Uq(r,g,b)
+o.n,o.tint=n,Ux(r,g,b)
 return o
 end
-local Ay={
+local Ax={
 SP("Natural",255,255,255),
 SP("Realistic",255,250,240,{contrast=0.12,saturation=0.12,bloom=0.25,sun=0.25,exposure=0.1,refl=0.8,shadow=0.6,vig=0.15}),
 SP("Cinematic",255,236,210,{contrast=0.3,saturation=-0.1,bloom=0.3,dof=0.35,focus=90,vig=0.45,exposure=-0.1}),
@@ -1369,105 +1370,105 @@ SP("Emo",175,120,225,{brightness=-0.04,contrast=0.3,saturation=0.2,bloom=0.6,vig
 SP("Purple Night",190,130,255,{time=0,brightness=0.02,contrast=0.25,saturation=0.3,bloom=0.9,sun=0.2,blur=0.08,refl=0.9,vig=0.3}),
 }
 local function CZ(p)
-for key in pairs(M) do M[key]=nil end
-for key,v in pairs(Bb()) do M[key]=v end
+for key in pairs(N) do N[key]=nil end
+for key,v in pairs(Bc()) do N[key]=v end
 if p then
 for key,v in pairs(p) do
-if key~="n" then M[key]=v end
+if key~="n" then N[key]=v end
 end
 end
 end
-local AW,AH={},{}
-local function Ai(Az,GK)      -- value nil=give the game's value back
-if GK~=nil then
-if AW[Az]==nil then
-local ok,cur=pcall(function() return AF[Az] end)
+local AV,AH={},{}
+local function Ai(Ay,GL)      -- value nil=give the game's value back
+if GL~=nil then
+if AV[Ay]==nil then
+local ok,cur=pcall(function() return AF[Ay] end)
 if not ok then return end
-AW[Az]=cur
+AV[Ay]=cur
 end
-AH[Az]=true
-pcall(function() AF[Az]=GK end)
-elseif AH[Az] then
-pcall(function() AF[Az]=AW[Az] end)
-AH[Az]=nil
-AW[Az]=nil
+AH[Ay]=true
+pcall(function() AF[Ay]=GL end)
+elseif AH[Ay] then
+pcall(function() AF[Ay]=AV[Ay] end)
+AH[Ay]=nil
+AV[Ay]=nil
 end
 end
-local function FS(key)
-if M[key]~=nil then return M[key] end
-local Az=DA[key]
-if AH[Az] then return AW[Az] end
-local ok,cur=pcall(function() return AF[Az] end)
+local function FU(key)
+if N[key]~=nil then return N[key] end
+local Ay=DB[key]
+if AH[Ay] then return AV[Ay] end
+local ok,cur=pcall(function() return AF[Ay] end)
 return ok and cur or 0
 end
-local Dr={}
-local function FT()
-if not Dr.cc or not Dr.cc.Parent then
-local function fx(FE,AN) return AF:FindFirstChild(AN) or new(FE,{Name=AN,Enabled=false,Parent=AF}) end
-Dr.cc=fx("ColorCorrectionEffect","FluxCC")
-Dr.bloom=fx("BloomEffect","FluxBloom")
-Dr.sun=fx("SunRaysEffect","FluxSun")
-Dr.dof=fx("DepthOfFieldEffect","FluxDOF")
-Dr.blur=fx("BlurEffect","FluxBlur")
+local Dt={}
+local function FV()
+if not Dt.cc or not Dt.cc.Parent then
+local function fx(FG,Aa) return AF:FindFirstChild(Aa) or new(FG,{Name=Aa,Enabled=false,Parent=AF}) end
+Dt.cc=fx("ColorCorrectionEffect","FluxCC")
+Dt.bloom=fx("BloomEffect","FluxBloom")
+Dt.sun=fx("SunRaysEffect","FluxSun")
+Dt.dof=fx("DepthOfFieldEffect","FluxDOF")
+Dt.blur=fx("BlurEffect","FluxBlur")
 end
-return Dr
+return Dt
 end
-local EJ=new("ScreenGui",{Name="FluxVignette",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=-5,Enabled=false,Parent=AV})
-local Ds={}
+local EL=new("ScreenGui",{Name="FluxVignette",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=-5,Enabled=false,Parent=AU})
+local Du={}
 for _,d in ipairs({
 {UD(0,0,0,0),UD(.22,0,1,0),0},
 {UD(.78,0,0,0),UD(.22,0,1,0),180},
 {UD(0,0,0,0),UD(1,0,.28,0),90},
 {UD(0,0,.72,0),UD(1,0,.28,0),270},
 }) do
-local f=new("Frame",{BackgroundColor3=Color3.new(0,0,0),BorderSizePixel=0,Position=d[1],Size=d[2],Parent=EJ})
-table.insert(Ds,new("UIGradient",{Rotation=d[3],Parent=f}))
+local f=new("Frame",{BackgroundColor3=Color3.new(0,0,0),BorderSizePixel=0,Position=d[1],Size=d[2],Parent=EL})
+table.insert(Du,new("UIGradient",{Rotation=d[3],Parent=f}))
 end
-local function AM()
-local fx=FT()
+local function AN()
+local fx=FV()
 if not SET.shader then
 for _,e in pairs(fx) do e.Enabled=false end
-EJ.Enabled=false
-for Az in pairs(AH) do Ai(Az,nil) end
+EL.Enabled=false
+for Ay in pairs(AH) do Ai(Ay,nil) end
 return
 end
-local k=M.k
+local k=N.k
 fx.cc.Enabled=true
-fx.cc.TintColor=Color3.new(1,1,1):Lerp(M.tint,k)
-fx.cc.Brightness=M.brightness*k
-fx.cc.Contrast=M.contrast*k
-fx.cc.Saturation=math.clamp(M.saturation*k,-1,1)
-local bl=M.bloom*k
+fx.cc.TintColor=Color3.new(1,1,1):Lerp(N.tint,k)
+fx.cc.Brightness=N.brightness*k
+fx.cc.Contrast=N.contrast*k
+fx.cc.Saturation=math.clamp(N.saturation*k,-1,1)
+local bl=N.bloom*k
 fx.bloom.Enabled=bl>0.02
 fx.bloom.Intensity=bl*1.2
-fx.bloom.Size=24+40*M.bloom
-fx.bloom.Threshold=0.9 - 0.3*M.bloom
-local sun=M.sun*k
+fx.bloom.Size=24+40*N.bloom
+fx.bloom.Threshold=0.9 - 0.3*N.bloom
+local sun=N.sun*k
 fx.sun.Enabled=sun>0.02
 fx.sun.Intensity=0.25*sun
 fx.sun.Spread=0.6
-local dof=M.dof*k
+local dof=N.dof*k
 fx.dof.Enabled=dof>0.02
 fx.dof.FarIntensity=math.clamp(dof*0.7,0,1)
 fx.dof.NearIntensity=0
-fx.dof.FocusDistance=M.focus
+fx.dof.FocusDistance=N.focus
 fx.dof.InFocusRadius=30
-local Gm=M.blur*k
-fx.blur.Enabled=Gm>0.02
-fx.blur.Size=Gm*8
-local vig=M.vig*k
-EJ.Enabled=vig>0.02
-for _,g in ipairs(Ds) do g.Transparency=NumberSequence.new(1 - vig*0.85,1) end
-for key,Az in pairs(DA) do Ai(Az,M[key]) end
-local w=M.warm*k
-local FU,ms=M.mood,M.moodK*k
-if FU and ms>0.01 then
-for _,Az in ipairs({"Ambient","OutdoorAmbient"}) do
-local Bp=AH[Az] and AW[Az] or AF[Az]
-Ai(Az,Bp:Lerp(FU,ms))
+local Gn=N.blur*k
+fx.blur.Enabled=Gn>0.02
+fx.blur.Size=Gn*8
+local vig=N.vig*k
+EL.Enabled=vig>0.02
+for _,g in ipairs(Du) do g.Transparency=NumberSequence.new(1 - vig*0.85,1) end
+for key,Ay in pairs(DB) do Ai(Ay,N[key]) end
+local w=N.warm*k
+local FW,ms=N.mood,N.moodK*k
+if FW and ms>0.01 then
+for _,Ay in ipairs({"Ambient","OutdoorAmbient"}) do
+local B_=AH[Ay] and AV[Ay] or AF[Ay]
+Ai(Ay,B_:Lerp(FW,ms))
 end
-local bot=AH.ColorShift_Bottom and AW.ColorShift_Bottom or AF.ColorShift_Bottom
-Ai("ColorShift_Bottom",bot:Lerp(FU,ms*0.8))
+local bot=AH.ColorShift_Bottom and AV.ColorShift_Bottom or AF.ColorShift_Bottom
+Ai("ColorShift_Bottom",bot:Lerp(FW,ms*0.8))
 else
 Ai("Ambient",nil)
 Ai("OutdoorAmbient",nil)
@@ -1475,55 +1476,55 @@ Ai("ColorShift_Bottom",nil)
 end
 local top
 if math.abs(w)>0.01 then
-local Bp=AH.ColorShift_Top and AW.ColorShift_Top or AF.ColorShift_Top
-top=Bp:Lerp(w>0 and Uq(255,170,90) or Uq(90,150,255),math.abs(w)*0.7)
-elseif FU and ms>0.01 then
-local Bp=AH.ColorShift_Top and AW.ColorShift_Top or AF.ColorShift_Top
-top=Bp:Lerp(FU,ms*0.6)
+local B_=AH.ColorShift_Top and AV.ColorShift_Top or AF.ColorShift_Top
+top=B_:Lerp(w>0 and Ux(255,170,90) or Ux(90,150,255),math.abs(w)*0.7)
+elseif FW and ms>0.01 then
+local B_=AH.ColorShift_Top and AV.ColorShift_Top or AF.ColorShift_Top
+top=B_:Lerp(FW,ms*0.6)
 end
 Ai("ColorShift_Top",top)
 end
 task.spawn(function()
 while not BR.off do
 task.wait(0.3)
-if SET.shader then pcall(AM) end
+if SET.shader then pcall(AN) end
 end
 end)
-local Gn=game:GetService("Stats")
-local CH=K(gui,"",{Position=UD(.5,-90,0,4),Size=UF(180,18),Align=Enum.TextXAlignment.Center,TextSize=12})
-CH.Visible=false
-CH.TextStrokeTransparency=0.5
-local EK,DB=0,os.clock()
+local Go=game:GetService("Stats")
+local CG=K(gui,"",{Position=UD(.5,-90,0,4),Size=Uq(180,18),Align=Enum.TextXAlignment.Center,TextSize=12})
+CG.Visible=false
+CG.TextStrokeTransparency=0.5
+local EM,DC=0,os.clock()
 AB.RenderStepped:Connect(function()
-EK+=1
+EM+=1
 local now=os.clock()
-if now - DB>=0.5 then
-local fps=math.floor(EK/(now - DB)+0.5)
-EK,DB=0,now
-CH.Visible=SET.stats
+if now - DC>=0.5 then
+local fps=math.floor(EM/(now - DC)+0.5)
+EM,DC=0,now
+CG.Visible=SET.stats
 if SET.stats then
-local Go=0
-pcall(function() Go=math.floor(Gn.Network.ServerStatsItem["Data Ping"]:GetValue()+0.5) end)
-CH.Text=string.format("FPS %d   PING %d ms",fps,Go)
+local Gp=0
+pcall(function() Gp=math.floor(Go.Network.ServerStatsItem["Data Ping"]:GetValue()+0.5) end)
+CG.Text=string.format("FPS %d   PING %d ms",fps,Gp)
 end
 end
 end)
-local A_
-local function BT()
+local AZ
+local function BS()
 if SET.fpsBoost then
-if not A_ then
-A_={shadows=AF.GlobalShadows}
-pcall(function() A_.q=settings().Rendering.QualityLevel end)
+if not AZ then
+AZ={shadows=AF.GlobalShadows}
+pcall(function() AZ.q=settings().Rendering.QualityLevel end)
 end
 AF.GlobalShadows=false
 pcall(function() settings().Rendering.QualityLevel=Enum.QualityLevel.Level01 end)
-elseif A_ then
-AF.GlobalShadows=A_.shadows
-pcall(function() if A_.q then settings().Rendering.QualityLevel=A_.q end end)
-A_=nil
+elseif AZ then
+AF.GlobalShadows=AZ.shadows
+pcall(function() if AZ.q then settings().Rendering.QualityLevel=AZ.q end end)
+AZ=nil
 end
 end
-if SET.fpsBoost then pcall(BT) end
+if SET.fpsBoost then pcall(BS) end
 local C_=game:GetService("VirtualUser")
 H.Idled:Connect(function()
 if not SET.antiAfk then return end
@@ -1532,16 +1533,16 @@ C_:CaptureController()
 C_:ClickButton2(Vector2.new())
 end)
 end)
-local Ar=tonumber(BR.ps.fov) or 70
+local Aq=tonumber(BR.ps.fov) or 70
 AB.RenderStepped:Connect(function()
 if SET.fov then
 local cam=workspace.CurrentCamera
-if cam then cam.FieldOfView=Ar end
+if cam then cam.FieldOfView=Aq end
 end
 end)
-local BA={0.8,1,1.2,1.4}
-local BU=math.clamp(math.floor(tonumber(BR.ps.menu) or 2),1,4)
-local Fy=new("UIScale",{Scale=BA[BU],Parent=Ak})
+local Az={0.8,1,1.2,1.4}
+local BT=math.clamp(math.floor(tonumber(BR.ps.menu) or 2),1,4)
+local Fz=new("UIScale",{Scale=Az[BT],Parent=Ak})
 local Am={style=1,size=10,ci=1}
 if type(BR.ps.cross)=="table" then
 for k in pairs(Am) do
@@ -1549,14 +1550,14 @@ if type(BR.ps.cross[k])=="number" then Am[k]=BR.ps.cross[k] end
 end
 end
 local Ao={"Dot","Plus","Ring"}
-local Ap={Color3.new(1,1,1),Uq(255,60,60),Uq(80,255,120),Uq(60,220,255),Uq(255,120,200),Uq(255,230,70)}
-local Be=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(0,0),Visible=false,Parent=gui})
+local Ap={Color3.new(1,1,1),Ux(255,60,60),Ux(80,255,120),Ux(60,220,255),Ux(255,120,200),Ux(255,230,70)}
+local Bf=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=Uq(0,0),Visible=false,Parent=gui})
 local function Ac()
-for _,c in ipairs(Be:GetChildren()) do c:Destroy() end
-Be.Visible=SET.crosshair
+for _,c in ipairs(Bf:GetChildren()) do c:Destroy() end
+Bf.Visible=SET.crosshair
 local col,s,st=Ap[Am.ci],Am.size,Ao[Am.style]
 local function bar(w,h,x,y)
-local f=new("Frame",{BackgroundColor3=col,BorderSizePixel=0,AnchorPoint=Vector2.new(.5,.5),Position=UF(x,y),Size=UF(w,h),Parent=Be})
+local f=new("Frame",{BackgroundColor3=col,BorderSizePixel=0,AnchorPoint=Vector2.new(.5,.5),Position=Uq(x,y),Size=Uq(w,h),Parent=Bf})
 new("UIStroke",{Color=Color3.new(0,0,0),Thickness=1,Transparency=0.3,Parent=f})
 return f
 end
@@ -1569,9 +1570,9 @@ bar(s,2,gap+s/2,0)
 bar(2,s,0,-(gap+s/2))
 bar(2,s,0,gap+s/2)
 else
-local Gp=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UF(0,0),Size=UF(s*2,s*2),Parent=Be})
-E(Gp,100)
-new("UIStroke",{Color=col,Thickness=2,Parent=Gp})
+local Gq=new("Frame",{BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=Uq(0,0),Size=Uq(s*2,s*2),Parent=Bf})
+E(Gq,100)
+new("UIStroke",{Color=col,Thickness=2,Parent=Gq})
 end
 end
 Ac()
@@ -1579,11 +1580,11 @@ local function Ag()
 local Bq=H.Character and H.Character:FindFirstChild("Head")
 if not Bq or not Bq:IsA("BasePart") then return end
 local on=SET.headless
-local GL={Bq}
+local GM={Bq}
 for _,d in ipairs(Bq:GetChildren()) do
-if d:IsA("Decal") then table.insert(GL,d) end
+if d:IsA("Decal") then table.insert(GM,d) end
 end
-for _,o in ipairs(GL) do
+for _,o in ipairs(GM) do
 local Cb=o:GetAttribute("FluxHeadTr")
 if on then
 if Cb==nil then o:SetAttribute("FluxHeadTr",o.Transparency) end
@@ -1600,14 +1601,14 @@ task.wait(0.2)
 pcall(Ag)
 end
 end)
-local Br,Ea={},0
+local Br,Ed={},0
 AB.Stepped:Connect(function()
 if not SET.antiFling then return end
 local now=os.clock()
-if now - Ea>1 then
-Ea=now
+if now - Ed>1 then
+Ed=now
 table.clear(Br)
-for _,pl in ipairs(Bc:GetPlayers()) do
+for _,pl in ipairs(Bd:GetPlayers()) do
 if pl~=H and pl.Character then
 for _,p in ipairs(pl.Character:GetDescendants()) do
 if p:IsA("BasePart") then table.insert(Br,p) end
@@ -1630,190 +1631,190 @@ AC.AssemblyAngularVelocity=Vector3.zero
 end
 end)
 local Bs={}
-local BV,Bf,BL={10,20,30,60,0},math.clamp(math.floor(tonumber(BR.ps.shot) or 2),1,5),0
-local BW=new("ScreenGui",{Name="FluxRestore",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=100,Enabled=false,Parent=AV})
-local BX=new("TextButton",{Text="",BackgroundColor3=Color3.new(1,1,1),Font=DH,TextSize=12,TextColor3=Color3.new(1,1,1),BackgroundTransparency=0.7,BorderSizePixel=0,Size=UF(34,34),Position=UD(1,-34,1,-34),Parent=BW})
-E(BX,14)
+local BU,Bg,BK={10,20,30,60,0},math.clamp(math.floor(tonumber(BR.ps.shot) or 2),1,5),0
+local BV=new("ScreenGui",{Name="FluxRestore",ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=100,Enabled=false,Parent=AU})
+local BW=new("TextButton",{Text="",BackgroundColor3=Color3.new(1,1,1),Font=DR,TextSize=12,TextColor3=Color3.new(1,1,1),BackgroundTransparency=0.7,BorderSizePixel=0,Size=Uq(34,34),Position=UD(1,-34,1,-34),Parent=BV})
+E(BW,14)
 local function Ah(on)
 SET.screenshot=on
 if on then
 gui.Enabled=false
-if AV~=game:GetService("CoreGui") then      -- never touch Roblox's own UI
-for _,g in ipairs(AV:GetChildren()) do
-if g:IsA("ScreenGui") and g~=gui and g~=BW and g.Enabled then
+if AU~=game:GetService("CoreGui") then      -- never touch Roblox's own UI
+for _,g in ipairs(AU:GetChildren()) do
+if g:IsA("ScreenGui") and g~=gui and g~=BV and g.Enabled then
 Bs[g]=true
 g.Enabled=false
 end
 end
 end
-BW.Enabled=true
-BL+=1
-local my,Gq=BL,BV[Bf]
-BX.Text=""
-if Gq>0 then
+BV.Enabled=true
+BK+=1
+local my,Gr=BK,BU[Bg]
+BW.Text=""
+if Gr>0 then
 task.spawn(function()
-for sec=Gq,1,-1 do
-if BL~=my or not SET.screenshot then return end
-BX.Text=tostring(sec)
+for sec=Gr,1,-1 do
+if BK~=my or not SET.screenshot then return end
+BW.Text=tostring(sec)
 task.wait(1)
 end
-if BL==my and SET.screenshot then Ah(false) end
+if BK==my and SET.screenshot then Ah(false) end
 end)
 end
 else
-BL+=1
+BK+=1
 for g in pairs(Bs) do
 if g.Parent then g.Enabled=true end
 Bs[g]=nil
 end
 gui.Enabled=true
-BW.Enabled=false
+BV.Enabled=false
 if W.toggles and W.toggles.screenshot then W.toggles.screenshot.set(false) end
 end
 end
-BX.MouseButton1Click:Connect(function() Ah(false) end)
+BW.MouseButton1Click:Connect(function() Ah(false) end)
 UIS.InputBegan:Connect(function(i)
 if i.KeyCode==Enum.KeyCode.RightControl and SET.screenshot and not UIS:GetFocusedTextBox() then Ah(false) end
 end)
 AQ=new("Frame",{Visible=false,BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(0,0,0,46),Size=UD(1,0,1,-46),Parent=Ak})
-local GY=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,44),Parent=AQ})
-E_=btn(GY,"< Back",{Size=UF(74,30),Position=UF(12,7)})
-K(GY,"SETTINGS",{Position=UF(98,0),Size=UD(1,-110,1,0),TextSize=16})
-new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=GY})
-local V=new("ScrollingFrame",{
-BackgroundTransparency=1,BorderSizePixel=0,Position=UF(0,45),Size=UD(1,0,1,-45),
+local GZ=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,44),Parent=AQ})
+Ec=btn(GZ,"< Back",{Size=Uq(74,30),Position=Uq(12,7)})
+K(GZ,"SETTINGS",{Position=Uq(98,0),Size=UD(1,-110,1,0),TextSize=16})
+new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Position=UD(0,0,1,-1),Size=UD(1,0,0,1),Parent=GZ})
+local T=new("ScrollingFrame",{
+BackgroundTransparency=1,BorderSizePixel=0,Position=Uq(0,45),Size=UD(1,0,1,-45),
 ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,
 ScrollingDirection=Enum.ScrollingDirection.Y,Parent=AQ,
 })
-new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=V})
-new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=V})
-local function Bt(As,y,AN,lo,hi,get,set,fmt,DX)
-local FV=new("Frame",{BackgroundTransparency=1,Position=UF(12,y),Size=UD(1,-24,0,30),Parent=As})
-K(FV,AN,{Size=UD(.3,0,1,0),TextSize=12})
-local val=K(FV,"",{Position=UD(.3,0,0,0),Size=UD(.16,0,1,0),Color=C.dim,TextSize=11})
-local tw=DX and .38 or .52
-local BE=new("Frame",{BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(.48,0,.5,-3),Size=UD(tw,0,0,6),Parent=FV})
+new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=T})
+new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=T})
+local function BX(Ar,y,Aa,lo,hi,get,set,fmt,DZ)
+local FX=new("Frame",{BackgroundTransparency=1,Position=Uq(12,y),Size=UD(1,-24,0,30),Parent=Ar})
+K(FX,Aa,{Size=UD(.3,0,1,0),TextSize=12})
+local val=K(FX,"",{Position=UD(.3,0,0,0),Size=UD(.16,0,1,0),Color=C.dim,TextSize=11})
+local tw=DZ and .38 or .52
+local BE=new("Frame",{BackgroundColor3=C.bg,BorderSizePixel=0,Position=UD(.48,0,.5,-3),Size=UD(tw,0,0,6),Parent=FX})
 E(BE,3)
-local Gr=new("Frame",{BackgroundColor3=Bn,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=BE})
-E(Gr,3)
-local EC=new("Frame",{AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(14,14),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=BE})
-E(EC,7)
-local hit=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(.48,0,0,0),Size=UD(tw,0,1,0),Parent=FV})
-local function Ba()
+local Gs=new("Frame",{BackgroundColor3=Bo,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=BE})
+E(Gs,3)
+local EE=new("Frame",{AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=Uq(14,14),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=BE})
+E(EE,7)
+local hit=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(.48,0,0,0),Size=UD(tw,0,1,0),Parent=FX})
+local function Bb()
 local v=get()
 local f=math.clamp((v - lo)/(hi - lo),0,1)
-Gr.Size=UD(f,0,1,0)
-EC.Position=UD(f,0,.5,0)
+Gs.Size=UD(f,0,1,0)
+EE.Position=UD(f,0,.5,0)
 val.Text=fmt and fmt(v) or string.format("%.2f",v)
 end
-B_(hit,function(pos)
+Ba(hit,function(pos)
 local f=math.clamp((pos.X - BE.AbsolutePosition.X)/math.max(BE.AbsoluteSize.X,1),0,1)
 set(lo+(hi - lo)*f)
-Ba()
-end,V)
-if DX then
-local rb=btn(FV,"G",{Size=UF(24,22),Position=UD(1,-24,.5,-11),TextSize=11})
+Bb()
+end,T)
+if DZ then
+local rb=btn(FX,"G",{Size=Uq(24,22),Position=UD(1,-24,.5,-11),TextSize=11})
 rb.MouseButton1Click:Connect(function()
-DX()
-Ba()
+DZ()
+Bb()
 end)
 end
-Ba()
-return Ba
+Bb()
+return Bb
 end
-local DY={"FFFFFF","FFD6E8","FFC49A","FFE9A8","C9F7C9","BFF0E4","BFD9FF","C8B8FF","E6B8FF","8FA8FF","6F6FA8","3A3A52"}
-local function Dt(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,320),LayoutOrder=N,Parent=V})
+local D_={"FFFFFF","FFD6E8","FFC49A","FFE9A8","C9F7C9","BFF0E4","BFD9FF","C8B8FF","E6B8FF","8FA8FF","6F6FA8","3A3A52"}
+local function Dv(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,320),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
 local hex,P
 local Ci={}
 local function BY()
-if SET.shader then pcall(AM) end
+if SET.shader then pcall(AN) end
 end
-local function CI(p)
+local function CH(p)
 CZ(p)
 for _,rr in ipairs(Ci) do rr() end
-hex.Text="#" .. M.tint:ToHex():upper()
+hex.Text="#" .. N.tint:ToHex():upper()
 if not SET.shader and p.n~="Natural" then
 SET.shader=true
 W.toggles.shader.set(true)
 U()
 end
 BY()
-I.Text="Shader: " .. p.n
+J.Text="Shader: " .. p.n
 end
-local function Bq(y,Bi)
-K(P,Bi,{Position=UF(12,y),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+local function Bq(y,Bj)
+K(P,Bj,{Position=Uq(12,y),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
 end
-local CU,Eb,Ec={},{310,322,258,230},{}
-local function Gs(i)
+local CU,Ee,Ef={},{310,322,258,230},{}
+local function Gt(i)
 for k,g in ipairs(CU) do g.Visible=(k==i) end
-for k,tb in ipairs(Ec) do tb.TextColor3=(k==i) and C.text or C.dim end
-r.Size=UD(1,0,0,50+Eb[i])
+for k,tb in ipairs(Ef) do tb.TextColor3=(k==i) and C.text or C.dim end
+r.Size=UD(1,0,0,50+Ee[i])
 end
 for i,nm in ipairs({"Style","Colour","Effects","Light"}) do
 local tb=btn(r,nm,{Size=UD(.25,-8,0,30),Position=UD((i - 1)*.25,6,0,8),TextSize=12})
-Ec[i]=tb
-CU[i]=new("Frame",{BackgroundTransparency=1,Position=UF(0,46),Size=UD(1,0,0,Eb[i]),Visible=false,Parent=r})
-tb.MouseButton1Click:Connect(function() Gs(i) end)
+Ef[i]=tb
+CU[i]=new("Frame",{BackgroundTransparency=1,Position=Uq(0,46),Size=UD(1,0,0,Ee[i]),Visible=false,Parent=r})
+tb.MouseButton1Click:Connect(function() Gt(i) end)
 end
 local pct=function(v) return string.format("%d%%",math.floor(v*100+0.5)) end
-local function Ce(y,AN,lo,hi,key,fmt)
-table.insert(Ci,Bt(P,y,AN,lo,hi,function() return M[key] end,function(v)
-M[key]=v
+local function Ce(y,Aa,lo,hi,key,fmt)
+table.insert(Ci,BX(P,y,Aa,lo,hi,function() return N[key] end,function(v)
+N[key]=v
 BY()
 end,fmt))
 end
-local function Ex(y,AN,lo,hi,key,fmt)       -- "G" button=back to the game's own value
-table.insert(Ci,Bt(P,y,AN,lo,hi,function() return FS(key) end,function(v)
-M[key]=v
+local function Ez(y,Aa,lo,hi,key,fmt)       -- "G" button=back to the game's own value
+table.insert(Ci,BX(P,y,Aa,lo,hi,function() return FU(key) end,function(v)
+N[key]=v
 BY()
 end,function(v)
-if M[key]==nil then return "Game" end
+if N[key]==nil then return "Game" end
 return fmt and fmt(v) or string.format("%.2f",v)
 end,function()
-M[key]=nil
+N[key]=nil
 BY()
 end))
 end
-local function Du(y,AE,GZ)
-local f=new("Frame",{BackgroundTransparency=1,Position=UF(12,y),Size=UD(1,-24,0,54),Parent=P})
-new("UIGridLayout",{CellSize=UF(24,24),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=f})
+local function Dw(y,AE,G_)
+local f=new("Frame",{BackgroundTransparency=1,Position=Uq(12,y),Size=UD(1,-24,0,54),Parent=P})
+new("UIGridLayout",{CellSize=Uq(24,24),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=f})
 for i,hx in ipairs(AE) do
 local s=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.fromHex(hx),BorderSizePixel=0,LayoutOrder=i,Parent=f})
 E(s,5) O(s)
-s.MouseButton1Click:Connect(function() GZ(hx) end)
+s.MouseButton1Click:Connect(function() G_(hx) end)
 end
 end
 P=CU[1]
 Bq(2,"PRESETS")
-local pg=new("Frame",{BackgroundTransparency=1,Position=UF(12,22),Size=UD(1,-24,0,154),Parent=P})
-new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=pg})
-for i,p in ipairs(Ay) do
+local pg=new("Frame",{BackgroundTransparency=1,Position=Uq(12,22),Size=UD(1,-24,0,154),Parent=P})
+new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=pg})
+for i,p in ipairs(Ax) do
 local b=btn(pg,p.n,{LayoutOrder=i,TextSize=11})
 new("Frame",{BackgroundColor3=p.tint,BorderSizePixel=0,Position=UD(0,4,1,-5),Size=UD(1,-8,0,3),Parent=b})
-b.MouseButton1Click:Connect(function() CI(p) end)
+b.MouseButton1Click:Connect(function() CH(p) end)
 end
 Bq(184,"TINT COLOUR")
-Du(204,DY,function(hx)
-M.tint=Color3.fromHex(hx)
+Dw(204,D_,function(hx)
+N.tint=Color3.fromHex(hx)
 hex.Text="#" .. hx
 BY()
 end)
-hex=new("TextBox",{Text="#" .. M.tint:ToHex():upper(),PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=DH,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,264),Size=UD(.5,-18,0,28),Parent=P})
+hex=new("TextBox",{Text="#" .. N.tint:ToHex():upper(),PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=DR,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=Uq(12,264),Size=UD(.5,-18,0,28),Parent=P})
 E(hex,5) O(hex)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=hex})
 hex.FocusLost:Connect(function()
 local t=hex.Text:gsub("#",""):gsub("%s","")
 local ok,c=pcall(Color3.fromHex,t)
 if ok and #t==6 then
-M.tint=c
+N.tint=c
 BY()
 end
-hex.Text="#" .. M.tint:ToHex():upper()
+hex.Text="#" .. N.tint:ToHex():upper()
 end)
-local Gt=btn(P,"Reset all",{Size=UD(.5,-18,0,28),Position=UD(.5,6,0,264)})
-Gt.MouseButton1Click:Connect(function() CI(Ay[1]) end)
+local Gu=btn(P,"Reset all",{Size=UD(.5,-18,0,28),Position=UD(.5,6,0,264)})
+Gu.MouseButton1Click:Connect(function() CH(Ax[1]) end)
 P=CU[2]
 Bq(2,"GRADING")
 Ce(22,"Intensity",0,1,"k",pct)
@@ -1822,9 +1823,9 @@ Ce(86,"Contrast",-0.5,0.6,"contrast")
 Ce(118,"Saturation",-1,1,"saturation")
 Ce(150,"Warmth",-1,1,"warm")
 Bq(192,"ROOM LIGHT  (colours the whole place)")
-Du(212,{"9B4DFF","FF4DB8","4D79FF","3DDCFF","4DFF88","FFD84D","FF6A3D","FF3D3D","B07CFF","6B2BD9","1E1E3A","FFFFFF"},function(hx)
-M.mood=Color3.fromHex(hx)
-if M.moodK<0.05 then M.moodK=0.5 end
+Dw(212,{"9B4DFF","FF4DB8","4D79FF","3DDCFF","4DFF88","FFD84D","FF6A3D","FF3D3D","B07CFF","6B2BD9","1E1E3A","FFFFFF"},function(hx)
+N.mood=Color3.fromHex(hx)
+if N.moodK<0.05 then N.moodK=0.5 end
 for _,rr in ipairs(Ci) do rr() end
 BY()
 end)
@@ -1840,39 +1841,39 @@ Ce(180,"Soft blur",0,1,"blur",pct)
 Ce(212,"Vignette",0,1,"vig",pct)
 P=CU[4]
 Bq(2,"GAME LIGHTING   (G = the game's own value)")
-Ex(22,"Exposure",-1.5,1.5,"exposure")
-Ex(54,"Light strength",0,6,"light")
-Ex(86,"Time of day",0,24,"time",function(v) return string.format("%02d:%02d",math.floor(v),math.floor((v%1)*60)) end)
-Ex(118,"Reflections",0,1,"refl")
-Ex(150,"Environment light",0,1,"diffuse")
-Ex(182,"Shadow softness",0,1,"shadow")
-Gs(1)
+Ez(22,"Exposure",-1.5,1.5,"exposure")
+Ez(54,"Light strength",0,6,"light")
+Ez(86,"Time of day",0,24,"time",function(v) return string.format("%02d:%02d",math.floor(v),math.floor((v%1)*60)) end)
+Ez(118,"Reflections",0,1,"refl")
+Ez(150,"Environment light",0,1,"diffuse")
+Ez(182,"Shadow softness",0,1,"shadow")
+Gt(1)
 end
-local function DC(N,CE)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=N,Parent=V})
+local function DD(M,CD)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,CE,{Position=UF(12,0),Size=UD(.5,-12,1,0),TextSize=13})
+K(r,CD,{Position=Uq(12,0),Size=UD(.5,-12,1,0),TextSize=13})
 return r
 end
-local function FW(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=N,Parent=V})
+local function FY(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,48),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-Bt(r,9,"Field of view",60,110,function() return Ar end,function(v) Ar=math.floor(v+0.5) end,function(v) return tostring(math.floor(v+0.5)) end)
+BX(r,9,"Field of view",60,110,function() return Aq end,function(v) Aq=math.floor(v+0.5) end,function(v) return tostring(math.floor(v+0.5)) end)
 end
-local function DJ(N)
-local r=DC(N,"Menu size")
-local b=btn(r,math.floor(BA[BU]*100+0.5) .. "%",{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
+local function DK(M)
+local r=DD(M,"Menu size")
+local b=btn(r,math.floor(Az[BT]*100+0.5) .. "%",{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
 b.MouseButton1Click:Connect(function()
-BU=BU%#BA+1
-Fy.Scale=BA[BU]
-b.Text=math.floor(BA[BU]*100+0.5) .. "%"
+BT=BT%#Az+1
+Fz.Scale=Az[BT]
+b.Text=math.floor(Az[BT]*100+0.5) .. "%"
 end)
 end
-local function Dv(N)
-local r=DC(N,"Server")
+local function Dx(M)
+local r=DD(M,"Server")
 local rj=btn(r,"Rejoin",{Size=UD(.25,-10,0,30),Position=UD(.5,6,.5,-15),TextSize=12})
 rj.MouseButton1Click:Connect(function()
-I.Text="Rejoining..."
+J.Text="Rejoining..."
 local ok=pcall(function() game:GetService("TeleportService"):TeleportToPlaceInstance(game.PlaceId,game.JobId,H) end)
 if not ok then pcall(function() game:GetService("TeleportService"):Teleport(game.PlaceId,H) end) end
 end)
@@ -1880,20 +1881,20 @@ local cp=btn(r,"Copy ID",{Size=UD(.25,-10,0,30),Position=UD(.75,2,.5,-15),TextSi
 cp.MouseButton1Click:Connect(function()
 if setclipboard then
 setclipboard(game.JobId)
-I.Text="Server ID copied"
+J.Text="Server ID copied"
 else
-I.Text="Your executor has no setclipboard"
+J.Text="Your executor has no setclipboard"
 end
 end)
 end
-local function DD(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,88),LayoutOrder=N,Parent=V})
+local function DE(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,88),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-Bt(r,6,"Size",4,30,function() return Am.size end,function(v)
+BX(r,6,"Size",4,30,function() return Am.size end,function(v)
 Am.size=math.floor(v+0.5)
 Ac()
 end,function(v) return tostring(math.floor(v+0.5)) end)
-local sb=btn(r,"Style: " .. Ao[Am.style],{Size=UD(.5,-18,0,30),Position=UF(12,48),TextSize=12})
+local sb=btn(r,"Style: " .. Ao[Am.style],{Size=UD(.5,-18,0,30),Position=Uq(12,48),TextSize=12})
 sb.MouseButton1Click:Connect(function()
 Am.style=Am.style%#Ao+1
 sb.Text="Style: " .. Ao[Am.style]
@@ -1907,13 +1908,13 @@ cb.BackgroundColor3=Ap[Am.ci]
 Ac()
 end)
 end
-local AR={shader=Dt,fov=FW,menuSize=DJ,server=Dv,crosshair=DD}
-function AR.shotTime(N)
-local r=DC(N,"Auto return after")
-local function txt() return BV[Bf]==0 and "Manual" or (BV[Bf] .. "s") end
+local AM={shader=Dv,fov=FY,menuSize=DK,server=Dx,crosshair=DE}
+function AM.shotTime(M)
+local r=DD(M,"Auto return after")
+local function txt() return BU[Bg]==0 and "Manual" or (BU[Bg] .. "s") end
 local b=btn(r,txt(),{Size=UD(.5,-18,0,30),Position=UD(.5,6,.5,-15)})
 b.MouseButton1Click:Connect(function()
-Bf=Bf%#BV+1
+Bg=Bg%#BU+1
 b.Text=txt()
 end)
 end
@@ -1931,68 +1932,68 @@ end
 return v
 end
 function MM.persist()
-pcall(function() if writefile then writefile(CV,T:JSONEncode(enc(Q))) end end)
+pcall(function() if writefile then writefile(CV,u:JSONEncode(enc(Q))) end end)
 end
 pcall(function()
 if isfile and readfile and isfile(CV) then
-for k,v in pairs(dec(T:JSONDecode(readfile(CV)))) do Q[k]=v end
+for k,v in pairs(dec(u:JSONDecode(readfile(CV)))) do Q[k]=v end
 end
 end)
 BR.themes={
-{"Black",Uq(0,0,0),Uq(12,12,14),Uq(20,20,22),Uq(50,50,54),Uq(150,150,156),Uq(120,120,130)},
-{"Midnight",Uq(5,8,22),Uq(10,15,38),Uq(18,26,58),Uq(52,70,130),Uq(150,165,205),Uq(80,120,255)},
-{"Purple",Uq(12,5,22),Uq(22,11,40),Uq(34,18,62),Uq(96,60,160),Uq(175,150,215),Uq(165,80,255)},
-{"Rose",Uq(22,6,14),Uq(38,12,26),Uq(56,20,40),Uq(150,60,110),Uq(220,160,190),Uq(255,90,160)},
-{"Ocean",Uq(4,16,24),Uq(8,30,44),Uq(12,46,66),Uq(40,120,160),Uq(150,205,225),Uq(40,200,240)},
-{"Mint",Uq(4,20,16),Uq(8,36,28),Uq(12,54,42),Uq(40,150,110),Uq(160,225,200),Uq(60,240,170)},
-{"Sunset",Uq(24,8,6),Uq(42,16,10),Uq(62,26,14),Uq(170,90,50),Uq(230,185,150),Uq(255,130,50)},
-{"Gold",Uq(18,14,4),Uq(34,28,8),Uq(52,42,12),Uq(150,125,40),Uq(225,205,140),Uq(250,200,50)},
-{"Crimson",Uq(20,4,6),Uq(38,8,12),Uq(58,14,20),Uq(160,40,50),Uq(225,160,165),Uq(255,60,70)},
-{"Sakura",Uq(30,18,26),Uq(48,30,42),Uq(70,44,62),Uq(190,130,170),Uq(240,200,225),Uq(255,170,210)},
-{"Cyber",Uq(4,6,14),Uq(10,14,30),Uq(16,24,48),Uq(0,160,190),Uq(140,210,225),Uq(0,235,255)},
-{"Lime",Uq(6,16,4),Uq(12,30,8),Uq(20,46,12),Uq(90,170,40),Uq(190,225,150),Uq(130,255,60)},
+{"Black",Ux(0,0,0),Ux(12,12,14),Ux(20,20,22),Ux(50,50,54),Ux(150,150,156),Ux(120,120,130)},
+{"Midnight",Ux(5,8,22),Ux(10,15,38),Ux(18,26,58),Ux(52,70,130),Ux(150,165,205),Ux(80,120,255)},
+{"Purple",Ux(12,5,22),Ux(22,11,40),Ux(34,18,62),Ux(96,60,160),Ux(175,150,215),Ux(165,80,255)},
+{"Rose",Ux(22,6,14),Ux(38,12,26),Ux(56,20,40),Ux(150,60,110),Ux(220,160,190),Ux(255,90,160)},
+{"Ocean",Ux(4,16,24),Ux(8,30,44),Ux(12,46,66),Ux(40,120,160),Ux(150,205,225),Ux(40,200,240)},
+{"Mint",Ux(4,20,16),Ux(8,36,28),Ux(12,54,42),Ux(40,150,110),Ux(160,225,200),Ux(60,240,170)},
+{"Sunset",Ux(24,8,6),Ux(42,16,10),Ux(62,26,14),Ux(170,90,50),Ux(230,185,150),Ux(255,130,50)},
+{"Gold",Ux(18,14,4),Ux(34,28,8),Ux(52,42,12),Ux(150,125,40),Ux(225,205,140),Ux(250,200,50)},
+{"Crimson",Ux(20,4,6),Ux(38,8,12),Ux(58,14,20),Ux(160,40,50),Ux(225,160,165),Ux(255,60,70)},
+{"Sakura",Ux(30,18,26),Ux(48,30,42),Ux(70,44,62),Ux(190,130,170),Ux(240,200,225),Ux(255,170,210)},
+{"Cyber",Ux(4,6,14),Ux(10,14,30),Ux(16,24,48),Ux(0,160,190),Ux(140,210,225),Ux(0,235,255)},
+{"Lime",Ux(6,16,4),Ux(12,30,8),Ux(20,46,12),Ux(90,170,40),Ux(190,225,150),Ux(130,255,60)},
 }
-function BR.applyTheme(AN)
+function BR.applyTheme(Aa)
 local p
-for _,t in ipairs(BR.themes) do if t[1]==AN then p=t end end
+for _,t in ipairs(BR.themes) do if t[1]==Aa then p=t end end
 if not p then return end
 local old={C.bg,C.panel,C.field,C.stroke,C.dim}
-local function G_(c)
+local function Ga(c)
 for i=1,5 do if c==old[i] then return p[i+1] end end
 end
 for _,d in ipairs(gui:GetDescendants()) do
 pcall(function()
 if d:IsA("GuiObject") then
-local n=G_(d.BackgroundColor3)
+local n=Ga(d.BackgroundColor3)
 if n then d.BackgroundColor3=n end
 if d:IsA("TextLabel") or d:IsA("TextButton") or d:IsA("TextBox") then
-local t=G_(d.TextColor3)
+local t=Ga(d.TextColor3)
 if t then d.TextColor3=t end
 end
 elseif d:IsA("UIStroke") then
-local n=G_(d.Color)
+local n=Ga(d.Color)
 if n then d.Color=n end
 end
 end)
 end
 C.bg,C.panel,C.field,C.stroke,C.dim=p[2],p[3],p[4],p[5],p[6]
-SET.theme=AN
+SET.theme=Aa
 U()
 end
-function BR.drag(Dw,Ga)      -- only moves while "Move Menu & Button" is on
-local Ed,Cb
-Ga.InputBegan:Connect(function(i)
+function BR.drag(Dy,Gb)      -- only moves while "Move Menu & Button" is on
+local Eg,Cb
+Gb.InputBegan:Connect(function(i)
 if SET.moveUi and (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch) then
-Ed,Cb=i.Position,Dw.Position
+Eg,Cb=i.Position,Dy.Position
 BR.moved=false
-i.Changed:Connect(function() if i.UserInputState==Enum.UserInputState.End then Ed=nil end end)
+i.Changed:Connect(function() if i.UserInputState==Enum.UserInputState.End then Eg=nil end end)
 end
 end)
 UIS.InputChanged:Connect(function(i)
-if Ed and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
-local d=i.Position - Ed
+if Eg and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
+local d=i.Position - Eg
 if d.Magnitude>6 then BR.moved=true end
-Dw.Position=UD(Cb.X.Scale,Cb.X.Offset+d.X,Cb.Y.Scale,Cb.Y.Offset+d.Y)
+Dy.Position=UD(Cb.X.Scale,Cb.X.Offset+d.X,Cb.Y.Scale,Cb.Y.Offset+d.Y)
 end
 end)
 end
@@ -2012,9 +2013,9 @@ end
 BR.flying,BR.vel=false,Vector3.zero
 end
 function BR.start()
-local AY=H.Character
-local hum=AY and AY:FindFirstChildOfClass("Humanoid")
-local AC=AY and AY:FindFirstChild("HumanoidRootPart")
+local AX=H.Character
+local hum=AX and AX:FindFirstChildOfClass("Humanoid")
+local AC=AX and AX:FindFirstChild("HumanoidRootPart")
 if BR.flying or not hum or not AC or hum.Health<=0 then return end
 BR.flying,BR.hum,BR.auto,BR.states=true,hum,hum.AutoRotate,{}
 hum.AutoRotate=false
@@ -2032,32 +2033,32 @@ BR.step=AB.Heartbeat:Connect(function(dt)
 local cam=workspace.CurrentCamera
 if not cam or not AC.Parent or not lv.Parent or not ao.Parent or hum.Health<=0 then BR.stop() return end
 lv.MaxForce=AC.AssemblyMass*workspace.Gravity*35
-local FX,cf,Bj=SET.broomSpeed,cam.CFrame,Vector3.zero
+local FZ,cf,Bk=SET.broomSpeed,cam.CFrame,Vector3.zero
 if not UIS:GetFocusedTextBox() then
-if UIS:IsKeyDown(Enum.KeyCode.W) then Bj+=cf.LookVector end
-if UIS:IsKeyDown(Enum.KeyCode.S) then Bj=Bj - cf.LookVector end
-if UIS:IsKeyDown(Enum.KeyCode.D) then Bj+=cf.RightVector end
-if UIS:IsKeyDown(Enum.KeyCode.A) then Bj=Bj - cf.RightVector end
-if Bj.Magnitude==0 and hum.MoveDirection.Magnitude>0 then
+if UIS:IsKeyDown(Enum.KeyCode.W) then Bk+=cf.LookVector end
+if UIS:IsKeyDown(Enum.KeyCode.S) then Bk=Bk - cf.LookVector end
+if UIS:IsKeyDown(Enum.KeyCode.D) then Bk+=cf.RightVector end
+if UIS:IsKeyDown(Enum.KeyCode.A) then Bk=Bk - cf.RightVector end
+if Bk.Magnitude==0 and hum.MoveDirection.Magnitude>0 then
 local ff=Vector3.new(cf.LookVector.X,0,cf.LookVector.Z)
 local fr=Vector3.new(cf.RightVector.X,0,cf.RightVector.Z)
 if ff.Magnitude>0.01 and fr.Magnitude>0.01 then
-Bj=cf.LookVector*hum.MoveDirection:Dot(ff.Unit)+cf.RightVector*hum.MoveDirection:Dot(fr.Unit)
+Bk=cf.LookVector*hum.MoveDirection:Dot(ff.Unit)+cf.RightVector*hum.MoveDirection:Dot(fr.Unit)
 else
-Bj=hum.MoveDirection
+Bk=hum.MoveDirection
 end
 end
 end
-local DZ=Bj.Magnitude>0 and Bj.Unit*FX or Vector3.zero
+local Da=Bk.Magnitude>0 and Bk.Unit*FZ or Vector3.zero
 if not UIS:GetFocusedTextBox() then
-if UIS:IsKeyDown(Enum.KeyCode.Space) then DZ+=Vector3.yAxis*FX*0.7 end
-if UIS:IsKeyDown(Enum.KeyCode.LeftShift) then DZ=DZ - Vector3.yAxis*FX*0.7 end
+if UIS:IsKeyDown(Enum.KeyCode.Space) then Da+=Vector3.yAxis*FZ*0.7 end
+if UIS:IsKeyDown(Enum.KeyCode.LeftShift) then Da=Da - Vector3.yAxis*FZ*0.7 end
 end
-BR.vel=BR.vel:Lerp(DZ,1 - math.exp(-10*dt))
+BR.vel=BR.vel:Lerp(Da,1 - math.exp(-10*dt))
 lv.VectorVelocity=BR.vel
-local Gu=cf.LookVector
-local Gv=Vector3.new(Gu.X,0,Gu.Z)
-if Gv.Magnitude>0.01 then ao.CFrame=CFrame.lookAt(Vector3.zero,Gv.Unit) end
+local Gv=cf.LookVector
+local Gw=Vector3.new(Gv.X,0,Gv.Z)
+if Gw.Magnitude>0.01 then ao.CFrame=CFrame.lookAt(Vector3.zero,Gw.Unit) end
 end)
 end
 function BR.unbind()
@@ -2065,14 +2066,14 @@ for _,c in ipairs(BR.tc) do c:Disconnect() end
 BR.tc,BR.tool={},nil
 BR.stop()
 end
-function BR.bind(u)
-if BR.tool==u then return end
+function BR.bind(V)
+if BR.tool==V then return end
 BR.unbind()
-BR.tool=u
-table.insert(BR.tc,u.Activated:Connect(function() if BR.flying then BR.stop() else BR.start() end end))
-table.insert(BR.tc,u.Unequipped:Connect(BR.stop))
-table.insert(BR.tc,u.AncestryChanged:Connect(function()
-if BR.tool==u and u.Parent~=H.Character then BR.unbind() end
+BR.tool=V
+table.insert(BR.tc,V.Activated:Connect(function() if BR.flying then BR.stop() else BR.start() end end))
+table.insert(BR.tc,V.Unequipped:Connect(BR.stop))
+table.insert(BR.tc,V.AncestryChanged:Connect(function()
+if BR.tool==V and V.Parent~=H.Character then BR.unbind() end
 end))
 end
 function BR.enable(on)
@@ -2080,52 +2081,52 @@ for _,c in ipairs(BR.cc) do c:Disconnect() end
 BR.cc={}
 BR.unbind()
 if not on then return end
-local function Ee(c) return c:IsA("Tool") and c.Name:lower():find("broom")~=nil end
-local function Eu(AY)
-for _,c in ipairs(AY:GetChildren()) do if Ee(c) then BR.bind(c) end end
-table.insert(BR.cc,AY.ChildAdded:Connect(function(c) if Ee(c) then BR.bind(c) end end))
+local function Eh(c) return c:IsA("Tool") and c.Name:lower():find("broom")~=nil end
+local function Ew(AX)
+for _,c in ipairs(AX:GetChildren()) do if Eh(c) then BR.bind(c) end end
+table.insert(BR.cc,AX.ChildAdded:Connect(function(c) if Eh(c) then BR.bind(c) end end))
 end
-if H.Character then Eu(H.Character) end
-table.insert(BR.cc,H.CharacterAdded:Connect(function(ch) BR.unbind() Eu(ch) end))
+if H.Character then Ew(H.Character) end
+table.insert(BR.cc,H.CharacterAdded:Connect(function(ch) BR.unbind() Ew(ch) end))
 end
-function AR.theme(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,154),LayoutOrder=N,Parent=V})
+function AM.theme(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,154),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"MENU COLOUR",{Position=UF(12,6),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
-local g=new("Frame",{BackgroundTransparency=1,Position=UF(12,28),Size=UD(1,-24,0,118),Parent=r})
-new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=g})
+K(r,"MENU COLOUR",{Position=Uq(12,6),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+local g=new("Frame",{BackgroundTransparency=1,Position=Uq(12,28),Size=UD(1,-24,0,118),Parent=r})
+new("UIGridLayout",{CellSize=UD(.25,-5,0,34),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=g})
 for i,t in ipairs(BR.themes) do
 local b=btn(g,t[1],{LayoutOrder=i,TextSize=11})
 new("Frame",{BackgroundColor3=t[7],BorderSizePixel=0,Position=UD(0,4,1,-5),Size=UD(1,-8,0,3),Parent=b})
 b.MouseButton1Click:Connect(function()
 BR.applyTheme(t[1])
-I.Text="Menu colour: " .. t[1]
+J.Text="Menu colour: " .. t[1]
 end)
 end
 end
-function AR.broomSpeed(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=N,Parent=V})
+function AM.broomSpeed(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-Bt(r,8,"Fly speed",10,150,function() return SET.broomSpeed end,function(v)
+BX(r,8,"Fly speed",10,150,function() return SET.broomSpeed end,function(v)
 SET.broomSpeed=math.floor(v+0.5)
 U()
 end,function(v) return tostring(math.floor(v+0.5)) end)
 end
-function AR.toys(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,Parent=V})
+function AM.toys(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"Map Toys menu",{Position=UF(12,8),Size=UD(1,-150,0,20),TextSize=14})
-K(r,"Show / hide Toys window",{Position=UF(12,29),Size=UD(1,-150,0,18),Color=C.dim,TextSize=11})
-local b=btn(r,"Toggle",{Size=UF(78,30),Position=UD(1,-90,.5,-15)})
+K(r,"Map Toys menu",{Position=Uq(12,8),Size=UD(1,-150,0,20),TextSize=14})
+K(r,"Show / hide Toys window",{Position=Uq(12,29),Size=UD(1,-150,0,18),Color=C.dim,TextSize=11})
+local b=btn(r,"Toggle",{Size=Uq(78,30),Position=UD(1,-90,.5,-15)})
 b.MouseButton1Click:Connect(function()
 local n=0
-for _,d in ipairs(AV:GetDescendants()) do
+for _,d in ipairs(AU:GetDescendants()) do
 if not d:IsDescendantOf(gui) and d.Name:lower():find("toy") then
 if d:IsA("ScreenGui") then d.Enabled=not d.Enabled n=n+1
 elseif d:IsA("Frame") or d:IsA("ScrollingFrame") then d.Visible=not d.Visible n=n+1 end
 end
 end
-I.Text=n>0 and ("Toys menu toggled (" .. n .. ")") or "No Toys menu found in this game"
+J.Text=n>0 and ("Toys menu toggled (" .. n .. ")") or "No Toys menu found in this game"
 end)
 end
 BR.F={obj={},orig=setmetatable({},{__mode="k"}),hook={},list={"bubble-cute-bubble-cute.ttf","cute-cat.otf","funny-cute.ttf","Milkyway_DEMO.ttf","Mochi_Boom_DEMO.ttf","PORKYS_.TTF","Qilka-Bold_copy.otf","Sniglet-ExtraBold.otf","Starborn.ttf","SuperChiby-BL62V.ttf","BoldodemoRegular-Wp6wE.otf"}}
@@ -2144,9 +2145,9 @@ function BR.fontAll()
 local F=BR.F
 task.spawn(function()
 local n=0
-local Gw={H:FindFirstChild("PlayerGui"),gui}
+local Gx={H:FindFirstChild("PlayerGui"),gui}
 for i in pairs(F.orig) do BR.fontApply(i) end
-for _,r in ipairs(Gw) do
+for _,r in ipairs(Gx) do
 if r then
 if not F.hook[r] then
 F.hook[r]=true
@@ -2161,18 +2162,18 @@ end
 end
 end)
 end
-function BR.setFont(Ey)
+function BR.setFont(FA)
 local F=BR.F
 local f
-if Ey~="" then
+if FA~="" then
 local ok
 ok,f=pcall(function()
-if not F.obj[Ey] then
-local n=Ey:gsub("%.%w+$","")
-writefile("FluxFonts/" .. n .. ".json",T:JSONEncode({name=n,faces={{name="Regular",weight=400,style="normal",assetId=getcustomasset("FluxFonts/" .. Ey)}}}))
-F.obj[Ey]=Font.new(getcustomasset("FluxFonts/" .. n .. ".json"))
+if not F.obj[FA] then
+local n=FA:gsub("%.%w+$","")
+writefile("FluxFonts/" .. n .. ".json",u:JSONEncode({name=n,faces={{name="Regular",weight=400,style="normal",assetId=getcustomasset("FluxFonts/" .. FA)}}}))
+F.obj[FA]=Font.new(getcustomasset("FluxFonts/" .. n .. ".json"))
 end
-return F.obj[Ey]
+return F.obj[FA]
 end)
 if not ok or not f then return false end
 end
@@ -2194,59 +2195,59 @@ for _,n in ipairs(BR.F.list) do L[#L+1]=n end
 end
 return L
 end
-function AR.fonts(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,ClipsDescendants=true,Parent=V})
+function AM.fonts(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,ClipsDescendants=true,Parent=T})
 E(r,8) O(r)
-K(r,"Custom Font (TTF / OTF)",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-local sub=K(r,SET.font=="" and "Default - put files in FluxFonts" or SET.font,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local BG=false
-local AE=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=UF(10,62),Size=UD(1,-20,0,150),ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=false,Parent=r})
+K(r,"Custom Font (TTF / OTF)",{Position=Uq(12,8),Size=UD(1,-120,0,20),TextSize=14})
+local sub=K(r,SET.font=="" and "Default - put files in FluxFonts" or SET.font,{Position=Uq(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local BB=false
+local AE=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=Uq(10,62),Size=UD(1,-20,0,150),ScrollBarThickness=3,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=false,Parent=r})
 new("UIListLayout",{Padding=UDim.new(0,4),Parent=AE})
-btn(r,"Choose",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
-BG=not BG
-if BG then
+btn(r,"Choose",{Size=Uq(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
+BB=not BB
+if BB then
 for _,c in ipairs(AE:GetChildren()) do if c:IsA("TextButton") then c:Destroy() end end
 local L=BR.fontList()
-if #L==1 then I.Text="No font files found in FluxFonts" end
+if #L==1 then J.Text="No font files found in FluxFonts" end
 for _,f in ipairs(L) do
 btn(AE,f=="" and "Default font" or (f:gsub("%.%w+$","")),{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
 if BR.setFont(f) then
 SET.font=f
 sub.Text=f=="" and "Default" or f
 U()
-I.Text="Font applied"
+J.Text="Font applied"
 else
-I.Text="Cannot load " .. f .. " (needs getcustomasset)"
+J.Text="Cannot load " .. f .. " (needs getcustomasset)"
 end
 end)
 end
 end
-AE.Visible=BG
-r.Size=UD(1,0,0,BG and 222 or 56)
+AE.Visible=BB
+r.Size=UD(1,0,0,BB and 222 or 56)
 end)
 end
-function AR.fontSize(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=N,Parent=V})
+function AM.fontSize(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-Bt(r,8,"Text size",0.7,1.5,function() return SET.fontScale end,function(v)
+BX(r,8,"Text size",0.7,1.5,function() return SET.fontScale end,function(v)
 SET.fontScale=math.floor(v*20+.5)/20
 U()
 BR.ft=os.clock()
 task.delay(.4,function() if os.clock() - BR.ft>=.38 then BR.fontAll() end end)
 end,function(v) return string.format("%d%%",math.floor(v*100+.5)) end)
 end
-function AR.extra(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,Parent=V})
+function AM.extra(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"Texture check",{Position=UF(12,8),Size=UD(1,-190,0,20),TextSize=14})
-K(r,"Hides IDs that are not images",{Position=UF(12,29),Size=UD(1,-190,0,18),Color=C.dim,TextSize=11})
-btn(r,"Check",{Size=UF(58,30),Position=UD(1,-140,.5,-15)}).MouseButton1Click:Connect(function()
+K(r,"Texture check",{Position=Uq(12,8),Size=UD(1,-190,0,20),TextSize=14})
+K(r,"Hides IDs that are not images",{Position=Uq(12,29),Size=UD(1,-190,0,18),Color=C.dim,TextSize=11})
+btn(r,"Check",{Size=Uq(58,30),Position=UD(1,-140,.5,-15)}).MouseButton1Click:Connect(function()
 if BR.chk then return end
 BR.chk=true
 task.spawn(function()
 local bad={}
-for i,t in ipairs(AS) do
-I.Text="Checking textures " .. i .. "/" .. #AS
+for i,t in ipairs(AR) do
+J.Text="Checking textures " .. i .. "/" .. #AR
 local ok,inf
 for _=1,2 do
 ok,inf=pcall(function() return game:GetService("MarketplaceService"):GetProductInfo(tonumber(t.id),Enum.InfoType.Asset) end)
@@ -2261,37 +2262,63 @@ end
 task.wait(0.35)
 end
 pcall(function() writefile("FluxBadTextures.txt",table.concat(bad,",")) end)
-I.Text=#bad .. " bad textures hidden (delete FluxBadTextures.txt to undo)"
+J.Text=#bad .. " bad textures hidden (delete FluxBadTextures.txt to undo)"
 BR.chk=false
 end)
 end)
 end
-BR.skyNames={{"overcast","Overcast"},{"pink","Pink Sunrise"},{"chrome","Chrome Blue"},{"cuteblack","Cute Black"},{"emo","Emo"}}
+_G.FluxSkyData=_G.FluxSkyData or {}
+_G.FluxSkyData.redmist={
+bk="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiinM24ABQAPSgY2iiigQUUUUAFFKD6jIpKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAAjFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSry3TPtSUUDQpwTwMCkoooEFFFBGKACjPGKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAXtSUUUAFFFFACg4PQfjSkAruHHqKbRQO4UUUUCCiiigAooooAKKKKACiiigAopScgcDikoAKKMnFFABRRRQAUUUUAFFFFABRRQKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKBjPNFFAB3ooooAKKKUggA+tACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUDk4zilbbuIU5HrQOwlFFFAgooooAKKKKACiiigAooooAKKKKACilOMAikoAKKKKACiiigAoowQAaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFOMDGc96Sp4oYmTfNcLGPQDcT+FRP5YbEZYj1NK5o6bS5mNooopmYUUUUAFFFFABRRRQAUUds0UAFFFFABRRRQAdDQeTmiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClKlTg0lFABRRRQAUVIkE8i7o4ZHX1VSRTCCpwwIPoaCnGSV2hKKKKCQooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAcFBQncAR2NNoooGwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUYzwOtGeMcUd6AFPBwe1JS8YznmgYwcigYlFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiilAoASiiigAooooAKKKKACiiigAooooAKKKcibt3zAADPNA0m3ZDaKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAPWWRPuSMv0OKazMzbmYk+pNJRQPmbVrhRRRQIKKKKACiiigAooooAKKKKACiiigAo4oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHRqGlVWOATyaWVg8zMAAM8YplFBXN7vKFFA680UEhRRRQAUUUUAFFFLigBKKdRTsA2ilxRiiwCUUuBS0WATFBwDxS0hosAlFFFIAoowaKACiiigAooooAKO1FFABRRRQADrTqQClpoBtFFFIAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClVWbO0ZwMmkpQSAQD1oGrdRQw2Fdo5PXvTaKKAbuFFFFAgooooAKKKKAD8aKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKO3WgAooooAKKKKACiiigApORS0UAFFAooAKKKKACiiigAooooAKKKKACiiigAooooAKKKdTAbg0uKWiiwCYoxxmlpQflI9aLDQyijvRSEFFFFABRRRQAUUUUAFFFFABRRRQAUUUvGAO9ACUpx2oNIOtABRSmkoAKd2ptOHSmgEIoxS0UWAKKKKYBRRRQAUUUUAFFFFABRRRQAmKOgpaKAEzSU6kNIBKKKKQBRSiginYBKKKcoJBx25pANpQKMUtOwBRRRTAbRRRUgFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAd+OaKKKACiiigAooooAKKKKACiiigB7MrRjjDD9aZRRQNu4UUUUCCiiigAooooAKKKKACiiigAoopcUWASiiigAopwop2AbRTiBSYosAlFKaSkAUUUUAFFLikoAKKKcBQA2gDil/ipadgG0U7FJiiwCUUuKMCiwCUuDS0UWATFLRRTAKKKKACikzQTSuAlFApcUgEooooAKKKKACiiigAooooAKKKKAClHFJ3p1NANpRQBS0JAFN6U6imAHpRR2ooAKKKKACiiigAooooAKKKKACiiigAozRRQAUUUUAKQM8HIpKVWKOGGD7GkPJ4GKBu1riEUlOowKVhCDpS0UUwG4pRS0UrAFFFFMAooooAbR2p1JSsAgopQOaDQAlFFFIAooooAKKKKACiiigAooooAKKKKACiiigAooo56UAFFFFABRRRQAZxRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSE0A3YCaMmkoAzQRdsKUZpQop1Ow7DfwNHPoadRRYY3n0pcUtFFhhRRRTAQ9aAKWilYAooopgFGcCijtQCG96KXFGKmwAASaAKdnjGAB7UlNIbA9KbTqTFDEA60o60YGB60UIewh4JpR0ooosIKKKKYBRRRQAUUUUAFFFFABRRRQAhFJTqDzSsAg60o6UgFLQgEIpKdSYoaASijBopAFFFFABRRS8daAEooPWigAp2abijNMB1FJmlpgFFFFABRjjNFLmga8xKKOKXnHAoBIMUcA880ZpKQ9OgUUp6UlMTQUUUUCCiiigAooozQPQKKKKBB3oooFAbhRSnpSUDasFFFFAgooooAKKKKACiiigAooooAKQ9KDnNLQA2igiipAKKKKACiiigAooooAKKKXA2g55z0oASiiigAoycYoooAQ9KWikHSgBaKB0ooAKKXFJigAooooAKKKKADNFFFABRRRQAUUUcdqACiiigAooooAKKTNGaBXQtFJmlwe/FA7ideBShfWjIHSgEk0xC7RSdDTqQjIosMUHNFNUHNOpggooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKB1ooAKKKKACiiigApvenUhFJgJR2oopAFLniko4oAKUetAo6UwE96KKKQBSg0lKOtCAWiiiqADRRmigbCnrIyNkY/GmCigak46oUnLE4xmkoooF5i9aQ0UUA3cKKKKAuFFFFAgooooAKKKKAFxxQRSUopFrUO2KSlIozmgT8xKKMUuTTFbuJRSjNLgHrmlcrlvsNoopcUyUmxKKXgUY4yKA5RKKTnpS9BQIKMik60GgBaQikp1LcBuKUCloosAhFJTqKLANpcClptABRSig0gAKzAkDIHJpKeWCwhVPLctTKCpJIOe1GDSilp2JExRgUE4FICSaAuLgUvSk6UtMAooooAb3op20nHb60hBBwakdhKKKKBBRTqbimAUUUoFIBKKUikoAKKKKACiiigBMUYpaTNArIMEUlLyTShQOtArX2EAJpwGOtHNLinYaVhOaM+tLRTGFFFFABRRRQAUUUUAFGKKUUMpK4lFKaQdaBWs7C4pMU6g8ClctxQ2ijNFMgd2puKKMmkNtMKKKMGmSFFFLigdmJS44pKd2pMcVcbRS49KAKLgosCOKSlJoxQgktdBKKKKZIUUUUAFFFFABRRRQAUUUUAJ9KWikPWkAtIeuaB0pccUAHaiiimAmKSnUUrANoxmnAZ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TuAvSk6nJpKM0AKcUZpKKVwFz6UcUlFFwFBozSUU7gLxR0NJS0ALTSc0UZouAoNFJn2opAL0NBPFJRTuAfWlwKSikAuPejj1pKKAFI4oHSjIpOnSmA6ikzRkUwA9aOKDSUgCiilBpAHGKTrRRQAuPWjikooAORR1pe1JQAvFGB60lFAC4owKSlzTQBgUcUtNPWhgFFFFIAooooAM0uaSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKXJpKKADJooooAAcHNKSWOSfzpKKAuLikoooAKKKKACiiigAooooAKUGkooAXNJRRQAUUUUAFFFFABRmiigAyaKKKACiiigBdxo3Gkxg80UDuFFFFAgooooAKKKKACiipYFieTZKSuRw3oaCox5nYiycYooooJCilONxwMCkoAKKKKAClwKSigBTSUUUAFFFFABRRRQAUUUDk0AFFKcZ46UlABSg0lFACnFJRRQAUvGaSigA70ox3pKKAA0UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAC496DSUUAFFFFABRRRQAUUoBJwBmkoAU0lFFABRRRQAUfjRS8UAJRRRQAUUUUAFFFKBnNACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFGDjNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFACg47A/WkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAASDkGiiigAooooAKKKKACiiigBQQFI7n+VK7BjwAABjFNooHd2sFFFFAgooooACMUYoooAKKcFHc/hSEYoHZiUUUUCCiiigAooooAKKKKACiiigAoo7UUAFL2xSUUAFFKpwwJ9aWTG/igdtLjaKKKBBRRRQAUUUUAFFFOKMEDHoelA7XG0UUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApwwAS34Cm0rHc2TQNaDosecN3Smk5OTSZ5zSntQO+lhKKKKCQope1JQAUUUUAFFFFABRRRQAUZ4xRRjigAooooAKU570lOOTHuJ6cCgaVxtFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoop0aGSVUHc4oGk27IbRSsAGIByM8GkoEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRShSVJA4HU0lABRRjgnNFABRRRQAUUUUAFFFLkgYoASijJxiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKPpRRQAUUUUAFFFFAB9KKKKACnAZjOOoOcU2jp0oGmFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHM5ZQCB9cc02iigbbe4UUUUCCiiigAooooAKfHIYyxABJGMntTKKBxk4u6CilG3ac5z2pKAsFFFFAgo4x70UUAFFFFABRTijBN+Pl9abQNq24UUUUCCiiigAooooAcHIiZB/ERmm0UUDbbCiiigQUUUUAFFFKrFWBGPxoBCUU5yhIKAj1FNoG1Z2CiijHGaBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHeijvQAUdqKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKfHI8T70Iz7jNA1a+oyiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSkggcYIpKAYUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU7cB0UdO/NIzbiOAPpQOyJxcnaqbQExgj196hcIHOwkj1NNooLlUlJWkFFFFBmFFFFABRRRQAUUUUAFFFFABRRRQAUUE5oAJOAMmgBcDHByfSgEg5HFHzK2CCDSUDCgHFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKO1ABRS8Y6c0lABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFHeigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo6GiigA70UUUAFFFHfpQAUUp5yQOKSgAooooAMEUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABQCQcg4NFFACszNyxJ+tSwGLbKJVySh2n0NQ84pynDfUYoNIStK7EycY7UlFFBmFFFFABRRRQAUUUUAFAODRRQAUUUUAFFBGKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKAcHIoooAdJIZZC7YyeuKbRRQNtt3YUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAycYoo7ZooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKB7UfWgAoooxigAooooAKKKKADJI+lFFFABRRRQAvH1pKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACl+lJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSnBPAwKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADjHvRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKOopKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo60UAFFFFAB2zmiiigAooooAKKKKACiinxxSSvtiRnPXAFA0m3ZDKKUgqxVhgjtSUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKVVLNtUZPpQAneiig47UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRT1kdVKg8HsRmgat1ECMVLBTgd6bTmd3+8xNNoB26BR1OaKKBBRRRQAUUUUABOTk0UUUAFFFFABRRRQAUUqnawJGaSgYUUUUCCiiigAyaKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP/9k=",
+dn="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiiigBQcdqSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSjAPIyPSkooAU7S3oPzpKKKB3FAzSUUUCCiilBIORj8RmgBKKKKACiiigAo70UUAFFFFAAOT1xRRRQAUUUUAFFFFABRRRQAUdqKKACiijBwD60AGTjGaKKKACiiigAooooAKKKKACiiigAoopSpChiOD0oCwlKSNoAGD3PrSUUAFFFFABRRRQAUUUUAFFFFABRSjGeRmkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKAcUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHFABRRRQAUUUUAFFFAxnk8UAFFBxnjpRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHagAoopSRtAAwe59aAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopcnGPSkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooxQAUUUUAKqs7hVGSe1JRRQMKKOpooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFGeCKKACilKkKCRwelJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUds5/CgApTwcA5+lJRQArEFiVGB6UlFFAPUKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAqSaLyXC+Yr5AOVqOigaatawUUUUCCiiigAooAycCigAooooAMUUZIzg9etFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR3ooAKKKKACiiigAooooAO9FFFABRRRQAUUUUAFFFFABRRR3oAKKKKACiiigAoooAJOBQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAARg4NFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRT4mRZVaSPzEHVc4z+NA0ruwyilYgsSowM8D0pKBBRRRQAUUUUAFFFFABRSqVBO5c8etJQMKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKpAbLDI9KSgAooooAKKKKACiiigAooooAKKKOhxQAUUUUAFFFFABRRRQAUUUUAFFFKVIUEjg9KAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKMUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFPaNljRzjD5xz6UygbTW4UUUUCCiiigAooooAKKKKACiiigAoH1xRRQAUUUUAFFFFABRRSnGBgc+tACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRnjFFABRRR26UAFFFFABRRRQAUUUUAFFFFABR2oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAAYzyM0UUUAFFFFABRRRQAUUUoAJwSB7mgBKKKKACiiigAooooAKcyMmNwxkZFNooGFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKM8YooAKKKKACiiigAooooAKKKKAClAJOB1pKASDkHBoBBRR3ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACijvRQAUUUUAFFFFABRSkEAHsaSgAooooAKKKKACiiigBybPm3g9OMetNoooHcKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUDk9cUUUAFFFFABRRRQAqsVYMpwRSE5OTRRQO72CiinEqUUBcEdTnrQA2iiigQUUUUAFFFFABRRRQAUUUUAFFFFABjjNFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAAaKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAPXmiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKUAk4HWgBKKKKACl4pKKAFYKMbWz+GKSiigbdwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABS7TsLdgQP8/lSUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUoJByCQfUUAJRRRQAUUUUAFFFFACliVAJ4HSkoooBu4UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUHHagAooooAKKKKACiiigAooooAKKKKACiilAJOB1oASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooPXrmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigB25fK27PmzndntTaKKBt3CiiigQUUUUAFA69cUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABT8x+RjafMz17YplFA07BRRRQIKKKBjPIzQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKMA8jI9KSigAooooAKKKKACiiigAooozQAUUUUAFFFFABRRRQAUUUd6ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopQM0AJRRRQAUUUUAFFFHQ0AFFSwTtAzFVUll2/MM4qKgppWVgpeMHOc9qSigkKKKKACiiigAooooAKKKKACiiigAooooAKPqaKKACiiigBVIVwSoYehpKKKB36BRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKUqQoJHB6UlFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAHbpRRRQAUUUUAFFFFABRRRQAUUEknmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKnaWE2CQrbAShizTbuWHpjtUFA2ktmFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopc8YxSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFS20ST3SRSTCJWPLkZx+FMkUJMyBgwBIDDvRcrkfLzdBtFFFBIUUUUAFFFFABRRRQAU4xuIlkI+VuAaafrmigat1CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRUkDQpLuniMiY+6DigcVd2vYjooooEFFFFABRRRQAUUdqKACiiigAwcA+tFFFABRRRQAUUUUAFFFFABSkEAHsaSigAooooAKKKKACiiigAo70UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR06GgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHOyMF2JtwMHnOT602iigbdwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHaiigAoopQRnkZHpQAlFFFABRRRQA50eNyjqVYdQabSszOxZ2LE9yc0lA3a+mwUUUUCCiiigAooooAVWKtuXrSUUUBfoFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAAGTgUUUUAFFFFABRRRQAUUUUAAGTgUUUdTk0AFFFFABRRRQAUUUUAFFFHQ0AFHeiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKXJIAJOB0FACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSkgqBjp3pKUgbQd3Pp6UDQlFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKle3njto7h4mWKTIRz0bHWgai3doiooooEFFFFABRSkknmkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAO3WiiigAp0kckMrRSqVdTgqe1NpWZnYs7FmPUk5JoHpYSiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUDGeRmigAooooAKKKKACiiigAooooAKKKKADqaciGRwgxk+tNooGrX1CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUZOMZ4FFFABRRRQAUUUUAHU5NFFFABRRRQAUUUUAFFFFABUr3M8ltHbvKzRR5KIegzUVFA1Jq6T3CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFLggA9jQAlFFFABRS4IAPY0lABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUdKKKACiiigAooooAKKKKACiiigAooooAKKKOh4oAKKKKACiiigApSRgcc+tJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRVqw0+fUbloIGjVlQuTI2BgUm7FQg5tRirtlWilJGAAOe59aSmSFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRS8bevPpQAlFFFABRRRQAUuTjGaSigB8UskMm+NtrYxmmUU4qVQMRw3Q0D1asNooooEKVIUEjg9KSjjHWigbCiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAAx3ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACnmWRoViZyUUkhfTNMooGm1sFFFFAgpQSOhxSUUAFFHeigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo7UUAFFFFABRR3ooAKKVSA2WGR6UlABRRRQAUUUvGPegBDyck5oBwaKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoowcA+tFABRRRQAUUUUAFFFHegAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopyFVkBdNy9xnGaaevAxQO2lwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR1NFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHeiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilO3YuAd3ekoG1YKKKKBBRRRQAUUU9nDRIgRQVzlh1bPrQNIZRRRQIKKKKACiiigA70UUUAFFFFABRRRQAUUUUAPaJ1iSRlwr52nPXHWmUUUDfkFFFFAgooooAKKKKACiiigBSBtBB57jFJRRQAUUUUAFFFFABRRRQAUUUUAFBGDg0UUAFFFFABRRRQAUUUUAFFFFABRR0PFFABRRRQAUUUpbdjgDHoKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUowDyMj0oASiiigAooooAKKKKACiiigAooooAKKKKACiiigApc/LjFJRQApxn5c496SiigAoowTRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR1NABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFGCc+1FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSkEKCRwelACUUUDGDkUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAGDjNFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAuCAD2NJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFBJJyTmiigAoopTjsMUAJRRRQAUUUUAFFFFABRRRQAUUUUAFOCMyM4HC9TTaKBq3UKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUd6ACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADvRRRQAUUUUAFFFFABRRSkjA459aAEooooAKKKKACiiigAooooAKKKKACiiigAooooAAcHNBOTmiigAooooAKKKO/NABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABk4xmiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUKWzgZwM0lKCQcgkfSgat1EooooELxjGOfWkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAop8TIsytIm9QeVzjNLO8clw7wxeWhPCZzikVyrlvf5EdFFFMkKKKKACiiigAooooAKO1FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUAEnAoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAowcA+tFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUe9FABRRRQAUUUUAFOQxgMHUnI4I7Gm0UDTsFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoHJoooAKKKXBAB7GgBKKKKACiiigAooooAKKKKACiiigAoo70UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABQOT1xRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRmiigAooooAKKKKACiiigAoowcA+tFABRRRQAUUUUAFFFFABRRRQAUUEY60UAFFFFABRRRQAUUUUAFFFFABRRg4zRQAUUUUAFFKpUMCwyPSkoAKKKKACiiigAooooAKKKKACilVSzbVGTTo2RZAZE3r3XOM/jQNIZRRRQIKKKKACjvRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUpOTnGKSigApyhDGxZ8MMbVx1ptBGDg0DQUUUUCCiiigAooooAKKKKACiiigAoooP1zQAUUUUAFFGaKACiiigAooooACSepzRRRQAUUUUAFFFFABRRRQAUUUDg0AFFFGTjGeKACiiigAooooAKKUggA9jSUAFFFFABRRRx2oAUEgEDvSUUUAFFFFABRRRQAUUdTRQAUUUUAFFFFABRRRQAUUUUAFKqlmwBk0lFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB2ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilVSzYAyaSgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoIxRRQAUUUUAFFFFABRRRQAUUUUAFHHrRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFSpA0ltLOGQLHjIJ5OfSoqKBq3UKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUd6KKACiiigAooooAKKKKACiiigAooooAKKKKAAYzyM0dqKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijvzQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHeiigAooooAKUEg5BwaSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUpBAB7GgBKKKKACiiigAooooAKKKKACiiigAooooAKO1FFABRRRQAUUUUAFAoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoop0cjwyiSNirDoRQNWvqNooJJOT1ooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR2ooAKKKKACiiigAooooAKKKKAClwNuc856YpKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKO9ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAqBS4DNtHrjNJRRQPoFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKUkYHHPrSUAFFFFABRRRQAUUUUAFFFFAB1OTRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUHHaiigAooooAKKKKACiiigAooooAKKKKACiiigAoopWVkbawII7GgLdRKKKKACiiigAooooAVTtYHAOOxoY7nLYAyc4FJRQO+lgooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKACcE496SigBTjJx0pKKKACiiigAooooAKKKKACiiigAooooAKKKKAFGM8jNJRRQAUUUUAFFFFABRRRQAUUUUAFFHfmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKOtFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSszM2WYk+pNJRQAUUUAEnAoAKKKKACiiigAooooAKKKKACiiigAoozjPvRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdqACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopQQDkjI9KAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBRgHkZHpSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAC5O3HakoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKlt7ma0nE1u+xwMZwD/OgcbX12IqKViWYsxyScmkoEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQApxuOOnakoooAKKKKACiiigAooooAKKKKAClUgNkjI9KSigAooooAKOlFFABRTo43lkEaDLHoKQggkHqOKB2drgpAbJGR6UlFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKAMnAoooAdIUaQlE2L/dzmm0vG0jHPrSUDeuoUUUUCCiiigAooooAKKKKACjvRRQAUUUUALxgc80lFFABRRRQADr1xRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUpIwOOfWgBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopcnGMnHpQAlFFFABRSnG446dqSgAooooAKKKKACiiigAopQCQSOwyaSgAooooAKKKKACiiigAooooAKKKKACiigdeRmgAooooAKKKKACiiigAooooAKKKKADtRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUDr1xQAUUYOAfWigAooooAKcjshJU4yMU2igabWqCiiigQUUUUAFBwCQDn3oooAB15oPXijNFABS4O3PakooAKKKKACiiigApRt2nJOe1JRQNBRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACjvRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUdqKKACiiigAooooAeUQQK4lBcnBTByPfPSmUUUDbuFFFFAgooooAKKKKACiiigAooooAKKKKAAHFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFA68jNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFOJBRQFwR1PrTaKBphRRRQIKKKKACiiigAooooAKKKKAFABOCQPc0lFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSgkHIpKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopSRgcc+tJQAUUUUAFFFFABRSkDaDuB9vSkoAKKKKACjJPU0UUAFFLkbSMc+tJQAUUoBJwKSgAoooOMnByPWgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFYgtkAD2FJRRQDdwooooAKKKKACiilVSzbVGTQCVxKKKKACiiigAopxyFxkYPOKbQNoKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSggHJGR6UAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRQMZ5ooAKKKKACiiigAooo78UAFFFFABRRRQAUUUUAFFFFABS4O0t2HFJT4YpJ5liiXc7cAZxQNK7shlFKwKsVIwRwaSgQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAY4zRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApcDBOfwpKKACiiigAooooAKKKKACiiigA7UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUU+NHcnYMkDJ+lA0m3ZDKKUZHIpCcnJoEFFFFABRRRQAUUUUAFFFFABRUs9zNclTMwYqNo+UDj8KioKla/u7BRRRQSFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRQRiigAooooAKKKPWgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAJJHjZECRbCBhjnO4+vtUdKQVOD1pKBybb1CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSgEnA60lFABRRRQAUUUUAFHQ8UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACjJFFFABnjFFABJwKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKXPGM0lFABRRRQAUUUDGeRmgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAUkE8DFJRRQAUUUUAFFFFABRSkEAHsaSgApcfLmkooAKKKKACilJJAHHHtSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUrABsA5pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopSCrEEYIoASiiigAooooAKKKKAJIJjBcLKFDFexpjHc5bAGTnApKKCuZ8vL0CiiigkKKKKACiiigAooooAKKKKACigEg5FFABRSqAWwWC+5pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADtRRRQAUUUUAFFFFABRRngj1ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKc5UuSi7R6ZzQMbRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBQCTgdaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo7UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKxJYliSx6kmkooAKKKKACiiigAooooAKKKKACiiigAxmjvRRQAUUUUAFFFFABRS4GCc8+lJQAUUUUAFFFFABRRRQAUUUUAFHbrRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB3ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO9FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdTQAUUUUAFFFFACk5OcAfSkoooAKKKKACiiigAooooAKKKKACiiigAopWYu25sZ9hikoAKKKKADBwD60UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFHbNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR2ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBSRgADnufWkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooBwc0AFFFFABRRRQAUd+aKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoAycCijtQAUUUUAHaiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO1FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUoxg5FJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFXZhpo0aEwtIb0v+8BHAX/OKpUk7l1IcjtdP0CiiimQFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKMdzikoAKKKKACiiigAooooAKKKKACilUgNll3D0zikoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKMUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAoGTgkD3NJRRQAUUUUAHQ8UUUUAFFFFABRRRQAUUdqAaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoowcA+tLkkAEnA6CgBKKKKAFGM/MSB7DNJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABQevFSFIxbK4mBkJwY9p4Hrmo6BtWCigAk4FFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo7YoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADjFFFFABRRRQAUUUUAFFFFABRRR3oAKKKKACiiigBSCpwfTNIfYUUUAFOLu0aoWJVc4Hpmm0UDuFFFFAgooooAKKKKACgjFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABT4nEcocorgfwt0NMooGnZ3QUUUUCCiiigAooooAKKKKACiiigApQCTgdaSigAooooAKKKKACigEg5BooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA6HFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFLxnjNJQAUUUUAFFFFABRRRQAUUUUAHeiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACippLWaK1iuHXEcudhz1x1qGgqUXF2YDryM0UUUEhRRRQAUdqKKACiiigAooooAKKKKACiiigAoopQCxwOtACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAHfmijqaKACiiigAooooAKKUggAnoelJQAUUUUAFFFFABRR2ooAKKKKACiiigAooooAKKKKAHxRPNMsUYyzHAFE0TwTvDIMOpwRnNMooKvHltbUKKKKCQ6miiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiilJG0ADB7n1oASiiigBS7FApYlV6AngUlFFAXCilJBUALgjqfWkoGw6miiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAAMZ5ooooAUYB5GR6UlFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFKpAbJGR6UAhKKKKACiiigAooooAKKACTgUUAFFFFABRRRQAUUUDoeaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiilJG0ADB7n1oASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAF4wOOfWkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilxwDmkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKOMe9FABRRRQAUUUUAKqlmwBk0lFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABQSSckkn1NFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU8vGYFQRYcHJfPX8KZQNqwUUUUCCiiigAooooAKKKKACiiigAooooAKKKKAClyNuNvPrSUUBcKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopc8YoASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBQCTgdaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAe8UkaI7rgOMqc9aZRRQN26BRRRQIKKKKACiiigAooooAKKKKACiiigBSCACRwelJRk4xmigAooooAKKKKACiiigApzMpjVQgBGctnrTaKBp2CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRQMZ5GaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAAycCiiigAooooAKKKKACiiigAooooAKKKKACiijvzQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUds0UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAABJwKKVWZGyjFT6g4pKBhRRRQIKKKKACiiigAooooAKKKKACiiigAopRgHkZHpSd6ACiiigAooooAKKKKACiiigAooo4weaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAAAk4FFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUfhQAUUAEnAooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACijqaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooycYzRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAAAScCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKVSocFl3D0zikooGtAooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHSgAooooAKKKKACiiigAooooAKKKKACiiigAooo780AHaiilIOAx6HvQMSiiigQUEYoooAKKKKADvRRRQAUdqKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo70UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKCMEEc9j6UlABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAU6NlV8sMim0UDTs7jiQzHtk/lTaKKAbuFFFFAgoooGM80AFFFFABRRRQAUUUUAFLxtznn0pKKACiiigB/OCzKPmGAfSmUUUDbuFFFFAgooooAKKKKAF4xnP4UlFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdulABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAd6KKKACiiigAooooAKKKKACiilGAeRkelACUUUUAFFFFABRRRQAU5nZwoYj5RgcYptFA7hmiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAKpUMCy7h6ZxSUUUBcKKKKACigYzyM0UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdqACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopTjPApKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO9FABRRRQAUU+FxHOsjIrgHJVuholcSTvIqBAzEhV6L7Cgqyte+oyiiigkKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApVUs2B1pKk8xfLVfLXK5+buaCopPdkf1oqR3Ro0wmHGdx9fSo6AkknowooooJCiiigAooooAKKKKACiiigAoopTjPHA9KAE70vJH0pKKADvRQST1NFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAAetFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUd6AHKjPu2qTtGTjsKbjilDFTlSR9KSgegUUUUCCiiigAooooAKKKKACiiigAooooAKKKCcnNABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFSQSiG4WVo1kCnO1xkGgcUm0m7EdFK7BpGYKFBOcDoKSgTCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUUAFFFFABRRRQAZOMZooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACjPrzRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUE560UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB2ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo7UAFHaiigAooooACMdaKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACjtRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR3ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUUAFFFFABRRRQAUUUUAPkieIIXAAYbhz2plFFA3a+gUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooABjPNKMZ5JA9hQCNpBXJPQ56UlAwooooEFFFFABRRRQAUUUUAFSTiETsIGLR9iRio6KB30sFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilIKnBHbNJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf/9k=",
+ft="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClH3uRn2pKKAFJBPAxScZ5oooADjPHSgcGiigAoJzRRQAUU+OJpWIXHAzycUygdmlcKKKKBBR3o/GigAooooAKKKBwaACiiigAooooAKKKKACiiigAooooAKKKKACjtRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR2oAKKKKACiiigAooooAKKKKADtRRRQAUUUUAFFFFABRRRQAUUUUAFFAxnmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAAHBooooAKKKKACiiigAAzRRRQAUUUUAFFFFABRRSE0ALRnFNxQaCbjs0ZptFAcw6im0uTQHMLRQKKCgoo7UUAFFFFAD2kLYAUKMdBTKO1FA223qFFOTZu+fOMdqbQFtLhRRSgkdKBCUUuRnpSd6ACiiigAooooAKKKKACiiigAooooAKKKKAClwdu7HGcZpKXJ27c8dcUDVuolFFFAg4xRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKwIpKKACiiigAooooAO9KpUN8wJHoDikooBaDiAeU/I9abQDg5FKSSST1NA3ZiUUvy7Ryc0lAgooooAKKKKACiiigApM0tNoE3YXNGaSigm7FyKODSUUDuOopB1xS0DTuFFFFAwoo6GigAooooAKKcmzOHzj1HahkK9eh6H1oHyu1xueOlFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKcoXBLgn0xTaXJ245x1xQNOwA4NIeTSmkoAUjBxkH6UlFFAgooooAKKTNGaBXFpM0ZzRtOKAv2FptLtNG00Cd2AoPWjB9KME9qBdLCUUu00u3jNAWY2lApKXNAID60DJPHNB5pcYGQaBiZpab35p1A0wooooGFFKBRinYBKKXFGKLAJRRRSAKKUAYoxRYBKKMUUAFFFFABRTsCkxTsAlFLjikpAFFFFABRSkUlABRRS44oASilxTtpA54+tOw0rjKKO9FIQUvG3vnNA60GgBKMUopadgG0Yp1FFgG0uKSnDpQgExSU6kPWiwCUUoFLRYBtFOpMUWASilI4pKQBRRSjpQAuBRgUUVQCd+lGBS0UAJigAswABJPYUZpQxByCQfUUhrfUQgg4IwR2oFKSTkk5J70g60CYh60U6kwKLAJTsCiiiwCYoApaKLAGBSYpaKdgG0U6m4pWAKUY7jNJinYxQAcYxj8aaV7inUUWB6kdLmlK+lNpEaocGwc0jABsA5pKAMmgd7qwuDjNGfWn0hUU7DtbYTNGQOc/hRt96NvvSsF2ITzmjNLtHc0EADIoBJ7hRTaUZxQCdxaXcdu3Jx6UlFAwooooAKKKKACiiigAooooAKKKKACjvRQKACiiigAooooAKKKKACiilxQAmM0U6gjNOwDaMmlxRikAlFFLwSMDFAC02nUVVgG4pcUtIaVgFyKMD0ptKM0XAXAooopgFN3elOPIpmD6UmJ3HBhS0zB9KcoIHNAJi0UUUxiFQaTb707j3oosFhAoBzS0UUAIVoAApaKADApMClooAKKKKACiiigBDSU6kxSaABTg2FI2g57+lNApaY07BRRRQIMUUUUAFFFFABSEUtHagBtKOtLRSsAUmKWimAmKWiigAooooAQ9aSnUUrAAooopgFFFFABRRRQAYooooAKKKKACiiigAooooAQ0YpcUUrAN706jvRTAKKKKACiiigBOtLik70vekAnak5zTqKLAFFFFMAooooAKKKKACiiigAooooAKKKKACiiigAoIBoooAbt96UDFLRQAUUUUAIWxSBuaXANAAFIBaY3Wn0hGRQxMbjinL92m4PvSrkGkhIXFGKWiqsUNpcGlopWAbRTqQ0WASiiikAUUuKMU7AJR9KCvvRg0rAGcnmijFGDQAUUUoxQAY5xSYNOop2AbRQetKKQCUuaDSU9gHUUdqKYBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRgmiigAoopeNvfNACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUZopOM5NAC0UgNLQAUUUUAFFFFABRRRQAUUUUAFFFFABRRQeD1zQAUUUUAFFFFABRRRQAUUUUAFFFFAAAScCilBwDxye9JQMKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR3ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKbTqQikwEpQaTBopAOoooqgCilBAB4zkUlABRRRQAUhozSkZpAIKWiimAUUUUAFJgUtFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAOVGckKM4ptFFA9LBRRSjGec49qBCUUpAA4bNJQNqwUUUUCCig0UAFFFFABRRRQAUUUUAJ/FR3paKACjFFFACc0tFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUZ4xiiigAooooAKKKKACiiigBScnOAPpSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUHHaiigAo7ZoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopcfLnI+lACUUUUAFJ3paKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKXjA55pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiilIxQOwlFFFAgooooAKKKKACijJNFABRRRQAUUUUAFFLwaSgbQUUUUCAHBzRRRigYUUYNFAgooooAKKKKACiiigAopcGnLwpNBSjdjKKD1ooJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACl2nFJTmPQA5oKSVrsbRRRQSFFFFABRRRQAUUUUAGDRg0oNLSLSTG0UUUyBe1J1opRigrfQSiiigTCiiigQUpNJRQO4UUUUCCilHSjHNA+USiinDpQCVxtFKRRilcbixKKDRTJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooATNLRRQAUUUUAGKKKKBhS4pO1Lk0DVuoYoxS0UrlcqG0UpFJTIasFFA60uBRcFG4lFBooEFFLikoHYKKKKBBRRRg0AFFFFABRRQBk4FAwooIwcGigQUUUUAKMUtNpc8UrFRYvHpSYFL0FApF6CYowKWlyOg/OgLITiiiigYhFJTqCKdyXG42il7c0lMhqwU6kFLSZcVoJ1o4x3zS0UDsNIop1N70IiSsFFFFMkdSHrR0FJSRcnoFLSUEEdaZN2FFL2pKAYU/Z6U0dalGO4oNKauN2gDk0ny+tOYZXApoT1pFNO9khppKk2CmEEHmmZyi1qxKKKKCAoopRjPNA7CUUuRSUA0FFLx6UmKAsFFFFArBRRRQAUUUuBQNK4lLg4zjijFOVip9R6UhqPcZRTnADcdDzTaYmrOwqffFKynJNCdakoNYxvEhoqQoCfSk2e9BDpsZS4OM4pygZ5608kAZNA1DuQ0U4tnoBSZoJshKKXrSilcfKNxSjpS0UXGo2G4pRQaSgl6MdikxSjpRSLsmApMUtFFwcUIBQaWkNMlqyEooopkCjFLTRTqTNIvQKKKKRQUUUUAFJnijvSHrTJbCiiimZhRShSegpdjelA+VjaXk80EEdRSA4oBabhRSk5OaSgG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iikABc9KKcxG0AfjTaENq2gUqjJpKeOlDGkLSFsHFBGaCMikMTd7UEMaQjApw6UwGUU8qM03BouTYSiiiiwgooopgFMIxT8H0oIzSYmiOnqcilRELfM20fSnyrGshETl19SMUuo1B25hlFFFUAg65paKKQBRRRTAKDRRSYCZ+bFLSY5zS0ANbtTaeRmmUiGFFFFO5NgoooouFgooopiCiiipKCiiigAooopiCiiimIKKKKACinOhQgHqRmm0kynFp2YoGTTwMCm5XC4Bz3p1BSVhwXIzSEYNJkiimXoOXrTqYDjpSck0hp2HZy9SKKYo5NSjpSNKaGsKbUlJgUGjjdiiiiikUFIc0tFADcGinU09aYrBRRRQIKKKO9ABRRRQAUoNJSigEB6U0jNOPSgdKBtXGBBnOKeBS02gSikFIRkUtFAbkJ4NKATSv1pQwxzTuc9tbDdpxSU8EGmsMGi4NCE4phOaV+1NoZnJhRRRSIYUUUVQgooopDCiiigAooopDCiiigAooopoTCiiihggoooouFgooopDCgdaUDNJQA4UuKB0paLFoKKKKoYUUUUgCiiimAUUUUrAIRkUuOM0UZ4xSAKUEgEA8HrSUU7AFFFLggUwEooooAAMnFKQRSqKd160rlJaEdHXtUlJkCi4co3afSgAg9KXJJwBQSQccUBbqLgelLTdxpQcikNMM5paMd6KBiEc0tIfalHSgAooooAYw5zSVI4+Wo6aJkrMKeo4zTAMmpKGEUFIVz0paKRRGQRRUlJgelO5PKMop+BjpTSMHAouJoTGadt45peFFITQO1hDgCko5PFO2+9AtxtFKVIpKLiCiiikAUwjBp9Mb71BMhKKKKCQooooAKKKKaEwooopDCiiigAooooAKKKKokKKKKAHMxdsn6U0AnpRTwRipL3d2NwfSnDpRuFBPy8GgashaO9IOlLVFEkkTxkbgQSMj6U0DaMmk3N3OcUck0i21fQetSDpTBTx0pG0NgooopFh2ooooAKCcUhpKYrig5pD1pR0oAoASilI4pKBBRRjiigBCM0lOooJcbiA0tJ3paBrzF6igCjFLQUFJigmjNACUUuaaxwtAnoRsctSUUVRzN3FBxQTmkooEBGetMKmn0hbHFITsMpccZoyTQDj8aRAlFFFUSFFFFK47BRRRSGFFFFABRRRRYVwooopsEFFFFIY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MBenSlptKDzQmAvekPJzRmjNACUoNIetBxnikA7NLmmUuaY7sU9aKKKYgpM0E0lK4C5ozSUUXAKXNJRSAXNLmm0U7gPB45ozTQaWgd2FIelLRTENoooqQCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACijBHWigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAMUUUUAFFFFABSYpaKAExRilooFZCYNLRRjjNAJBRRRQMKKKKACiiigAxzRRRQAUgJxgUtFArBk0hOaWigLBRRRQMPpRk0UUAFFFFABRRRQAUUUUAKDikJzRRQAUUYzRQAUUUUAFFFFABR2oooAKXnb06d6SigAowcZ7UvGDnOaSgAooooAKMmgYzzRQAUUUUAFFFFABRRRQAUUUUAFGaKKAClzSUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFAGTiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHou5XAHIGRTKVWKtuBwaTvQU2rIO9BwTwMe1FFBIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB3ooooAKKKKACigAk4FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUuDjOOKSgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFx8uaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopzNlQNqjHcd6BjaKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAuTjGTikoooAKKXjHfNJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHaiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUgjGe/NJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFHWigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAkkRUSPBySuT7VHRRQOTu9EFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKASDkHFFFAB3oopygHOTjjIoGlcbRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKADtmiiigAo6Gjilwc470DEop7x7MAsN3cDtTKAaadmFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAUc0lFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU4MQMYH5UFwVPyAH1oKsu42iiigkKKKKACiiigAooooAKKKKACnZBUKFH1ptFA07CspRsGjPFB+uaSgHvoFFKVIQN2PFJQDVgooooEFFFFABRRRQApOewpKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKU42gAc9zSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUU7b+735HXGKBpXG0UUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAOvWiiigAooooAKKKKACiiigAooooAKKKDxQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFBBHWgAoopcHHPFAWEooooAKKUjB65pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKACelFFABRRjjNKAT0oAQdaO9FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRigAooooAKKKKACiiigAooooAKKKKACiiigAooooAUHC8daSiigdwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAChipyDRk+tJRQO7ADNFKCADkc9qSgAooooEFFFFABRRRQAUUUUAFFFFABRRRg9qACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApzIUxnHPvTaKB6BRRRQIKKOpzRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFACjIXP4UlKD8hWkoGwooooEFFFFABRRRQAUUUUAFKBlgB34pKKAFIIYg9RSUE5OTRQDCiiigAooooAKKKKACiiigAooooAKKKKACiijOaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApdx27cnHpSUUAFKST1pKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//2Q==",
+lf="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAAdacwVZOPmWm0UDTFOC3AwKSiigGFAJByKKKBB3ooooAKKKKACiiigAope/GaSgAooooAKKKKACiiigAooooAKKKKACiiigApRjPNJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUuDjOOKSgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApeNvfNJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFAGTRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAOCZiL5HBxjvTaKKBu3QKKUAHoefekoFYKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooPXigAoo4x70UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAoYhSoPB6ikoooC4UDGeTgUUUABxnjpRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABjjNFODYRlx1702gbsFFFFAgooooAKKKO1ABTlUucAD602iga8xSMHGQfcUlFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKOpyaKKACiiigAooooAKKKU8D3oASiiigAooooAKKKKACiiigAooooAKKKKACiiigCWGHzSWZtqL95j2pJvI8zEG/b6tTMnbtycelAAKk7gCOxpGnMuXlS17iUpOTmkopmYUuDgHsaSigApd3ybcDrnPekAJOBRQMKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAKzFzk4zjHSkoooBu+rCiiigAooooAKKKKACiiigAooooAKKKKACjjHvRRQADGec49qO9FFABRRRQAUUUUAFFFFABRRSjb3zQCEopSc9gPpQQQcGgdhKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRjHWlGM89KQkk5NAwooooEFFFFABRRRQAUE5Of5UZOMdqKACijJooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijjvQAUUUUAFFFFABRRRQBLEsbrIHJDBcr9fSoqASDkUUFNppKwUUUUEhRRRQAUUUUAOVgP4FP1zSMQTkKB9KSjrQO7egUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilBx1GaSgAooooAKKKKACjrRRQAUUUUAFFFFABRRRQAUUUUAFFFFADqMCiiqATFGDS0UrANop1NoYBRRRSAKKKKACiilAoASilxRg0WASijFFABRRRQAUUuKMU7AJRRyOtFIAooooAKKKXFACUUUUAFFFKduBgH3zQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUASxi32Eyu+7sqj+tCG38z94JNnsRmoqKDRVLW0WhLPHCjjyJd6H1GCKioooJnJSd0rBRRRQSFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAChWI4BNJSgkDgmkoHoFFFFAgooooAKKKKACijtRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAOoooqgDNGaKKACkIpaKAEwaMUtFKwCYpcUUUwDFHQUUUAJn2oByKMUAYNIBaaVwcinUUwGk4pR0owKWkkAUUUUwCmmnUUANopcClwKVgEHWloopgBptOpCKTASlxxSUo6UgEooooAKKKKACiiigAooooAKKKKACiiigAooooAKO9FFABRRTu1ADaKXFGKdgEopSKSkAUUUUAFFFFABRRRQA6QKH+XOCMjNNqQIZIsjqvWo6C5rr3CiiiggKO9FFABRRRQAUUUZzQAUUUUAFFFFAC8DORSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFLwRRinYBKKKKQC9RQRQOlLTAbRSkelJSAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigB1FFFUAUUcY96KACiiigAooooAKUknHtSUUBcKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiikxzQAtFFFACYpaKQ9KAEooo7VIBRS4oxTsAlFFFIAopQOKSgAooooAKVSA2SMj0pKKAWgUUY4ooAKKKKAFxQetLRgjqKoAopMUZxQAtN7UUUgCiiikAUUUUAFFFFABRRRQAUUUUAJj3paKKAsFFFFABRRSgcUAJS4paKdgEIpMU6iiwCYo4ApaQ0AJRRRSAUCkp1IRTsAlGOKKdQgG0UuOaXFFgExR+FKOTilIwSPSiwWGUVJsDRlgeR1FMxRYbVhKKDRSEFFFFABRUqyKq4Ean3PNJIyMBhAre1BbirbkdFGaXNBAlFLkd6MelOwCYooyaKQBThTacOlNAHFGBRRTAKKKKACjFFFACYoIpaKVgG0UuKMUWASiiikAUUUUAFFFFABRRRQA94pI0VnXAYZFMxT3kkkVVdiQowM9qShIqfLf3dhMLsJLEN6YpMU6inYTY2ilPWkpCClxQKD0pgGBQaSigB1FFFMAooooCwUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUh60tGKAG0uKWilYAooopgIaSnGkApWAWkNLRTAbRR0pw6UgG0UpFAosAtJilopgJilxiiigA78UpYldp5pOlFA7tBTT1p1JjmkxCUooIxQKADAoxS0UwExS4FJmloAQikp1JilYBKKXFGBiiwCUUUUgCiiigAopcUtOwDcU4dKKKdgCiiigAooooAUnpikxRRQDEwKXFFFABRRQaACiiigAooooAKKKKAHI21wcZHcUhxuO3p2pKKB30sFNPWnUmKTEJRRg0uKQAOlBpe2KKYDaKWl9qLAIBS0mKWmgExSU6ilYBtOpMUtCAKKKKYBRRRQAUUUUAFFFFABQelFFADaKXFLSsAmKMUtFFgExSYNOoosAmKWiimAUUUUAFFFFACEUYpaKVgCiiimAmBRgUtFACjrSHrSjrRikUldCjpSHFA9KSgbeguKSijBxmmT6BRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoowT0FFAWCjoaKCeKBoKKB15ozmgAooooEFFFFAAaKKKACiiigAoopOTQAZ5paKTmgBaKOaKACikx60tABRRSUALRRRQAUUUUAFFFFABiiiigAooooAKQmlpMCgBKXadu7HFTkWghBAlMnocYqJmLHJqUaSgo7u/oJgUUUVRmFAwTycUUUAFFHSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKXHy7sj6d6TNA2rBiiiigQZooooAKKKKACiiigAPFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRjmiigAooooAKKKKACiiigAooooAKKKKACjrRRQAUUUUAFLmja1AGTikWk0GRSU/y/elCAUD5ZPcjpcjGKedo6imYoDlcRKKdtNJtouTyMSil2mkpiaaCiiigQUUYpcUDSYlFGKMGgLMKXHOKBSgZakUogFJoKGpBwKM0zT2asQ0VIwzzTQMmgzcNRBx1oxzTm6im0imug4Zx14oGT0FBI2ilRgEI9aB9bDSp9MUm1cct+VOYg0ygh2TClHWkoxTJW47ApCKAPWnFRt4NIu1xlFFFMzCiiigAo70UUAKelJRRQNu4UUUUCFA65NJSkEUlA2FCjJIJooxQJBRRRQAUUUUAFFFGOKACiiigAooooAKKKKACiiigAooooAKKKKAEJpc0UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUdqKACiiigAooooAKKKKACiiigAoooxQAUUUoNA0riUHrQetFAeQUUUUCCigUufSgdgAoJoFJSG3poFFFFMVwopxFJjmgbiJRT8Ko55NNOD0GKAcbCUUUUEhRS49KSgdgooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUd6KAJVYEUYB5ppUgccmk2sBQb8zW6H5xkelNLE0i9c0oGRSBNsTBJ4pwXHNOpM0WHYCflyKYDg5p+OMUgGDzQDTBjg0bcilIyaWhj5bkRGKSpH6VHg0GMo2egZ4pRRg0qj5qAinceT2xTGGDUnekYZFBq1cYvvTwAKYM5qQUCjsFNxuOad2ooLtcKTIFLRgelABimlAaXd6UoBNAWTG7B3o2inYI7UoBPai4ciImXFNqwRge1RkgHGKLkSp2GBcmn7fSk3egxTh0oCKSGnr0pO1PxzmmMMYosKSshMcZpKXPygUlMyYUUUUCClAz3pKKBoUikpc0cGkNpPYSnZxQF5pGBBoGk0rhubHWkop3BTPemLVjaKKKCQooooAUHANJRQOtA99ApR0pO/FKaBrQSlxxSUpPFIFYSiiimSFFKOtBHOaCrCUUUUEh34pegpKKB3CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKBnjvSUoODmga31EopW65FJQDVgowR1pRxz3oJJ6mgLLqJRRRgmgQUUUUAFFFFAAOKXI9KMU5R6AUi4pjKMU/OOMgUhI+tAcq7inG0Cl4xxTc89KeOlBpHUYwoyAOlSUwr6UA421QgI70vyHtSYPXFNoI5rbocVwcqaQ9aSimS2mFFFFBIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQBIG9aXcMUm0Yo2j1pHRqITngCnAYWgAA0tA0hBmlooPSgdgHSikGRS0CQUUUUFIQjIoAApaKBWCkx2FKelNJPpQxMUnFHUcGmck07afWgV7i980tFFBQUUUuKRSEoIz1zTxwKM+xpj5b7jVQU4DFLRQikkgooop2GFREA1KeBTCcmkRMYV9KA2ODTqaVyeKLGdrbDqjblsCnE44pncUEzd9A2nPSgjBqTINIQp6mi5LproR0U5sZwKbTM2rOwoGaGGKSigLqwUUUUCFBINKzbu1NooK5nawUdqKKCQooooAUYpDRRQO4UUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHKM5FIRg9aASKSgq6sFKoycUlKCQeKBK19RSmBwaaCQeKOtFAN66D1IPBApGUDkUi43c0rNngUF3TjqNpV5alXBGDSdGNAkrWZIQMcUi9xQH46UnQc9TSNbrdDTjPFOAz0puMU5c5oIiu44KKWiimahRRSdqADNRt1px4OKaaRnPVCUUUUzEKKKKACiiigAooooAKKKKAClJyAMCkooHcKKKKBBRRRQAUUUUAFFFFABRRRQBL1paB0opHUgooooHcKKKKACiiigAooopiCiiiiwXCiiigAooooAKUAmkpy9KTKjqAX1p3aikPIoLtYB0paB0opjCl7UlA60AhwANIVxR0PFKDleaRWhG1MqVhnimYOKDKS1GA4ODTuoprD0pyj5KDNJ3sNYflTSKeehpuOM0EyQlIT6UE0lFjNyCiiimQFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFOAXvmgajcaOTRT9wA4FMoHJJBRRnFFBIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHegA70rfeNAxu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B9KlQ1BUiNxjvTNKc9dSfcaYzEmm5PrTGb5qRtOpoR5pc02ii5xjsmikBpaY7iGjNBpKVxC5pM0UUgDJpwNNop3AdTaMmihgFGaKKQBS7uMGkooAXIoJyaSii4AOtOoXHOfSkzTQ7AelAFH1pKBDsUU2ii4C/SjNJS4HrQAZpOppcD1o4FAC03d7UuaShsA3e1BY+lFFK4hvWil6dKSgloKKKKBDhjHNNpcUYoKaEop2MUdqA5RAMml2+9IDigsaBKwHikopwGKASuNopTSUA1YUCgigdKWgq2g2jvS4FLQLlCkIpaKCrCAUEUtFArDadRRQCVgooooGNPWlAo/ipaCUgooooKCig8migAo7YxRRQAmKMUtFArITFJTqKBOI2jqadgUUByiEUobApD0pKAeg4Nmgnim0YNFwuFHNLiloBIQMRTuDzTSKSncL23JKYaXdimnk0A2FHIpR1paQkg3HFNpcCjFA2mAJFIST1p1JigLCUpPPpQBQelAWdhKKKUUCSuAYignNBFJQDuhQSOlLn1FIKWgaDcPSnUw9aUGmmNC4paTIozQMMilBKtwce9No7UAPLFjliT9aaaTmigbd9xeKOKSii4heO1JRRSAKcOlNpQaaAXFJijNGaAEIxRSk0lIBRS02lzTQC0UhNGaYC0UUhNABmjJpKKVwF5paQGlpgBoBpD1pKVwJN3uaaaTNLkUDcmxtFFFIQUuaSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBMCloooCwUUUUAFFFFACHrSU6ignlEApaKKCgpMUtFAAOKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA780UUUAFFFFABRRRQAUUUUAFFFFACGkwadRQJq4gFLRRQMKKKKACkxS0UBYTFLiiigVgooooGFFFFABRRRQAUUUUAJgUtFFABSYpaKAsJilAJ6UUUAlYKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAClzSUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUAZoooAKKKKACilII60lABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR3oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBVVmbCgk+gpKASDkEg+1FA9LBRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACigcnrig9aACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAMnGKKKKACiiigAooooAO9FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKFYoXA4BwTSUuSFK54NA1bqJRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooHvQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR3oAKKDjPFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKAT0pKAFKkIGxwaSlHJAJwKQ9eDmgbCiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUdTilIxQAlFFFABRRRQAd6CcnOKKO9ABRR3pQpOcUBYSiiigAooooAKKKKACiiigAooooAKKKKADjFFFFABRRxjmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKergRshHBplFA02tgooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKcdhSUAKCADkZpKkkgkiVTINpbop61HQVKLi7SQUUUUEhRRRQAUpx2OaSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijvQAUUd6CMGgAooooAKu2oWHTp7vGZQyxpntkHJ/SqVSxSKEaJ/uN39D60mrm1CahO/r9/QYzszFmYsx6k02lZSrEHH4UhBHWmZO99QooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRQMZ5GaKAClzlR6ikooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijjFABRRRQAUoBZgAMk0lKrFHDKcEdKBq19QIIYg9RSUEknJooEFFFLnjGKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAOhooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAfhRBn+ImmA4ORR2ooG3cc7bznAB9qbRRQDd9WFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKCCDgjBoAUqVxnuM0lBJPU0UDfkFFFFAgooooAKKKKACiiigAooooAKKKKACjGKUEA5xmkPJzQMKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSg4YHj8aAEwR1FFKzM7FmOSaSgbt0CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf//Z",
+rt="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopc8YxQAlFGDjNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFGODQAUUUUAFFSLCzKGyoB9WAoeGRE3Fcr6jkUF+zla9iOiiiggKKKKACiiigAooooAKKKKACiiigAoopyMqtl03j0zigaV2NopTgsSBgelJQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiildt77iAPYUDEooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABS8YpKKADj0oopSpXqCM880DEozxiiigQUUox3NBAxkGgduoHGeOlJQCQeKKBBRRRQApx2zSUUUAHbFFFFABRRRQAUUAZNHegAooooAKKCMUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFTW0mydVPKMcMDUJ4PXNKDhgR2oLhJwkpIdKnlzOnoSKZSsxZyx6k5pKCZWu7BRRRQIKKKKACiiigAooooAKXHA5pKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilxSEYoAKKKKACiiigAooo7UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFWROssCw3BPy8JJ3X2PqKrUUmrlwm4bdQPWiiimQFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFH1oooAKKKKACiiigAooooAKKKKAD8KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACnKjOcKM02lycYzxQNW6iEYODRRRQIKKKKACiiigAooooAKKKKACigAk4FBBBwetABRRRQAUUUUAFFFFABRRRQAUd+aKKADiiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApQAc5OOKSigAooooAKKKKACiiigAooooAKKKKAHUdRRRVANooPWipAUCkPWnDpSHrTASjBoHWnUJANpCaf1phGKLCYZNGaSikSmLzS0maXIoKCikyKXNA7hRRRQAUUUUAFFFFABRRRQAUUUUAPjcI+4or8Yw1MoooHd2sFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHEIEXDZY9fam0UUDbuFFFFAgooooAKKKcCvlMpHPBBoGlcbRRRQIKKKKACiiigAooooAKKU4zx0pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAp+xFUFm5POBTKKBppAcZ46UUUUCCiiigANJj3paKACijmigAooooAKKKKAHUUUVQBRRRQAUUUUAJjmloooAKVyHbO0D2FJRQO+lhu2lIBpaKLCGFcd6SlbrSVJDCil7UlAhc0tNooKUh1FFFBQUUUUAFFFFABRRRQAUUUUAFFFIRQAtFJiloAKKKKACiiigAooooAKKKKADNFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFHaigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKTFAC0oBJwBmkooBDg2FIwMnvSAZPUCkooHcKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFOdNmPmVsjPHam0UD6BRRRQIKKKKACiiigAooooAKKKKACpFcImVGXPc9qjoxQOMmtUKWZjljmg47ZoxRiiwXEopcCjFOwhKKMUYNIAooooAKKKXFAC0UUVQBRRRQAnelo60UAFFFFABRRRQAUUUUAIRkUwgipKKVhNXI6Kdt9DShcUWJsAAxRtFLRTsWNxiinU3FKwBRRRSAKKKKACiiigAooooAKKKKACjmiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilVSzhR1NXn0qQKPLuLeVz/AjjNJtLc2p0KlRNwV7FCinSI8TlJEKsOxFMzTMXo7MWikzzS0AncKKKTNAC0UmTRmgXMhaKbmigXMOopuadQNO4UUUUDCikzS0AFFFGKACiijFACd6WjFGCTQAUUuDSEcUAFFHaigAooooAKKKKACiilxQAlFLijFOwCUUYpQOeaQCUUuKADQAlJnmnYpCMUWAKKKKACiiigAopccUmKLAFFKBQetFgG80ooooEFFHaigYUUUUAFFFFABRRRQAUUuKWnYAFFFFMApM0tJjNAC0UUUAFFFFABSYpaKAEApaKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBMUhBp3fiilYBtFKRSUgCiiigAoowaMUAFFGKXFACUUuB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iiigAooooAKKKKACiiigAooooAKKKKACiiigAqTz5fJ8ouWT0POKjoHBzjNBUZOOzCignJzjFFBIUUUUAXNNDG9THrXqccIksbSJ1+Y7cn1GQf6GvPvDVmbjUUGO9elABZ4F4wGJ49ACP61z1no35Ht0f3eEUX9uSX3as1EOOK53UJPP1+TuIwEH+fxraknSKJpGPAFc/ZK13dM27aXJdj6V5+GspOTNMzcp01Shu2aMTKMIoLN6KM1fi+1KAUtl/wCBvj+QNLCkUKBY1A9+5q0hziqni5fZIw+UQS993ZEz3bRkG1H/AAB938wKxL5ZfOCFWVmOAGGK7Wxtw7DI4q98Xn0W11zR9J0tIGbS9NH2ieID97KwBPPfH9TU0sZKVRQa3NqmS05OKi7XZ4p4ovxAgsom+VBj6nvXEsctmtPWrhp9Qck55rLr1YKyPNzKv7Sq1HZaL0QUUUVZ54UUUUAFFFFABRRSgE9KAEopeKSgAooooAKKKKACjtRRQAUUUUAFFFFADlYq2RXR6LrhhIgmw8bcMrcg1zVPjYrICKUlc6sLip0J80T0tI47a/t76xU+RIvzp12+v+Na9wGG2VBll7eorF8KXS3GnNDJ82BkVto3yGNuqHaf6V5+JhpzHtS5YVrQVozSkl26P8VcjWdyAVjY/iKsRSXLD5URfcnNVYflDJ02sQPpVyA84riZ009epcihdx++mdvYfKKh1azg/sKcRxKpC7gQPSrkPK0X67tIuf8Ark38jWcXqbSgnB3OIhjFxpd3BnJADqP5/wBK4C9iMV0ykd67u1n+zXaueV6MPUGsbxNpJhuDNGMxtyCOhFezRl0PLr0/rGETjvDf0eqOVopSCDg0K205wD9a6Twba6iUUpYsck5pKBMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKVV3Z+YD60lFA0PYRgcMWP04plFFAN3CjtRRQIKKKKACiiigAooooAKKKKACiiigAooooAKdHG8rbUGe5PpTaszKYLaKMf8tF8xj6+gpNmlOCd5PZEMiopwj7vU44plFFMhu7ugooooEFFFFABRRRQAUqjcwFJV3TbZri7RQM80m7GlKm6k1FHaeEbHZA07DHGAfc10xI+18dEXb+f/6hUOnWyWlgiHgIMsffH+FOjJKbj95juNceIlaHqezUtPFRox2pr8Xv/l8h0r+ZMkROR94j2pfJhJyECn1Xiq7IzXhkjcqVG3pkHvUymdfvRh/93/CvPvY7Y2bdyeOKTOEncfXBrQto7jcAZVYf7uP61TiljGN5Kf73Fa1mYywIdT9DWcmdNOMbnY+EfDN54ivZ7WG9trQW9rJdPLMhYBVwD0P+0K8k8SXpb7ZdySl2c7FY9x/nFd5da5daRpdwLC4eKW5ia2Ow43I2Mg+3H6V474r1IZFrG2QvH1NbYKk3NyZdeapRdVvRL8WchdP5lwze9Q0pOWJpK9s+LnLmbYUUUUEhRRRQAUUUUAFGeKKKACiiigAooooAKKKKACiiigAopQCc4GcUlABRR3ooAKKKKAOw8HXfl3yxseDwa7WUbLzH99f1H/668x0CcxakhzjmvTbshoreYf3hn8R/jXNWjdNHtOd8PRq/yyt8pL/gER4um91BqxCx3iqhLfaY8d8irUbKhBdlX6mvMkj0Kbtua0ByKdqLCPRbkk4/dMPzGKprqdhbpmS5TPopyf0rI1XWXvh5FujLCOTnjdURpts0q4iMYtX1MN+vNTW4W6tmsJ+Q3+rJ7H0ppiPVufaomBB9K7oux5dGs6M+dfNd0cnq1i1pdspGMGs2u71y0W/0tL1F+cDa+PUVw0iFJCpFd0JXRzZjhlSnzQ+F6obRjjNFFWecFFGMUUAFFLg7d2OOmaSgAooooAB15pznLk8fhTaKB30sFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKAcHIoooAc8jSEFgvHoMU2iigbbbuwooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTkQO+0uq+7dKbRQNOz1Hyx+W2N6P7oc0yiigJNN6BRRRQIKKKKACiiigAq9GqX1tHDvVJ4xtXccBx6Z9ao0UmrmtKpyN3V090WLiyuLQAzoFz05BqvSliepJ+tJQr9Sajg5e4rLz1/yCiiimQFFFFABRRRQADk12PhKwDTfaHXKrzXJQrvmVfevT/D1qINKTjBY5/AVE+x6mXWpKeJl9hX+fT8TSnysCwj7zn5vp3pjsETP4ClJ8y4duy/KP60wAy3P+zH+przsTO8rdjbLqLjT55by1HwoVQBuWJyfrV2Fe9QonzDirkK44rkZ60Y2J40BHIq1FFCvzeUmfXFRIMCs/WtSWyszGjfvpBgew9ahJydkVKSguZmdruoxxRz3EeAq5RMdz3P8ASvKb+5a4umYnOTXXeK5zBbx2gP3Fwfr3rhycsTXtYemoxPLzms4uNBdN/XqJRRRXQeCFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA5HKHIoDFegGfWm0UD5mFFHU80UCCiiigC3pz7L1D716mr+b4ficei/owrye2OLhT716npjGbw4sYPJVsfkKymrs9WhK+Cq36cr/wDJkTmP50Y9j19O1Y2qRSx6pIGJI4I+ldFbhZoQG6OtR6rZGe1D4/exDr/fX1ryYy5Zanp1aXPC8TmUFWV6VDjDGpA4Are9zz9iQ9KrSHmpTJxVd2JqkJsns5wrPbyDMcvB9j61yWvWX2W/dQOM101rzfRADPzg4rP8YAG63YwSM49K3ovWxu71cJJS+za3z3ORpxQhc02lLFsA9q6zwlbqHLEDknpSd6VWZHDKcEUnfNADiw8tVHbrTaKKAbuFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFAB6nFJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAF3TY/MvkHvXqtoohtI1H8MY/Pr/hXmGiDOpJ9a9SYbbcgd1X+QrNv3j0ZprL3b7Uor83+gQriJc9SMmm2qSJaedhXBG4joaexITI7VDM5j0baD97C14zdz2UlFJdizHqFqT8xZfwz/KrUepaf/z8qp/2gRXMUUnFAsRJHVy6tYQwl1nSQgcKhyTXJTSTalqgMmQZHC/7oJxTqltf+P6H/rov860pvlZEm684xltc5XxbKX1JgfWuYrf8Tn/iaP8AWsCvXhseTmsnLEzb7hRRRVnnBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAAGTig8HFFFABRRRQAUUUUAOjO2QGvR/DF6smniIn7pyfpXm1a+j6rJY3KsGwM1E1fVHoYGrBc1Kp8MlY9MjzDKYgeOqH1FaENwrqI5OD2NY9nfW+o2qvGwDDnA7H2qyr87W4b+f0ry8TSs+ZbHr4eUqNqFXfo+jXkUNY0+RZDNCnuVXofcf4Vib2HeuwEp2bHG5fQ1m3umQ3BLxfK/r6/Wop1baSJr4bmfNAwTIxpCSasS2F1ETuiYj1ApEsrlxkRMB6ngV0c8e5wunPaxLpMJfUBIBkIpP49BWN4vm3am2D3rrLeJNM0t5pSA7cn+grzzWrv7VfO+c5Nb0Fd3Oip+5wkk95NfgZVHQ5oorrPAJ53WYLKFCtjDAevrUFFFBU5c75mLk4xnikoooJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUUAFFA680UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAaeinGop9a9SZt1uD6Bf5CvJdPk8u8RvevVbKRbjTon/vJg/hWcld2PSbvgG19mUX+a/UnblCPaql0c6Wn++P5GrSHKYPUcGqlwCbV07o2a8Zqzsz1uZSjzLZlCiiimYhUtr/x/Q/9dF/nUVS2xxeQn/bH86a3NaP8SPqjjfE//ITf61gVveJjnU3+prBr2YbHj5n/ALzP1CiiiqOAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApQSDkUlFAGnp+rT2cgKORiuvsvE1rcIFuRg+oOK89pyuy9CaiUEz0KGYTpx5Jrmj2Z6xFewSLmK4Rx6McGrCylhnZj/ga/wCNeTx39xH92Q1YGtXYGPMNc0sJFnpwzPD9Ytej/wA02enm4RfvMqf7zD+mapXerWdsN0swdhyFXpXnb6tdOMGQ1WlupZG+ZyfrThhIrUVTNaCXuQv6v/hjf1rxFJeEojYXsBXNuxdsmmkk9aK6oxSVkeNicVPES5psKKKKZzBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFOXbht2enH1ptFA07BRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHRttkDeleieFtQWez+zs3zDkV5zWnpOovZ3SuGxg1Ml1R34GtCLdOp8MlZnqbfK+8dDwajnj3LvAzxgj1FRWF/Df2odCCcfMtWASh2k5B6GuHE0r/vI/M6cM5YWf1Wt/wBuvo1/X+RjsNrEUlXru1J/exDPqoqjXGdko2YVNaBTdru6AE/kCahqSNhHFLMeiIcH3PFVBXkjXCq9aPr+Rw2vSb9Sc+9ZFXdTl8y+dveqVezHY+fxk+etKXmFFFFM5gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAAycUrY3cdKSigYUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA7UUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAE62VzJB50cTOncqM4qFlZThlKn0IqSG5nt2zFIy+wNXrxxf2AvFAEiHEgH86m7T1OyNKnUptwb5kr2797GZRRRVHGFFFFABRRRQAUUdqKACiiigAooooAKKKKAClBIORSUUAa2maxNZSgq5AFdxp/iG0vIgsxCv3PY15jUsc8kZyrEVDj1R6FHG+57KtHmj2f6dj19GBGYnEi+gOTVa6tVP7xf3bH+FuM15zBrl3DjEh/Or6+K70LjzG/OuWeFUndHo0sTheW3M/nr+Oh1pt5VXLLtHqxxWNreqRQWZtYXDE8sR3NYFx4gu5wQZD+dZcs7ytliTV0sMou7IrZhRpxaoXu+rGSNvkLU2iiuo8Ju7uFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACgcmiigAooooAKKKKACiiigAooooAD1ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKDyaKACiiigAooooAMGilVmRsqcdqSgegUUUUCCiilIxQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFOV2VWVSQG4I9abRQNNrYKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFLx6UlFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUqqWzjHAzzSUDsFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKfI+/bxjaoWmUDaSegUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooHXrijvQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFL0bg/jQAlFFFABRRRQAUUUUAFHeiigBSSTk0lFFAH/2Q==",
+up="/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCAQABAADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4JooooO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFBx2pKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoqSWGSEgSDGRkc5qOgcouLs9wooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSnGeOlJSjBIycD1oGuwlFKwAYgNuHY+tJQIKKKKACl4wOOfWkooAKKKKACiiigAooooAKKKKACiilALHA60AJRRRQAUUUUAFFFFABRRRQAUoBIJA6DJpKKACiiigBVUs2AMmkoooAKKKKACiiigAooooAKKKKACiiigAoopSpChiOD0oCwlKSNoAGD3PrSUUAFFFFABRRRQAUUUUAFFFFABRSjGeRmkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKAcUUAFFFFABRRRQAUUUUAFFFFABRRRQAdaKKKACiiigAooooAXB2luw4pKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACipIJ5beXzIW2tgjOAeDUdA9LBRRRQIKKKKACl3EqFJOB0FJRQAUUUUAFFFFABRRRQAUUUUAFFBooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopcnGPSkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooxQAUUUUAKqs7hVGSe1JRRQMKKOpooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUdqKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijvQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVJNF5LhfMV8gHK1HRQNNWtYKKKKBBRRRQAUUAZOBRQAUUUUAGKKMkZwevWigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo70UAFFFFABRRRQAUUUUAHeiiigAooooAKKKKACiiigAooooAKKKO2aACiipZWgaOMQxsrBfnJOdxoKUbpu5FRRRQSFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUZ4oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKVSA2WGR6UlABRRRQAUUUUAFFFFABRRRQAUUUdDigAooooAKKKKACiiigAooooAKKKUqQoJHB6UAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUpJIAPakoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7YoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKM8YooAKKKO3SgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADvRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABUhglW1W4K/u2baDnvUdFA1bqFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoozxiigAooooAKKKKACiiigAooooAKUAk4HWkoBIOQcGgEFFHeigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO9FABRRRQAUUUUAFFKQQAexpKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUYz8xIHsM0lFABRRRQAUUUUAFFFFACqQD8y5Hpmkoo4weeaBhRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAA0UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAKCQeCRSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRUolQWZh8ldxOfM7igqKTvd2IqKKKCQooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApdp2FuwIH+fypKKACiiigAooooAKKKKACiiigAooooAKKKUEg5BIPqKAEooooAKKKKACiiigBSxKgE8DpSUUUA3cKKKKACiiigAooooAKKKKACiiigAooooAKKKDjtQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSgEnA60AJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUU4owRWI4boaAsNooooAKKKKACiiigAooooAKKKKACiiigAooooAKO9FFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACiiigAooooAKB164oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACn5j8jG0+Znr2xTKKBp2CiiigQUUUDGeRmgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKUYB5GR6UlFABRRRQAUUUUAFFFFABRRRmgAooooAKKKKACiiigAooo70AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUdutFABRRRQAUUUUAFFFFABRRRQAUDGeRmiigAooooAKKKKACiiigAooooAKKKKACjHFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB26UUUUAFFFFABRRRQAUUUUAFFBJJ5ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAwcA+tFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUEknJNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUueMYpKACiiigAooooAKKKKACiiigAooooAKKKKACipbaJJ7pIpJhErHlyM4/CmSKEmZAwYAkBh3ouVyPl5ug2iiigkKKKKACiiigAooooAKcY3ESyEfK3ANNP1zRQNW6hRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooqSBoUl3TxGRMfdBxQOKu7XsR0UUUCCiiigAooooAKUEA8jI9KSigAooooAKKKKACiiigAooooAKKKOpoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilUgMCwyPShiC5KrtBPA64oH0EooooEFFFFABRRRQAUUUUAFFFFABRRRQAUDk9cUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSspVirDBFJQFrbhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFKQVOCMGgBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACpmljNkkIgUOrZMueSPSoaKLFRk43t1DtRRRQSFFFFABRRRQAUUUUAFFFOKMqK56NnFA0mxtFFFAgooooAKKKKACiiigAo7UUUAFFFFABRRRQAUUqqWbaoyaSgLdQooooAKKKKACiiigAooooAKKKMZz7UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR2oooAKKKUEZ5GR6UAJRRRQAUUUUAOdHjco6lWHUGm0rMzsWdixPcnNJQN2vpsFFFFAgooooAKKKKAFVirbl60lFFAX6BRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR1PNFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSqrOwVRkmgEr6ISiiigAooooAKKKKACiiigAooooAKKO1FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUEEHB60UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFOKMsauR8rZwfXFA7DaKKKBBSggHkZHpSUUAFFFFABRRRQAUUUUAAODmiiigAooooAKKKKAClAJOB1pKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA7daKKKACnSRyQytFKpV1OCp7U2lZmdizsWY9STkmgelhKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRQMZ5GaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBcjaRjnPWkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKfLJ5sxfaq57KMCgdlYZRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilLsUVSSQvQelJQDCiiggg4I5oAKKKKACiiigAooooAKKKKACiiigApSOByDSUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUvG3rz6UAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSqAWAZto9aSgAooooAKKKMcZoAKKKKACilJGBxz60lABRRRQAUpJZiWJJPc0lFABRRRQAUUUUAFFFFABRRRQAUUUUAFFBOTmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO1FABRRRQAUUd6KACilUgNlhkelJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRxiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBeMDjn1pKKKACiijvQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdDRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR1NFFABRRRQAUUDGeaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBSBtBB57jFJRRQAUUUUAFFFFABRRRQAUUUUAFBGDg0UUAFFFFABRRRQAUUUUAFFFFABRR0PFFABRRRQAUUUpbdjgDHoKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAo7UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR2oooAKKKO9ABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR1NABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFGCc+1FABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSkEKCRwelACUUU+NkViZI94x0zjn1oGld2GUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo4xR3oAXa2zdg7c4zSUpdigQsSo6DPApKBu3QKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFADpI3ikaORSrKcEHtTaCSTknJooG7X0CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFKSuOFwfrQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAU4IzIzgcL1NNooGrdQooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSj0xSUUAGTjGeBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdTQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRxgcUUAFFFFABRRRQAUUUUAFFFABJwKACiiigAooo6mgAooooAKKKKACiiigAooooAKKKKACiiigAooooAO9FFFABRRRQAUUUUAFFFKSMDjn1oASiiigAooooAKKKKACiiigAooooAKKKKACiiigABwc0E5OaKKACiiigAooo780AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFKqs7hVGSaASvohKKKKACiiigAooooAKKKKAFHJ5OPrSUUUAFFFFABRRRQAUUUUAFFFFAB1NFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAd+aKKKACiiigAooPXg5ooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApQpbOBnAzSUoJByCR9KBq3USiiigQvGMY59aSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACinRlFlVpE3qDyucZpZmjedmhj8uMn5UznH40FWXLe4yiiigkKKKKACgAkgCiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiijqaACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApSCACRwelJRQAUUUpI2gAYPc+tACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR70UAFFFFABRRRQAVJG0aq4dN25cA/3TnrUdFA07O4UUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKASDkGiigAooooAKKKKACjtRRQAUUUUAGeMUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAA68jNFFFABRRRQAUUUUAFFFFAB1NFFFABSkg4wMUlFABRRRQAUUUUAFFFFABRRRQAUUHr1zRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRmiigAooooAKKKKACiiigAoowcA+tFABRRRQAUUUUAFFFFABRRRQAUUEY60UAFFFFABRRRQAUUUUAFFFFABRRg4zRQAUUUUAFFKpUMCwyPSkoAKKKKACiiigAooooAKKKKACjvSqpZtqjJqS2eKO6R5o/MjB5X1oZUY3aT0IqKKKCQooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKkhglncrEm4gFjzjio6KBxtfUKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR3ooAKKKKACnF2MYQsSo5A9KbRQFwopSQQOOe5z1pKAYUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKTk5xikooAKcoQxsWfDDG1cdabQRg4NA0FFFFAgooooAKKKKACiiigAooooAKKKD9c0AFFFFABRRmigAooooAKKKKAAknqc0UUUAFFFFABRRRQAUUUUAFFFA4NABRRRk4xnigAooooAKKKKACilIIAPY0lABRRRQAUUUcdqAFBIBA70lFFABRRRQAUUd6KACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKOpooAKKKKACiijtQAUUUUAFFFABJwKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBSRtAAwe59aSiigAooooAKKBjPNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUEYoooAKKKKACiiigAooooAKKKKACjj1oooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACrNvaie1nnM6R+UF+VurZ9KrUUmVBpO8lcKKKKZIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABiiiigAooooAKKKKAFx8uaSiigApQCW2jrSUUAKylXKsMEHBpKKKADt1ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAGM8jNHaiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo780AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHagAooooAO1FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRUtvCJ5CplWMBSctUVBTi0kwooooJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA7UUUUAFPeJ440dsYcZGDSEqVUBcEdTnrTaCtFcKKKKCQooooAKKKKACiiigAooooAKKKKACiiigAooooAO1FFFABRRRQAUUUUAFHailIIAPY0AJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABR2oooAKKKKACiiigAoFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFOjkeGUSRsVYdCKBq19RtFBJJyetFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO1FABRRRQAUUUUAFFFFABRRRQAUuBtznnPTFJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR3oAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAACTgUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHfmgByO0cgdDgjpkZpCSWJPU0lFA7u1gooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFKSMDjn1pKACiiigAooooAKKKKACiiigA6nJooooAKKKKACiiigAooooAKKKKACiiigAooooAKDjtRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUrKyMVYEEdjQFuolFFFABRRRQAUUUUAKp2sDgHHY0MdzlsAZOcCkooHfSwUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAwcA+tFFFABg4B9aKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo7UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAABJwKUjHpSUUDCiiigQUUUUAFFFFABRSkjAwMUlABRRRQAUUUUAFFFFABSqzKcqxU+oOKSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKOtFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTndpH3OxY+pptFA79AoooAJOBQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApVUs21Rk0lFALzCiiigAoo70UAFFFHagAooooAKKKKACiiigAooooAACTgUdDRRQAUUUUAFTz2lzbQwyzRbUmXdGcg7hUFKXZlAZiQOgJ6UFLls77iUUUUEhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVPbS28Zk+0W/nZXC/NjB9agooauVCTi7oKKKKCQooooAKKKKACiiigAoopQCxwOtACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAowDyMj0pKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBcnbjtSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFS29zNaTia3fY4GM4B/nQONr67EVFKxLMWY5JOTSUCCiiigAooooAKKKKACjPBFFBJJyaAJHkjaGNFiCsudzA/eqOiigcnd3YUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilIwxHpSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAA4NFFKAWOB1oASiiigAooooAUAk4HWkoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoAycCiigB0hRpCUTYv93OabS8bSMc+tJQN66hRRRQIKKKKACiiigAooooAKO9FFABRRRQAvGBzzSUUUAFFFFAAOvXFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFHeigAooooAKKOMUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUd+aACiiigAooooAKKKKAFGMHOfakoooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiigdeuKACijBwD60UAFFFFABTkdkJKnGRim0UDTa1QUUUUCCiiigAoOASAc+9FFAAOvNB68UZooAKXB257UlFABRRRQAUUUUAFKNu05Jz2pKKBoKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHaiigAooooAKKKKAHlEECuJQXJwUwcj3z0plFFA27hRRRQIKKKKACiiigAooooAKKKKACiiigABxRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRQaACilBKnI60lABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAC8YHHPrSUUUAFFFFAD4mRJQzxh1HVScZplFFA76WCiiigQUAkHINFFABRRRQAUp27Rzz3pKU4zxQMSiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRSkjAAHPc+tJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSkjA459aSgAooooAKKKKACilIG0HcD7elJQAUUUUAFGSepoooAKKXI2kY59aSgAooooAUqVAJHXkUlFFA35BRRRQIKKKKACiiigAooooAKKKKAD60UUUAFFFFABRRRQAZ4xRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUdKO9ABRRRQAUUuflxgfWkoAKKKKACiiigAooooAKKKKACiiigAooo7dKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKBjPNFABRRRQAUUUUAFFFHfigAooooAKKKKACiiigAooooAKXB2luwOKSpba3kurpLeIAu5wMnFBUU5NJbkVFFFBIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFHagAooooAKKKKACiil4wME570AJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUU9mcxIG+6M7eKZQNoKKKKBB3ooooAKKKKACiiigAooooAKVhhyPekp+8eVt28+uaClbqNZSrYPWkpztvctjFNoE7X0CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUuBgnP4UlFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACiiigAooooAKKKfGjuTsGSBk/SgaTbshlFKMjkUhOTk0CCiiigAooooAKKKKACiiigAoqWe5muSpmYMVG0fKBx+FRUFStf3dgooooJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApVYo4ZSQQcgikooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo70AFFFFABRRRQAUUUuOD60AJTlKhwWG4dxnFNooGnbUfKyNKzRpsU9FznFMoooBu7uFFFFAgooooAKKKKACiiigAJJOT1oopWADEK24dj60AJRRRQAuRtIxz60lFFABRRRQAVJBby3M3lQrufGcZxUdKCVOQcGgcbX97YSiiigQUUUUAFFFFABRRRQAd6KKKACiijtQAUUUUAFFFFABRRRQAUdDxRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB2ooooAKKKKACiiigAooooAKMkUUUAGeMUUAEnAooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigApc8YzSUUAFFFFABRRQMZ5GaACiiigAooooAKKKKACiilwcA9jQAlFPMbiES4+QnGc96ZQNprcKKKKBBRRRQAUUUpBAB7GgBKKKsW1lc3iyG3j3CNdzcgYFJu25UISm+WKuyvRRRTJCiiigAooooAKKKKACiiigAoOO1FFABRRRQAdqKKKACiiigAooooAKDyc0UUAFFFFABSkDaCG5PUY6UlFABRRRQAUUdqKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopWADYBzSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRSkFWIIwRQAlFFFABRRRQAUUUUASQTGC4WUKGK9jTGO5y2AMnOBSUUFcz5eXoFFFFBIUUUUAFFFFABRRRQAUUUUAFFAJByKKACilUAtgsF9zSUAFFFFABSkYxhs5pKKACiiigAooooAKKKKACiiigApQzKCFYjIwcHrSUUAFFFFABRRR3oAKKKKACiiigAooooAKKKXK7ANvPrmgBKKKKAClYbWxSUUD6BRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo70UAFFFFABRRRQAUUUUAFFFGKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooo7UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFKxJYliSx6kmkooAKKKKACiiigAooooAKKKKACiiigAxmjvRRQAUUUUAFFFFABRS4GCc8+lJQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUASvbTx2sdw8ZEUpIR+xx1qKnGSRo1jLsUXopPA/Cm0DlboFFFFAgooooAKKKKACiiigAooooAKKUggA9jSUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUdTQAUUUUAFFFFACk5OcAfSkoooAKKKKACiiigAooooAKKKKACiiigAopWYu25sZ9hikoAKKKKADBwD60UUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUALjgnI+lJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAPYxGGMIhDjO9ieD6UyiigbdwooooEFFFFABRRSnBYkDA9KAEooooAKKKKACiiigAooo7UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHfmiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKAMnAoo7UAFFFFAB2ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiinrG7xvIqkqmCx9M8UDSb2GUUUUCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBTgsSBgelJRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACiiggg80AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRV2YaaNGhMLSG9L/vARwF/ziqVJO5dSHI7XT9AooopkBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSjHc4pKACiiigAooooAKKKKAClyQCATg9aSigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiilJBOQMD0oASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBQMnBIHuaSiigAooooAOh4ooooAKKKKACiiigAoo7UA0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRg4B9aXJIAJOB0FACUUUUAKMZ+YkD2GaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKOlFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRR3ooAKKKKACijNFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAcYooooAKKKKACiiigAooooAKKKO9ABRRRQAUUUUAKQVOD6ZpD7CiigApxd2jVCxKrnA9M02igdwooooEFFFFABRRRQAUEYoooAKKKKACiiigAooooAKKKKACiiigAooooAKfE4jlDlFcD+FuhplFA07O6CiiigQUUUUAFFFFABRRRQAUUUUAFORS8gUdTTaASDkdaBq19QooooEFFFFABRTmKGJAqEMM7jnrTaBtWCrFjcR2t9HPNbR3KKeYn6NVeihq44ycWpLdEkzB5nlWMRq7EhR0XnpUdFFAm7u4UUUUCCiiigAopWBVipGCKNpChscGgdmJRRRQIKKKKACiiigAooooAKKKKACiiigAooooAKKci73C7gue56U2gduoUUUUCCilLAoF2gY7+tJQNhRRRQIKKKKACiiigAooooAKKKKAFySACTgdqSiigAoo4ooAKKKKACiiigAycYooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADocUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUvGeM0lABRRRQAUUUUAFFFFABRRRQAd6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAHxRPNKI413MegzimUUUDCiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUpVgoYggHofWkpSzFQpYkDoM9KBqwlFFFAgooooAKKKKACiiigAooooAKKKKACiigAk4FABRRRQAUUdutFABUtu8Md0j3ERljB+ZAcZ/GoqKBxdncdIUaZ2jXYhJKrnOB6U2iigG7u4dqKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAB35oo6migAooooAKKKKACilIIAJ6HpSUAFFFFABRRRQAUUdqKACiiigAooooAKKKKACiiigB8UTzTLFGMsxwBRNE8E7wyDDqcEZzTKKCrx5bW1CiiigkOpooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopSRtAAwe59aAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopVUs2AMmkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKADvRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUpI2gAYPc+tACUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFBooAKKKKACiiigAop+1PI3eZ8+cbcdvrTKBtWCiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFSQRCacRmRUz/E3So6KBxaTTauB4OKKKKBBRRRQAdTRRRQAUUUUAFFFFABRRRQAUUdqKACiiigAooooAKKKKACiiigAopeMDjn1pKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo4x70UAFFFFABRRRQAqqWbAGTSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFBJJySSfU0UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUpIwOOfWkooAKKKKACiiigAooooAKKKUHAPHWgBKKKKACiiigAooooAKKKKADoaKKKACiiigAooooAKKKKAClGAeRkelJRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRS54xQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFACgEnA60lFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQA94pI0R3XAcZU560yiigbt0CiiigQUUUUAFFFFABRRRQAUUUUAFFFFACkEAEjg9KSjJxjNFABRRRQAUUUUAFFFFABTmZTGqhACM5bPWm0UDTsFFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFAJUnsKSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAO1FFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAAGTgUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUd+aACiiigAooooAKKKKACiiigAooooAKKKKACijtmigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAAJOBRSqzI2UYqfUHFJQMKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUqgE/M2PwoBaiUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRSglTlSQfUUlABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSqxVgynBHekooACcnJooooAKKKCc0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUfhQAUUAEnAooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACijqaKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooycYzRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHQ8UUUAFFSyQNFFHIzKRIMjByR9aioKlFxdmFFFFBIUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR0oAKKKKACiiigAooooAKKKKACiiigAooooAKKKO/NAB2oopSDgMeh70DEooooEFBGKKKACiiigA70UUUAFHaiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKO9FABRRRQAUUUUAFFFFABRRRQAUUUUABGKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKciM7hVGSe1AJX0Q2iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKDjPAxRRQAUUUUAFFFFABRRRQAUUUUAFFFFABTo2VXywyKbRQNOzuOJDMe2T+VNoooBu4UUUUCCiigYzzQAUUUUAFFFFABRRRQAUvG3OefSkooAKKKKAH84LMo+YYB9KZRRQNu4UUUUCCiiigAooooAXjGc/hSUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRR26UAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFHeiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigA70UUUAFFFFABRRRQAUUUUAFFFKMA8jI9KAEooooAKKKKACiiigApzOzhQxHyjA4xTaKB3DNFFFAgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopWILEqu0emc0lAMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACilOM8CkoAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoo70UAFFFFABRT4XEc6yMiuAclW6GiVxJO8ioEDMSFXovsKCrK176jKKKKCQooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAPWiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooAycCgAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKcY3EYkKnaTgGm0Daa3CiiigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRQTk5oAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooqSCUQ3CytGsgU52uMg0Dik2k3YjopXYNIzBQoJzgdBSUCYUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAPM0pgWEuxjU5C9gaZRRQNtvcKU4J4GKSigQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFBOetFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAdqKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFIIAPY0lFFABRRRQAUUUUAFFFFABRRRQAUUU4owjEhHyk4BoGk3sNooooEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUdqKKACiiigAooooAKKKKAHyRPEELgAMNw57UyiigbtfQKKKKBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAAxnmlGM8kgewoBG0grknoc9KSgYUUUUCCiiigAooooAKKKKACpJxCJ2EDFo+xIxUdFA76WP/9k=",
+}
+BR.skyNames={{"redmist","Red Mist (Anime)"},{"overcast","Overcast"},{"pink","Pink Sunrise"},{"chrome","Chrome Blue"},{"cuteblack","Cute Black"},{"emo","Emo"}}
 BR.skyBase="https://raw.githubusercontent.com/E5UW/FluxSky/main/"
 function BR.b64(d)
 local A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 local map={}
 for i=1,64 do map[A:byte(i)]=i - 1 end
 local out,n={},0
-local acc,Ez=0,0
+local acc,FB=0,0
 for i=1,#d do
 local v=map[d:byte(i)]
 if v then
 acc=acc*64+v
-Ez=Ez+6
-if Ez>=8 then
-Ez=Ez - 8
-local p=2 ^ Ez
-local Gx=math.floor(acc/p)
-acc=acc - Gx*p
+FB=FB+6
+if FB>=8 then
+FB=FB - 8
+local p=2 ^ FB
+local Gy=math.floor(acc/p)
+acc=acc - Gy*p
 n=n+1
-out[n]=string.char(Gx)
+out[n]=string.char(Gy)
 end
 end
 end
 local t={}
 for i=1,n,4000 do t[#t+1]=table.concat(out,"",i,math.min(i+3999,n)) end
 return table.concat(t)
+end
+function BR.skyThumb(key,img)
+pcall(function()
+if not (getcustomasset and writefile and isfile) then return end
+pcall(makefolder,"FluxSky")
+local DF="FluxSky/" .. key .. "_ft.jpg"
+local emb=_G.FluxSkyData and _G.FluxSkyData[key] and _G.FluxSkyData[key].ft
+if emb and not isfile(DF) then writefile(DF,BR.b64(emb)) end
+if not isfile(DF) then
+local B_=BR.skyBase
+pcall(function() if isfile("FluxSkyURL.txt") then B_=readfile("FluxSkyURL.txt"):gsub("%s","") end end)
+local F_=game:HttpGet(B_ .. key .. "_ft.jpg")
+if #F_<1000 then return end
+writefile(DF,F_)
+end
+img.Image=getcustomasset(DF)
+end)
 end
 function BR.skySet(key)
 local old=AF:FindFirstChild("FluxSky")
@@ -2303,21 +2330,21 @@ return true
 end
 if not (getcustomasset and writefile and readfile and isfile) then return false,"executor has no file functions" end
 pcall(makefolder,"FluxSky")
-local Bp=BR.skyBase
-pcall(function() if isfile("FluxSkyURL.txt") then Bp=readfile("FluxSkyURL.txt"):gsub("%s","") end end)
+local B_=BR.skyBase
+pcall(function() if isfile("FluxSkyURL.txt") then B_=readfile("FluxSkyURL.txt"):gsub("%s","") end end)
 local sk=Instance.new("Sky")
 sk.Name="FluxSky"
 sk.StarCount=0
 for _,f in ipairs({"Bk","Dn","Ft","Lf","Rt","Up"}) do
-local FY="FluxSky/" .. key .. "_" .. f:lower() .. ".jpg"
+local DF="FluxSky/" .. key .. "_" .. f:lower() .. ".jpg"
 local emb=_G.FluxSkyData and _G.FluxSkyData[key] and _G.FluxSkyData[key][f:lower()]
-if emb and not isfile(FY) then writefile(FY,BR.b64(emb)) end
-if not isfile(FY) then
-local ok,Gy=pcall(function() return game:HttpGet(Bp .. key .. "_" .. f:lower() .. ".jpg") end)
-if not ok or #Gy<1000 then sk:Destroy() return false,"missing file " .. key .. "_" .. f:lower() .. ".jpg" end
-writefile(FY,Gy)
+if emb and not isfile(DF) then writefile(DF,BR.b64(emb)) end
+if not isfile(DF) then
+local ok,F_=pcall(function() return game:HttpGet(B_ .. key .. "_" .. f:lower() .. ".jpg") end)
+if not ok or #F_<1000 then sk:Destroy() return false,"missing file " .. key .. "_" .. f:lower() .. ".jpg" end
+writefile(DF,F_)
 end
-sk["Skybox" .. f]=getcustomasset(FY)
+sk["Skybox" .. f]=getcustomasset(DF)
 end
 BR.skyHid=BR.skyHid or {}
 for _,c in ipairs(AF:GetChildren()) do
@@ -2326,42 +2353,55 @@ end
 sk.Parent=AF
 return true
 end
-function AR.sky(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,ClipsDescendants=true,Parent=V})
+function AM.sky(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,ClipsDescendants=true,Parent=T})
 E(r,8) O(r)
-K(r,"Custom Sky",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-local sub=K(r,SET.sky=="" and "Default sky" or SET.sky,{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local BG=false
-local AE=new("Frame",{BackgroundTransparency=1,Position=UF(10,62),Size=UD(1,-20,0,300),Visible=false,Parent=r})
+K(r,"Custom Sky",{Position=Uq(12,8),Size=UD(1,-120,0,20),TextSize=14})
+local sub=K(r,SET.sky=="" and "Default sky" or SET.sky,{Position=Uq(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local BB=false
+local AE=new("Frame",{BackgroundTransparency=1,Position=Uq(10,62),Size=UD(1,-20,0,340),Visible=false,Parent=r})
 new("UIListLayout",{Padding=UDim.new(0,4),Parent=AE})
 local all={{"","Default sky"}}
+local EN,CI={},false
 for _,s in ipairs(BR.skyNames) do all[#all+1]=s end
 for _,s in ipairs(all) do
-btn(AE,s[2],{Size=UD(1,-6,0,30),TextSize=12}).MouseButton1Click:Connect(function()
-I.Text="Loading sky..."
+local sb=btn(AE,s[2],{Size=UD(1,-6,0,44),TextSize=12})
+if s[1]~="" then
+local im=new("ImageLabel",{BackgroundColor3=C.bg,BorderSizePixel=0,ScaleType=Enum.ScaleType.Crop,Size=Uq(56,36),Position=Uq(4,4),Parent=sb})
+E(im,5)
+EN[#EN+1]={s[1],im}
+end
+sb.MouseButton1Click:Connect(function()
+J.Text="Loading sky..."
 task.spawn(function()
 local ok,err=BR.skySet(s[1])
 if ok then
 SET.sky=s[1]
 sub.Text=s[2]
 U()
-I.Text="Sky applied"
+J.Text="Sky applied"
 else
-I.Text="Sky failed: " .. tostring(err)
+J.Text="Sky failed: " .. tostring(err)
 end
 end)
 end)
 end
-btn(r,"Choose",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
-BG=not BG
-AE.Visible=BG
-r.Size=UD(1,0,0,BG and (70+#all*34) or 56)
+btn(r,"Choose",{Size=Uq(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function()
+BB=not BB
+AE.Visible=BB
+r.Size=UD(1,0,0,BB and (70+#all*48) or 56)
+if BB and not CI then
+CI=true
+task.spawn(function()
+for _,t in ipairs(EN) do BR.skyThumb(t[1],t[2]) end
+end)
+end
 end)
 end
 BR.guiSlots={{"lock","Lock",{"shiftlock","mouselock"}},{"mute","Mute",{"mute","microphone"}},{"emote","Emotes",{"emote"}},{"jump","Jump",{"jumpbutton","jump"}}}
 BR.guiObj,BR.guiBase,BR.guiK={},{},"lock"
 function BR.guiLoad()
-local ok,t=pcall(function() return T:JSONDecode(SET.guiJ) end)
+local ok,t=pcall(function() return u:JSONDecode(SET.guiJ) end)
 BR.guiCfg={}
 if ok and type(t)=="table" then
 for k,v in pairs(t) do
@@ -2382,8 +2422,8 @@ local r={H:FindFirstChild("PlayerGui")}
 pcall(function() r[2]=game:GetService("CoreGui") end)
 return r
 end
-function BR.guiFind(k,HN)
-for _,p in ipairs(HN) do
+function BR.guiFind(k,HL)
+for _,p in ipairs(HL) do
 for _,AC in ipairs(BR.guiRoots()) do
 for _,o in ipairs(AC:GetDescendants()) do
 if o:IsA("GuiObject") and not o:IsDescendantOf(gui) and o.Name:lower():find(p,1,true) then return o end
@@ -2394,7 +2434,7 @@ end
 function BR.guiMark(o)
 if BR.guiSel then BR.guiSel:Destroy() BR.guiSel=nil end
 if not o then return end
-BR.guiSel=new("UIStroke",{Color=Bn,Thickness=3,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=o})
+BR.guiSel=new("UIStroke",{Color=Bo,Thickness=3,ApplyStrokeMode=Enum.ApplyStrokeMode.Border,Parent=o})
 local t=os.clock()
 BR.guiMarkT=t
 task.delay(5,function()
@@ -2421,21 +2461,21 @@ end
 if CS then
 BR.guiObj[k],BR.guiBase[k]=CS,nil
 BR.guiMark(CS)
-I.Text="Picked: " .. CS.Name
+J.Text="Picked: " .. CS.Name
 else
-I.Text="Nothing found there, press Pick and tap the button again"
+J.Text="Nothing found there, press Pick and tap the button again"
 end
 end)
 end)
-local FZ=0
+local Fa=0
 AB.RenderStepped:Connect(function(dt)
-FZ=FZ+dt
+Fa=Fa+dt
 for _,s in ipairs(BR.guiSlots) do
 local k=s[1]
 local c=BR.guiCfg[k]
 if c and (c.x~=0 or c.y~=0 or c.s~=1 or BR.guiBase[k]) then
 local o=BR.guiObj[k]
-if (not o or not o.Parent) and FZ>2 then
+if (not o or not o.Parent) and Fa>2 then
 BR.guiObj[k],BR.guiBase[k]=BR.guiFind(k,s[3]),nil
 o=BR.guiObj[k]
 end
@@ -2452,23 +2492,23 @@ if c.x==0 and c.y==0 and c.s==1 then BR.guiBase[k]=nil end
 end
 end
 end
-if FZ>2 then FZ=0 end
+if Fa>2 then Fa=0 end
 end)
-function AR.gui(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,296),LayoutOrder=N,Parent=V})
+function AM.gui(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,296),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"Custom GUI",{Position=UF(12,8),Size=UD(.5,0,0,20),TextSize=14})
-local HO=K(r,"",{Position=UD(.4,0,0,8),Size=UD(.6,-12,0,20),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
+K(r,"Custom GUI",{Position=Uq(12,8),Size=UD(.5,0,0,20),TextSize=14})
+local HM=K(r,"",{Position=UD(.4,0,0,8),Size=UD(.6,-12,0,20),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
 local HA={}
 local function cur() return BR.guiGet(BR.guiK) end
 local function upd()
 local c=cur()
-HO.Text=string.format("%s   X %d   Y %d   %d%%",BR.guiK:upper(),c.x,c.y,math.floor(c.s*100+.5))
+HM.Text=string.format("%s   X %d   Y %d   %d%%",BR.guiK:upper(),c.x,c.y,math.floor(c.s*100+.5))
 for key,b in pairs(HA) do
-b.BackgroundColor3=key==BR.guiK and Bn or C.bg
+b.BackgroundColor3=key==BR.guiK and Bo or C.bg
 end
 end
-local function F_()
+local function Fb()
 if not BR.guiObj[BR.guiK] then
 for _,s in ipairs(BR.guiSlots) do
 if s[1]==BR.guiK then BR.guiObj[BR.guiK]=BR.guiFind(s[1],s[3]) end
@@ -2482,16 +2522,16 @@ local b=btn(r,s[2],{Size=UD(.25,-6,0,30),Position=UD((n - 1)*.25,3,0,36),TextSiz
 HA[s[1]]=b
 b.MouseButton1Click:Connect(function()
 BR.guiK=s[1]
-F_()
-I.Text=BR.guiObj[s[1]] and ("Selected: " .. BR.guiObj[s[1]].Name) or "Not found, press Pick and tap the button"
+Fb()
+J.Text=BR.guiObj[s[1]] and ("Selected: " .. BR.guiObj[s[1]].Name) or "Not found, press Pick and tap the button"
 end)
 end
-local Fa=btn(r,"Pick: tap here, then tap the button in the game",{Size=UD(1,-24,0,32),Position=UF(12,74),TextSize=12,bg=Bn})
-Fa.MouseButton1Click:Connect(function()
+local Fc=btn(r,"Pick: tap here, then tap the button in the game",{Size=UD(1,-24,0,32),Position=Uq(12,74),TextSize=12,bg=Bo})
+Fc.MouseButton1Click:Connect(function()
 BR.guiWait=BR.guiK
-I.Text="Now tap the " .. BR.guiK .. " button on the screen"
+J.Text="Now tap the " .. BR.guiK .. " button on the screen"
 end)
-local function FA(b,fn)
+local function FC(b,fn)
 b.InputBegan:Connect(function(i)
 if i.UserInputType~=Enum.UserInputType.Touch and i.UserInputType~=Enum.UserInputType.MouseButton1 then return end
 local tok={}
@@ -2507,58 +2547,58 @@ if i.UserInputType==Enum.UserInputType.Touch or i.UserInputType==Enum.UserInputT
 end)
 end
 BR.guiStep=BR.guiStep or 4
-local function Bj(dx,dy)
+local function Bk(dx,dy)
 return function()
 local c,st=cur(),BR.guiStep
 c.x=math.clamp(c.x+dx*st,-900,900)
 c.y=math.clamp(c.y+dy*st,-900,900)
-F_()
+Fb()
 end
 end
-local function CF(f)
+local function CE(f)
 return function()
 local c=cur()
 c.s=math.clamp(math.floor((c.s+f)*100+.5)/100,0.3,3)
-F_()
+Fb()
 end
 end
-local pad=new("Frame",{BackgroundColor3=C.bg,Position=UF(12,114),Size=UF(150,124),Parent=r})
+local pad=new("Frame",{BackgroundColor3=C.bg,Position=Uq(12,114),Size=Uq(150,124),Parent=r})
 E(pad,8)
-FA(btn(pad,"^",{Size=UF(42,36),Position=UF(54,6),TextSize=16}),Bj(0,-1))
-FA(btn(pad,"<",{Size=UF(42,36),Position=UF(8,44),TextSize=16}),Bj(-1,0))
-FA(btn(pad,">",{Size=UF(42,36),Position=UF(100,44),TextSize=16}),Bj(1,0))
-FA(btn(pad,"v",{Size=UF(42,36),Position=UF(54,82),TextSize=14}),Bj(0,1))
-local sp=new("Frame",{BackgroundColor3=C.bg,Position=UF(172,114),Size=UD(1,-184,0,124),Parent=r})
+FC(btn(pad,"^",{Size=Uq(42,36),Position=Uq(54,6),TextSize=16}),Bk(0,-1))
+FC(btn(pad,"<",{Size=Uq(42,36),Position=Uq(8,44),TextSize=16}),Bk(-1,0))
+FC(btn(pad,">",{Size=Uq(42,36),Position=Uq(100,44),TextSize=16}),Bk(1,0))
+FC(btn(pad,"v",{Size=Uq(42,36),Position=Uq(54,82),TextSize=14}),Bk(0,1))
+local sp=new("Frame",{BackgroundColor3=C.bg,Position=Uq(172,114),Size=UD(1,-184,0,124),Parent=r})
 E(sp,8)
-K(sp,"Size",{Position=UF(10,6),Size=UD(1,-20,0,18),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
-FA(btn(sp,"-",{Size=UD(.5,-9,0,40),Position=UF(6,26),TextSize=20}),CF(-0.03))
-FA(btn(sp,"+",{Size=UD(.5,-9,0,40),Position=UD(.5,3,0,26),TextSize=20,bg=Bn}),CF(0.03))
-local Fb
-Fb=btn(sp,"Speed: Normal",{Size=UD(1,-12,0,30),Position=UF(6,82),TextSize=11})
-Fb.MouseButton1Click:Connect(function()
+K(sp,"Size",{Position=Uq(10,6),Size=UD(1,-20,0,18),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
+FC(btn(sp,"-",{Size=UD(.5,-9,0,40),Position=Uq(6,26),TextSize=20}),CE(-0.03))
+FC(btn(sp,"+",{Size=UD(.5,-9,0,40),Position=UD(.5,3,0,26),TextSize=20,bg=Bo}),CE(0.03))
+local Fd
+Fd=btn(sp,"Speed: Normal",{Size=UD(1,-12,0,30),Position=Uq(6,82),TextSize=11})
+Fd.MouseButton1Click:Connect(function()
 BR.guiStep=BR.guiStep==4 and 10 or (BR.guiStep==10 and 1 or 4)
-Fb.Text="Speed: " .. (BR.guiStep==1 and "Slow" or (BR.guiStep==4 and "Normal" or "Fast"))
+Fd.Text="Speed: " .. (BR.guiStep==1 and "Slow" or (BR.guiStep==4 and "Normal" or "Fast"))
 end)
-local function act(Bi,x,col,fn)
-btn(r,Bi,{Size=UD(.333,-6,0,34),Position=UD(x,3,0,250),TextSize=12,bg=col}).MouseButton1Click:Connect(function()
+local function act(Bj,x,col,fn)
+btn(r,Bj,{Size=UD(.333,-6,0,34),Position=UD(x,3,0,250),TextSize=12,bg=col}).MouseButton1Click:Connect(function()
 fn()
 BR.guiMark(nil)
 upd()
 end)
 end
-act("Save",0,Uq(40,150,80),function()
-pcall(function() SET.guiJ=T:JSONEncode(BR.guiCfg) end)
+act("Save",0,Ux(40,150,80),function()
+pcall(function() SET.guiJ=u:JSONEncode(BR.guiCfg) end)
 U()
-I.Text="GUI positions saved"
+J.Text="GUI positions saved"
 end)
-act("Load saved",.333,Uq(40,110,170),function()
+act("Load saved",.333,Ux(40,110,170),function()
 BR.guiLoad()
-I.Text="Saved positions loaded"
+J.Text="Saved positions loaded"
 end)
-act("Reset",.666,Uq(200,110,30),function()
+act("Reset",.666,Ux(200,110,30),function()
 local c=cur()
 c.x,c.y,c.s=0,0,1
-I.Text=BR.guiK .. " reset to default"
+J.Text=BR.guiK .. " reset to default"
 end)
 upd()
 end
@@ -2568,7 +2608,7 @@ if BR.snowPart then BR.snowPart:Destroy() BR.snowPart=nil end
 if BR.snowConn then BR.snowConn:Disconnect() BR.snowConn=nil end
 if not on then return end
 local p=new("Part",{Name="FluxSnow",Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,Transparency=1,Size=Vector3.new(70,1,70),Parent=workspace})
-new("ParticleEmitter",{Rate=140,Lifetime=NumberRange.new(6,8),Speed=NumberRange.new(6,10),EmissionDirection=Enum.NormalId.Bottom,SpreadAngle=Vector2.new(15,15),Size=NumberSequence.new(0.3),LightEmission=0.4,Color=ColorSequence.new(Color3.new(1,1,1)),Parent=p})
+BR.snowEm=new("ParticleEmitter",{Rate=28*SET.snowAmt,Lifetime=NumberRange.new(6,8),Speed=NumberRange.new(6,10),EmissionDirection=Enum.NormalId.Bottom,SpreadAngle=Vector2.new(15,15),Size=NumberSequence.new(0.3),LightEmission=0.4,Color=ColorSequence.new(Color3.new(1,1,1)),Parent=p})
 BR.snowPart=p
 BR.snowConn=AB.RenderStepped:Connect(function()
 local cam=workspace.CurrentCamera
@@ -2576,15 +2616,33 @@ if cam then p.CFrame=CFrame.new(cam.CFrame.Position+Vector3.new(0,30,0)) end
 end)
 BR.log("Snow on")
 end
+function AM.snowAmt(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=M,Parent=T})
+E(r,8) O(r)
+BX(r,8,"Snow strength",1,10,function() return SET.snowAmt end,function(v)
+SET.snowAmt=math.floor(v+0.5)
+if BR.snowEm and BR.snowEm.Parent then BR.snowEm.Rate=28*SET.snowAmt end
+U()
+end,function(v) return tostring(math.floor(v+0.5)) end)
+end
+function AM.sakuraAmt(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=M,Parent=T})
+E(r,8) O(r)
+BX(r,8,"Sakura strength",1,10,function() return SET.sakuraAmt end,function(v)
+SET.sakuraAmt=math.floor(v+0.5)
+if BR.sakEm and BR.sakEm.Parent then BR.sakEm.Rate=8*SET.sakuraAmt end
+U()
+end,function(v) return tostring(math.floor(v+0.5)) end)
+end
 function BR.sakura(on)
 if BR.sakPart then BR.sakPart:Destroy() BR.sakPart=nil end
 if BR.sakConn then BR.sakConn:Disconnect() BR.sakConn=nil end
 if not on then return end
 local p=new("Part",{Name="FluxSakura",Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,Transparency=1,Size=Vector3.new(70,1,70),Parent=workspace})
-new("ParticleEmitter",{Rate=22,Lifetime=NumberRange.new(9,12),Speed=NumberRange.new(2.5,4),EmissionDirection=Enum.NormalId.Bottom,SpreadAngle=Vector2.new(25,25),
+BR.sakEm=new("ParticleEmitter",{Rate=8*SET.sakuraAmt,Lifetime=NumberRange.new(9,12),Speed=NumberRange.new(2.5,4),EmissionDirection=Enum.NormalId.Bottom,SpreadAngle=Vector2.new(25,25),
 Acceleration=Vector3.new(1.2,-0.3,0.8),Rotation=NumberRange.new(0,360),RotSpeed=NumberRange.new(-70,70),Squash=NumberSequence.new(-0.45),LightEmission=0.15,
 Size=NumberSequence.new(0.42),Transparency=NumberSequence.new({NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(0.08,0.1),NumberSequenceKeypoint.new(0.85,0.2),NumberSequenceKeypoint.new(1,1)}),
-Color=ColorSequence.new({ColorSequenceKeypoint.new(0,Uq(255,214,230)),ColorSequenceKeypoint.new(0.6,Uq(255,170,205)),ColorSequenceKeypoint.new(1,Uq(255,200,220))}),Parent=p})
+Color=ColorSequence.new({ColorSequenceKeypoint.new(0,Ux(255,214,230)),ColorSequenceKeypoint.new(0.6,Ux(255,170,205)),ColorSequenceKeypoint.new(1,Ux(255,200,220))}),Parent=p})
 BR.sakPart=p
 BR.sakConn=AB.RenderStepped:Connect(function()
 local cam=workspace.CurrentCamera
@@ -2599,79 +2657,79 @@ local hum=ch and ch:FindFirstChildOfClass("Humanoid")
 if not (hrp and hum) then return end
 local tr=hrp:FindFirstChild("FluxTrail")
 if SET.trail and not tr then
-new("ParticleEmitter",{Name="FluxTrail",Rate=18,Lifetime=NumberRange.new(0.8,1.3),Speed=NumberRange.new(0.5,2),SpreadAngle=Vector2.new(180,180),Size=NumberSequence.new(0.35,0),LightEmission=1,Color=ColorSequence.new(C.accent or Uq(255,120,220)),Parent=hrp})
+new("ParticleEmitter",{Name="FluxTrail",Rate=18,Lifetime=NumberRange.new(0.8,1.3),Speed=NumberRange.new(0.5,2),SpreadAngle=Vector2.new(180,180),Size=NumberSequence.new(0.35,0),LightEmission=1,Color=ColorSequence.new(C.accent or Ux(255,120,220)),Parent=hrp})
 elseif tr and not SET.trail then
 tr:Destroy()
 end
 if hum.Health<=0 then return end
 if not BR.lobby then BR.lobby=hrp.CFrame end
-local Gb=hrp.AssemblyLinearVelocity.Magnitude
-local HB=Gb>200 or (BR.safe and hrp.Position.Y<BR.safe.Position.Y - 120)
+local Gc=hrp.AssemblyLinearVelocity.Magnitude
+local HB=Gc>200 or (BR.safe and hrp.Position.Y<BR.safe.Position.Y - 120)
 if HB then
 if SET.flingBack and BR.safe and os.clock() - (BR.lastBack or 0)>1 then
 BR.lastBack=os.clock()
 hrp.AssemblyLinearVelocity=Vector3.zero
 hrp.AssemblyAngularVelocity=Vector3.zero
 hrp.CFrame=BR.safe
-BR.log("Flung (speed " .. math.floor(Gb) .. "): sent back to your last safe spot")
-I.Text="Fling Recovery: back on your safe spot"
+BR.log("Flung (speed " .. math.floor(Gc) .. "): sent back to your last safe spot")
+J.Text="Fling Recovery: back on your safe spot"
 end
-elseif Gb<60 and hum.FloorMaterial~=Enum.Material.Air then
+elseif Gc<60 and hum.FloorMaterial~=Enum.Material.Air then
 BR.safe=hrp.CFrame+Vector3.new(0,2,0)
 end
 end)
-function AR.recover(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,Parent=V})
+function AM.recover(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"Teleport back",{Position=UF(12,8),Size=UD(1,-24,0,20),TextSize=14})
-K(r,"Your last safe spot, or where you started",{Position=UF(12,29),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
-local function go(cf,AN)
+K(r,"Teleport back",{Position=Uq(12,8),Size=UD(1,-24,0,20),TextSize=14})
+K(r,"Your last safe spot, or where you started",{Position=Uq(12,29),Size=UD(1,-24,0,18),Color=C.dim,TextSize=11})
+local function go(cf,Aa)
 local hrp=H.Character and H.Character:FindFirstChild("HumanoidRootPart")
 if hrp and cf then
 hrp.AssemblyLinearVelocity=Vector3.zero
 hrp.CFrame=cf
-I.Text="Teleported: " .. AN
-BR.log("Teleport: " .. AN)
+J.Text="Teleported: " .. Aa
+BR.log("Teleport: " .. Aa)
 else
-I.Text="No spot saved yet"
+J.Text="No spot saved yet"
 end
 end
-btn(r,"Lobby",{Size=UF(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function() go(BR.lobby,"start spot") end)
-btn(r,"Safe",{Size=UF(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function() go(BR.safe,"safe spot") end)
+btn(r,"Lobby",{Size=Uq(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function() go(BR.lobby,"start spot") end)
+btn(r,"Safe",{Size=Uq(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function() go(BR.safe,"safe spot") end)
 end
 BR.PF="FluxProfiles.json"
 BR.profiles={}
 pcall(function()
 if isfile and readfile and isfile(BR.PF) then
-local t=T:JSONDecode(readfile(BR.PF))
+local t=u:JSONDecode(readfile(BR.PF))
 if type(t)=="table" then BR.profiles=t end
 end
 end)
 function BR.pfWrite()
-pcall(function() if writefile then writefile(BR.PF,T:JSONEncode(BR.profiles)) end end)
+pcall(function() if writefile then writefile(BR.PF,u:JSONEncode(BR.profiles)) end end)
 end
 function BR.pfSnap()
 local s={}
 for k,v in pairs(SET) do
 if not Cf[k] then s[k]=v end
 end
-return {looks=enc(Q),set=s,shader=enc(M),fov=Ar,t=os.time()}
+return {looks=enc(Q),set=s,shader=enc(N),fov=Aq,t=os.time()}
 end
 function BR.applySet()
 for k,t in pairs(W.toggles) do pcall(t.set,SET[k]) end
 pcall(BR.applyTheme,SET.theme)
 task.spawn(function() pcall(BR.skySet,SET.sky) end)
-pcall(AM) pcall(Ag) pcall(BT) pcall(BF)
+pcall(AN) pcall(Ag) pcall(BS) pcall(BF)
 pcall(BR.snow,SET.snow)
 pcall(BR.sakura,SET.sakura)
 pcall(BR.xmasFx,SET.xmas)
 if SET.font~="" then pcall(BR.setFont,SET.font) end
 if BR.reload then pcall(BR.reload) end
 end
-function BR.pfLoad(AN)
-local p=BR.profiles[AN]
+function BR.pfLoad(Aa)
+local p=BR.profiles[Aa]
 if type(p)~="table" then return false end
-pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",T:JSONEncode(enc(Q))) end end)
+pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",u:JSONEncode(enc(Q))) end end)
 for k in pairs(Q) do Q[k]=nil end
 for k,v in pairs(dec(p.looks or {})) do Q[k]=v end
 for k in pairs(MM.ids) do MM.ids[k]=nil end
@@ -2684,46 +2742,46 @@ if SET[k]~=nil and type(v)==type(SET[k]) and not Cf[k] then SET[k]=v end
 end
 end
 if type(p.shader)=="table" then
-for k in pairs(M) do M[k]=nil end
-for k,v in pairs(dec(p.shader)) do M[k]=v end
+for k in pairs(N) do N[k]=nil end
+for k,v in pairs(dec(p.shader)) do N[k]=v end
 end
-if tonumber(p.fov) then Ar=tonumber(p.fov) end
+if tonumber(p.fov) then Aq=tonumber(p.fov) end
 U()
 BR.applySet()
 return true
 end
-function AR.profiles(N)
-local box=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=N,Parent=V})
+function AM.profiles(M)
+local box=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=M,Parent=T})
 E(box,8) O(box)
 new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=box})
 new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=box})
 K(box,"Saved profiles",{Size=UD(1,0,0,18),TextSize=14,LayoutOrder=1})
 K(box,"Saves ALL looks + settings + shader + sky. Load = switch everything.",{Size=UD(1,0,0,16),Color=C.dim,TextSize=11,LayoutOrder=2})
 local top=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=3,Parent=box})
-local CJ=new("TextBox",{Text="",PlaceholderText="Profile name",ClearTextOnFocus=false,Font=DH,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-84,1,0),Parent=top})
+local CJ=new("TextBox",{Text="",PlaceholderText="Profile name",ClearTextOnFocus=false,Font=DR,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-84,1,0),Parent=top})
 E(CJ,5) O(CJ)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=CJ})
-local Dx=btn(top,"Save",{Size=UF(76,32),Position=UD(1,-76,0,0)})
-local Fc=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=4,Parent=box})
-new("UIListLayout",{Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Fc})
-local Aq
-function Aq()
-for _,c in ipairs(Fc:GetChildren()) do
+local Dz=btn(top,"Save",{Size=Uq(76,32),Position=UD(1,-76,0,0)})
+local Fe=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=4,Parent=box})
+new("UIListLayout",{Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Fe})
+local Cj
+function Cj()
+for _,c in ipairs(Fe:GetChildren()) do
 if c:IsA("Frame") then c:Destroy() end
 end
-local Ef={}
-for n in pairs(BR.profiles) do Ef[#Ef+1]=n end
-table.sort(Ef)
-for i,n in ipairs(Ef) do
-local row=new("Frame",{BackgroundColor3=C.bg,Size=UD(1,0,0,32),LayoutOrder=i,Parent=Fc})
+local Ei={}
+for n in pairs(BR.profiles) do Ei[#Ei+1]=n end
+table.sort(Ei)
+for i,n in ipairs(Ei) do
+local row=new("Frame",{BackgroundColor3=C.bg,Size=UD(1,0,0,32),LayoutOrder=i,Parent=Fe})
 E(row,6)
-K(row,n,{Position=UF(8,0),Size=UD(1,-150,1,0),TextSize=12})
-local lb=btn(row,"Load",{Size=UF(56,26),Position=UD(1,-130,.5,-13)})
-local db=btn(row,"Delete",{Size=UF(64,26),Position=UD(1,-68,.5,-13)})
+K(row,n,{Position=Uq(8,0),Size=UD(1,-150,1,0),TextSize=12})
+local lb=btn(row,"Load",{Size=Uq(56,26),Position=UD(1,-130,.5,-13)})
+local db=btn(row,"Delete",{Size=Uq(64,26),Position=UD(1,-68,.5,-13)})
 lb.MouseButton1Click:Connect(function()
 local ok=BR.pfLoad(n)
-I.Text=ok and ("Profile loaded: " .. n) or "Could not load the profile"
-BR.log(I.Text)
+J.Text=ok and ("Profile loaded: " .. n) or "Could not load the profile"
+BR.log(J.Text)
 end)
 local arm=0
 db.MouseButton1Click:Connect(function()
@@ -2736,34 +2794,34 @@ end
 BR.profiles[n]=nil
 BR.pfWrite()
 BR.log("Profile deleted: " .. n)
-Aq()
+Cj()
 end)
 end
 end
-local D_=0
-Dx.MouseButton1Click:Connect(function()
+local Db=0
+Dz.MouseButton1Click:Connect(function()
 local n=CJ.Text:gsub("^%s+",""):gsub("%s+$","")
 if n=="" then
 local i=1
 while BR.profiles["Profile " .. i] do i=i+1 end
 n="Profile " .. i
 end
-if BR.profiles[n] and os.clock() - D_>3 then
-D_=os.clock()
-Dx.Text="Overwrite?"
-task.delay(3,function() if Dx.Parent then Dx.Text="Save" end end)
+if BR.profiles[n] and os.clock() - Db>3 then
+Db=os.clock()
+Dz.Text="Overwrite?"
+task.delay(3,function() if Dz.Parent then Dz.Text="Save" end end)
 return
 end
-D_=0
-Dx.Text="Save"
+Db=0
+Dz.Text="Save"
 BR.profiles[n]=BR.pfSnap()
 BR.pfWrite()
 CJ.Text=""
-I.Text="Profile saved: " .. n
-BR.log(I.Text)
-Aq()
+J.Text="Profile saved: " .. n
+BR.log(J.Text)
+Cj()
 end)
-Aq()
+Cj()
 end
 function BR.restoreOrig(d)
 pcall(function()
@@ -2782,23 +2840,23 @@ end
 end)
 end
 function BR.restoreAll(all,sc,AC)   -- all=every touched part,else only that scope+root's parts
-for p,c in pairs(AZ) do
+for p,c in pairs(AY) do
 if p.Parent and not p:FindFirstChildOfClass("SurfaceAppearance") then c.Parent=p end
-AZ[p]=nil
+AY[p]=nil
 end
-local function Fd(Cd)
+local function Ff(Cd)
 for _,d in ipairs(Cd:GetDescendants()) do
 if all or (sc and d:GetAttribute("FluxScope")==sc) or (AC and d:IsDescendantOf(AC)) then BR.restoreOrig(d) end
 end
 end
-pcall(Fd,workspace)
-if H.Character then pcall(Fd,H.Character) end
+pcall(Ff,workspace)
+if H.Character then pcall(Ff,H.Character) end
 local bp=H:FindFirstChildOfClass("Backpack")
-if bp then pcall(Fd,bp) end
+if bp then pcall(Ff,bp) end
 end
 function BR.killAll()
 BR.off=true
-for _,e in ipairs(CD) do
+for _,e in ipairs(CC) do
 if e.inst and e.inst.Parent then
 local ok,d=pcall(AO,e.inst)
 pcall(AJ,e.inst,ok and d or AO(nil))
@@ -2811,7 +2869,7 @@ for _,k in ipairs({"headless","shader","fpsBoost","noRetarget","antiFling","broo
 HC[k]=SET[k]
 SET[k]=false
 end
-pcall(AM) pcall(Ag) pcall(BT) pcall(BF)
+pcall(AN) pcall(Ag) pcall(BS) pcall(BF)
 local sky=SET.sky
 pcall(BR.skySet,"")
 SET.sky=sky
@@ -2821,35 +2879,35 @@ local tr=hrp and hrp:FindFirstChild("FluxTrail")
 if tr then tr:Destroy() end
 end)
 for k,v in pairs(HC) do SET[k]=v end
-for _,c in ipairs(FC) do pcall(function() c:Disconnect() end) end
+for _,c in ipairs(FE) do pcall(function() c:Disconnect() end) end
 pcall(function() gui:Destroy() end)
 BR.log("Script turned off")
 end
 function BR.resetAllSet()
 pcall(function()
-if readfile and isfile and isfile(BJ) then writefile("FluxscopeSettings.backup.json",readfile(BJ)) end
+if readfile and isfile and isfile(BI) then writefile("FluxscopeSettings.backup.json",readfile(BI)) end
 end)
 BR.xmasFx(false)
-for k,v in pairs(Gk) do SET[k]=v end
+for k,v in pairs(Gl) do SET[k]=v end
 U()
 BR.applySet()
-I.Text="All settings reset (backup: FluxscopeSettings.backup.json). Saved looks and profiles are untouched."
-BR.log(I.Text)
+J.Text="All settings reset (backup: FluxscopeSettings.backup.json). Saved looks and profiles are untouched."
+BR.log(J.Text)
 end
-function AR.danger(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,Parent=V})
+function AM.danger(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-local function two(b,Bi,fn)
+local function two(b,Bj,fn)
 local arm=0
 b.MouseButton1Click:Connect(function()
 if os.clock() - arm>3 then
 arm=os.clock()
 b.Text="Press again"
-task.delay(3,function() if b.Parent then b.Text=Bi end end)
+task.delay(3,function() if b.Parent then b.Text=Bj end end)
 return
 end
 arm=0
-b.Text=Bi
+b.Text=Bj
 fn()
 end)
 end
@@ -2858,10 +2916,10 @@ local b2=btn(r,"Turn script OFF",{Size=UD(.5,-14,0,36),Position=UD(.5,4,.5,-18),
 two(b1,"Reset all settings",BR.resetAllSet)
 two(b2,"Turn script OFF",BR.killAll)
 end
-function AR.search(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,40),LayoutOrder=N,Parent=V})
+function AM.search(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,40),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-local tb=new("TextBox",{Text="",PlaceholderText="Search settings...",ClearTextOnFocus=false,Font=DH,TextSize=13,TextColor3=C.text,PlaceholderColor3=C.dim,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-24,1,0),Position=UF(12,0),Parent=r})
+local tb=new("TextBox",{Text="",PlaceholderText="Search settings...",ClearTextOnFocus=false,Font=DR,TextSize=13,TextColor3=C.text,PlaceholderColor3=C.dim,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-24,1,0),Position=Uq(12,0),Parent=r})
 local was={}
 local function HD(o)
 local out={}
@@ -2873,7 +2931,7 @@ return table.concat(out," ")
 end
 tb:GetPropertyChangedSignal("Text"):Connect(function()
 local q=tb.Text:lower():gsub("^%s+",""):gsub("%s+$","")
-for _,c in ipairs(V:GetChildren()) do
+for _,c in ipairs(T:GetChildren()) do
 if c~=r and c:IsA("GuiObject") then
 if q=="" then
 if was[c]~=nil then c.Visible=was[c] was[c]=nil end
@@ -2893,10 +2951,10 @@ o.body.colorSet,o.body.color,o.body.tex,o.body.mat=true,Color3.fromHSV(h,0.85,1)
 o.core.colorSet,o.core.color,o.core.tex,o.core.mat=true,Color3.fromHSV((h+0.5)%1,0.85,1),"","Default"
 return o
 end
-function AR.rainbowSpeed(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=N,Parent=V})
+function AM.rainbowSpeed(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,46),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-Bt(r,8,"Rainbow speed",1,10,function() return SET.rainbowSpeed end,function(v)
+BX(r,8,"Rainbow speed",1,10,function() return SET.rainbowSpeed end,function(v)
 SET.rainbowSpeed=math.floor(v+0.5)
 U()
 end,function(v) return tostring(math.floor(v+0.5)) end)
@@ -2907,19 +2965,19 @@ if BR.xFolder then BR.xFolder:Destroy() BR.xFolder=nil end
 if not on then return end
 local fol=new("Folder",{Name="FluxXmas",Parent=workspace})
 BR.xFolder=fol
-local Gc={Uq(255,40,40),Uq(40,220,70),Uq(255,210,60),Uq(255,255,255)}
-local n,GM=10,{}
+local Gd={Ux(255,40,40),Ux(40,220,70),Ux(255,210,60),Ux(255,255,255)}
+local n,GN=10,{}
 for i=1,n do
-local p=new("Part",{Shape=Enum.PartType.Ball,Size=Vector3.new(0.45,0.45,0.45),Material=Enum.Material.Neon,Color=Gc[(i - 1)%4+1],Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,CastShadow=false,Parent=fol})
+local p=new("Part",{Shape=Enum.PartType.Ball,Size=Vector3.new(0.45,0.45,0.45),Material=Enum.Material.Neon,Color=Gd[(i - 1)%4+1],Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,CastShadow=false,Parent=fol})
 new("PointLight",{Color=p.Color,Range=6,Brightness=1.5,Parent=p})
-GM[i]=p
+GN[i]=p
 end
 BR.xConn=AB.Heartbeat:Connect(function()
 local ch=H.Character
 local hrp=ch and ch:FindFirstChild("HumanoidRootPart")
 if not hrp then return end
 local t=os.clock()
-for i,p in ipairs(GM) do
+for i,p in ipairs(GN) do
 local a=t*1.2+i/n*math.pi*2
 p.Position=hrp.Position+Vector3.new(math.cos(a)*3,math.sin(t*2+i)*0.6 - 0.2,math.sin(a)*3)
 p.Transparency=(math.floor(t*3+i)%2==0) and 0 or 0.5
@@ -2934,12 +2992,12 @@ pcall(BR.snow,true)
 if W.toggles.snow then W.toggles.snow.set(true) end
 pcall(BR.applyTheme,"Crimson")
 pcall(function()
-for _,p in ipairs(Ay) do
+for _,p in ipairs(Ax) do
 if p.n=="Frost" then CZ(p) end
 end
 SET.shader=true
 if W.toggles.shader then W.toggles.shader.set(true) end
-AM()
+AN()
 end)
 BR.xmasFx(true)
 BR.log("Christmas theme ON")
@@ -2948,7 +3006,7 @@ BR.xmasFx(false)
 local pv=BR.xPrev or {theme=SET.theme,snow=false,shader=false}
 SET.snow,SET.shader=pv.snow,pv.shader
 pcall(BR.snow,SET.snow)
-pcall(AM)
+pcall(AN)
 if W.toggles.snow then W.toggles.snow.set(SET.snow) end
 if W.toggles.shader then W.toggles.shader.set(SET.shader) end
 pcall(BR.applyTheme,pv.theme)
@@ -2960,58 +3018,58 @@ function BR.photo(on)
 if BR.pgConn then BR.pgConn:Disconnect() BR.pgConn=nil end
 if BR.pg then BR.pg:Destroy() BR.pg=nil end
 if not on then return end
-if not Cq(u) then I.Text="Hold a weapon first (or use the < > arrows)." return end
-pcall(Ab,u)
-local BB
-pcall(function() u.Archivable=true BB=u:Clone() end)
-if not BB then I.Text="Could not copy this weapon." return end
-local FB={}
-for _,d in ipairs(BB:GetDescendants()) do
-if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("Humanoid") or d:IsA("Animator") or d:IsA("AnimationController") then FB[#FB+1]=d end
+if not Cr(V) then J.Text="Hold a weapon first (or use the < > arrows)." return end
+pcall(Ab,V)
+local BA
+pcall(function() V.Archivable=true BA=V:Clone() end)
+if not BA then J.Text="Could not copy this weapon." return end
+local FD={}
+for _,d in ipairs(BA:GetDescendants()) do
+if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("Humanoid") or d:IsA("Animator") or d:IsA("AnimationController") then FD[#FD+1]=d end
 end
-for _,d in ipairs(FB) do d:Destroy() end
-local Aa=Instance.new("Model")
-if BB:IsA("BasePart") then
-BB.Parent=Aa
+for _,d in ipairs(FD) do d:Destroy() end
+local A_=Instance.new("Model")
+if BA:IsA("BasePart") then
+BA.Parent=A_
 else
-for _,c in ipairs(BB:GetChildren()) do c.Parent=Aa end
-BB:Destroy()
+for _,c in ipairs(BA:GetChildren()) do c.Parent=A_ end
+BA:Destroy()
 end
-for _,d in ipairs(Aa:GetDescendants()) do
+for _,d in ipairs(A_:GetDescendants()) do
 if d:IsA("BasePart") then d.Anchored=true d.CanCollide=false d.Massless=true end
 end
-local bgs={{"Dark",Uq(14,14,18)},{"White",Color3.new(1,1,1)},{"Green",Uq(0,177,64)},{"Gray",Uq(120,124,132)},{"Theme",C.panel}}
+local bgs={{"Dark",Ux(14,14,18)},{"White",Color3.new(1,1,1)},{"Green",Ux(0,177,64)},{"Gray",Ux(120,124,132)},{"Theme",C.panel}}
 local bi=1
 local f=new("Frame",{Name="FluxPhoto",BackgroundColor3=bgs[1][2],BorderSizePixel=0,Size=UDim2.fromScale(1,1),ZIndex=60,Parent=gui})
 BR.pg=f
 local vpf=new("ViewportFrame",{BackgroundTransparency=1,Size=UDim2.fromScale(1,1),ZIndex=61,Parent=f})
 local cam=new("Camera",{Parent=vpf})
 vpf.CurrentCamera=cam
-Aa.Parent=vpf
-local ok,cf,CF=pcall(function() return Aa:GetBoundingBox() end)
-if not ok then BR.photo(false) I.Text="Could not frame this weapon." return end
-Aa.WorldPivot=cf
-Aa:PivotTo(CFrame.new())
-local EL=math.max(CF.Magnitude/2,0.5)
-local GN,zi={1.15,0.85,0.6},1
-local function Dw()
-local Ew=EL/math.tan(math.rad(cam.FieldOfView/2))*GN[zi]
-cam.CFrame=CFrame.lookAt(Vector3.new(0,0,Ew),Vector3.zero)
+A_.Parent=vpf
+local ok,cf,CE=pcall(function() return A_:GetBoundingBox() end)
+if not ok then BR.photo(false) J.Text="Could not frame this weapon." return end
+A_.WorldPivot=cf
+A_:PivotTo(CFrame.new())
+local EO=math.max(CE.Magnitude/2,0.5)
+local GO,zi={1.15,0.85,0.6},1
+local function Dy()
+local Ey=EO/math.tan(math.rad(cam.FieldOfView/2))*GO[zi]
+cam.CFrame=CFrame.lookAt(Vector3.new(0,0,Ey),Vector3.zero)
 end
-Dw()
-local Bp=CF.Z>CF.X and math.rad(90) or 0
-local yaw=Bp
-local st0=AK or J
-if st0 then pcall(AJ,Aa,st0,true) end
+Dy()
+local B_=CE.Z>CE.X and math.rad(90) or 0
+local yaw=B_
+local st0=AK or I
+if st0 then pcall(AJ,A_,st0,true) end
 BR.pgConn=AB.RenderStepped:Connect(function(dt)
 yaw=yaw+dt*0.8
-if SET.rainbow and st0 then pcall(AJ,Aa,BR.rainbowSt(st0),true) end
-Aa:PivotTo(CFrame.Angles(0,yaw,0)*CFrame.Angles(0.1,0,0))
+if SET.rainbow and st0 then pcall(AJ,A_,BR.rainbowSt(st0),true) end
+A_:PivotTo(CFrame.Angles(0,yaw,0)*CFrame.Angles(0.1,0,0))
 end)
 local bar=new("Frame",{BackgroundTransparency=1,Position=UD(0,0,1,-52),Size=UD(1,0,0,44),ZIndex=62,Parent=f})
 new("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,HorizontalAlignment=Enum.HorizontalAlignment.Center,Padding=UDim.new(0,8),Parent=bar})
-local function mk(Bi,fn)
-local b=btn(bar,Bi,{Size=UF(86,36),TextSize=12})
+local function mk(Bj,fn)
+local b=btn(bar,Bj,{Size=Uq(86,36),TextSize=12})
 b.MouseButton1Click:Connect(fn)
 return b
 end
@@ -3021,10 +3079,10 @@ bi=bi%#bgs+1
 f.BackgroundColor3=bgs[bi][2]
 bgB.Text="BG: " .. bgs[bi][1]
 end)
-mk("Zoom",function() zi=zi%#GN+1 Dw() end)
+mk("Zoom",function() zi=zi%#GO+1 Dy() end)
 mk("Hide",function()
 bar.Visible=false
-I.Text="Tap the screen to bring the buttons back"
+J.Text="Tap the screen to bring the buttons back"
 end)
 mk("Close",function() BR.photo(false) end)
 f.InputBegan:Connect(function(i)
@@ -3032,229 +3090,61 @@ if (i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.Us
 end)
 BR.log("Photo studio opened")
 end
-function AR.photo(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,Parent=V})
+function AM.photo(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,Parent=T})
 E(r,8) O(r)
-K(r,"Photo studio",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-K(r,"Your weapon on a clean background",{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-btn(r,"Open",{Size=UF(78,30),Position=UD(1,-90,.5,-15)}).MouseButton1Click:Connect(function()
+K(r,"Photo studio",{Position=Uq(12,8),Size=UD(1,-120,0,20),TextSize=14})
+K(r,"Your weapon on a clean background",{Position=Uq(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+btn(r,"Open",{Size=Uq(78,30),Position=UD(1,-90,.5,-15)}).MouseButton1Click:Connect(function()
 AQ.Visible=false
 BR.photo(true)
 end)
 end
-function BR.guiVis(o)
-local x=o
-while x and x~=game do
-if x:IsA("GuiObject") and not x.Visible then return false end
-if x:IsA("ScreenGui") and not x.Enabled then return false end
-x=x.Parent
-end
-return true
-end
-function BR.btnText(b)
-local t={}
-if b:IsA("TextButton") then t[1]=b.Text end
-for _,d in ipairs(b:GetDescendants()) do
-if d:IsA("TextLabel") then t[#t+1]=d.Text end
-end
-return table.concat(t," "):lower()
-end
-function BR.findBtn(HE)
-local pg=H:FindFirstChildOfClass("PlayerGui")
-if not pg then return end
-for _,d in ipairs(pg:GetDescendants()) do
-if d:IsA("GuiButton") and not d:IsDescendantOf(gui) and BR.guiVis(d) then
-local tx=BR.btnText(d)
-for _,w in ipairs(HE) do
-if tx:find(w,1,true) then return d end
-end
-end
-end
-end
-function BR.click(b)
-if firesignal then
-pcall(firesignal,b.MouseButton1Click)
-pcall(firesignal,b.Activated)
-return true
-end
-if getconnections then
-pcall(function()
-for _,c in ipairs(getconnections(b.MouseButton1Click)) do c:Fire() end
-for _,c in ipairs(getconnections(b.Activated)) do c:Fire() end
-end)
-return true
-end
-return pcall(function()
-local vim=game:GetService("VirtualInputManager")
-local HF=game:GetService("GuiService"):GetGuiInset()
-local p,s=b.AbsolutePosition,b.AbsoluteSize
-local x,y=p.X+s.X/2,p.Y+s.Y/2+HF.Y
-vim:SendMouseButtonEvent(x,y,0,true,game,1)
-vim:SendMouseButtonEvent(x,y,0,false,game,1)
-end)
-end
-function BR.outfitFill(AN)
-local cb=BR.findBtn({"confirmar","confirm"})
-if not cb then return false end
-local anc=cb.Parent
-for _=1,5 do
-if not anc then break end
-for _,d in ipairs(anc:GetDescendants()) do
-if d:IsA("TextBox") and not d:IsDescendantOf(gui) and BR.guiVis(d) then
-d.Text=AN
-task.wait(0.15)
-pcall(function() d:CaptureFocus() task.wait(0.05) d:ReleaseFocus(true) end)
-d.Text=AN
-task.wait(0.15)
-BR.click(cb)
-return true
-end
-end
-anc=anc.Parent
-end
-return false
-end
-function BR.outfitWear(AN)
-AN=(AN or ""):gsub("^%s+",""):gsub("%s+$","")
-if AN=="" then I.Text="Type a username first" return end
-I.Text="Outfit: looking for the game's outfit box..."
-task.spawn(function()
-for Eg=1,4 do
-if BR.outfitFill(AN) then
-I.Text="Outfit: sent " .. AN .. " (check your character)"
-BR.log("Outfit sent: " .. AN)
-return
-end
-if Eg==1 then
-local b=BR.findBtn({"mis cosas","inventario","inventory"})
-if b then BR.click(b) end
-elseif Eg==2 then
-local b=BR.findBtn({"trajes","outfits","outfit"})
-if b then BR.click(b) end
-end
-task.wait(0.8)
-end
-I.Text="Outfit: could not find the box. Open Inventory > Outfits by hand once, then press Wear again."
-BR.log(I.Text)
-end)
-end
-BR.presetUsers={}
-for n in ("marlooooni23 uwlxhi shycat_w GhostlyAhmed Hestoncook onlimi_tizi 50lxce PrivLeo aniffour_8 xvimm2 p2cia SkibidiJavion mkoprtghsdfio 7kseyid nvmfrans adamvxs vessify loorshd igotagoodlifethatilo mm2_thebest008 finqxn izmauixx 07kaarxz shotbymars ykp4rker priisoned tacorainbows1 lvyveil dangrory ju7ixn Lilshiee1234 barega2795 Lvsvxt infectedmio ssc9rs kx4den Liamsen6 Sm3rtx1x ChxtRoom ParasocialIy 8_a20 MunchkinBobaTeaQueen duygusin JayyDogg250 1uumqr NvmmRed OP_OMF annkund nvmdamian Sandy_rauhl100 nvmraz 0220770 lilman_rocky 01knrd1 dndmenu 1uvnataliee jnx0ior doraa2911 koorvsse murilo200638 ARTHUR_MINEGAME68 souruin_nomurder fearJczsi yJaquan ry1ev itsj9y unventom iVessifyy nj8ught pr9lux nvmrarbe psafyne paralyz9d starhazelxxo tacticalflips pxrisxqz Froztyyq fleustes lixlst ChaseInPJs Threnia zqniks pi9rc3dd fr9cturedd Omg8372962 simplyribbons pr9cis pri2ed lmchoko mm2proservidor spupro77 Cur9sedx TCHOUPI_PXT corosfx kn9ved Zyethics unph6sed rwwemyy stxrzqrx zxrqtn Dinopokich Er1ckpx zv9rqx bles9ed cxrhrt eg3nl isolado862 nvmsmoothiex Blockmaster958 curedsolace Thias63673 nN0x_70 Rvqxmr q3zzv IHI0LA mysticalbreaths Rrhsngb pynkriott desiredh9yden an6xietyy p9kvboi doz1h exaltysenn Teddxsstrz Fr9strated 6_q10 Nvmmayden qtylillie PrwttyDav manny202038 k4yck00 boyking_ak sp9iced m9levolence xpok3z umjamm IiqIoves itsmezayyalladdme IDK_BTCXX d9siredforlies cemarre abysslovesu luv2yari twentyninetythree user7203849201774838 Vlad2012400 Iacedsecretz afkunitedddalt d9soIate jo_zx3e treidjf7he 52tutumpk ImCandystxr wxllmm2 BelovedSP3CE Elajka0 tmmyqtv XxPrincexXvas hxuntingursoul emptyxwt gaabrwzz0 Bzbxb326 uhmf4ndi iszurii Cryptid_desire jacob_y10 Iondynroumayah t7cflip raincoatq"):gmatch("%S+") do BR.presetUsers[#BR.presetUsers+1]=n end
-function BR.userList()
-local ok,t=pcall(function() return T:JSONDecode(SET.users) end)
-return (ok and type(t)=="table") and t or {}
-end
-function AR.outfit(N)
-local box=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=N,Parent=V})
-E(box,8) O(box)
-new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=box})
-new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=box})
-K(box,"Outfit by username",{Size=UD(1,0,0,18),TextSize=14,LayoutOrder=1})
-K(box,"Types the name in the game's own Outfits box and presses Confirm.",{Size=UD(1,0,0,16),Color=C.dim,TextSize=11,LayoutOrder=2})
-local top=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=3,Parent=box})
-local nb=new("TextBox",{Text="",PlaceholderText="Username",ClearTextOnFocus=false,Font=DH,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-150,1,0),Parent=top})
-E(nb,5) O(nb)
-new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=nb})
-local HP=btn(top,"Wear",{Size=UF(66,32),Position=UD(1,-144,0,0)})
-local HQ=btn(top,"Save",{Size=UF(66,32),Position=UD(1,-72,0,0)})
-local lf=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,0),AutomaticSize=Enum.AutomaticSize.Y,LayoutOrder=4,Parent=box})
-new("UIListLayout",{Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder,Parent=lf})
-K(box,"Ready list (" .. #BR.presetUsers .. "): tap a name to wear it. Type in the box to filter.",{Size=UD(1,0,0,16),Color=C.dim,TextSize=11,LayoutOrder=5})
-local ps=new("ScrollingFrame",{BackgroundColor3=C.bg,BorderSizePixel=0,Size=UD(1,0,0,220),CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.Y,ScrollBarThickness=4,LayoutOrder=6,Parent=box})
-E(ps,6)
-new("UIListLayout",{Padding=UDim.new(0,3),SortOrder=Enum.SortOrder.LayoutOrder,Parent=ps})
-new("UIPadding",{PaddingTop=UDim.new(0,4),PaddingBottom=UDim.new(0,4),PaddingLeft=UDim.new(0,4),PaddingRight=UDim.new(0,8),Parent=ps})
-local Fe={}
-for i=1,#BR.presetUsers do
-local n=BR.presetUsers[i]
-local b=btn(ps,n,{Size=UD(1,0,0,28),LayoutOrder=i,TextSize=12})
-b.MouseButton1Click:Connect(function() BR.outfitWear(n) end)
-Fe[i]=b
-end
-nb:GetPropertyChangedSignal("Text"):Connect(function()
-local q=nb.Text:lower()
-for i=1,#Fe do Fe[i].Visible=q=="" or BR.presetUsers[i]:lower():find(q,1,true)~=nil end
-end)
-local Aq
-function Aq()
-for _,c in ipairs(lf:GetChildren()) do
-if c:IsA("Frame") then c:Destroy() end
-end
-local ul=BR.userList()
-for i=1,math.min(#ul,40) do
-local n=ul[i]
-local row=new("Frame",{BackgroundColor3=C.bg,Size=UD(1,0,0,32),LayoutOrder=i,Parent=lf})
-E(row,6)
-K(row,n,{Position=UF(8,0),Size=UD(1,-120,1,0),TextSize=12})
-btn(row,"Wear",{Size=UF(56,26),Position=UD(1,-112,.5,-13)}).MouseButton1Click:Connect(function() BR.outfitWear(n) end)
-btn(row,"X",{Size=UF(40,26),Position=UD(1,-48,.5,-13)}).MouseButton1Click:Connect(function()
-local l=BR.userList()
-for k,v in ipairs(l) do if v==n then table.remove(l,k) break end end
-SET.users=T:JSONEncode(l)
-U()
-Aq()
-end)
-end
-end
-HP.MouseButton1Click:Connect(function() BR.outfitWear(nb.Text) end)
-HQ.MouseButton1Click:Connect(function()
-local n=nb.Text:gsub("^%s+",""):gsub("%s+$","")
-if n=="" then return end
-local l=BR.userList()
-for _,v in ipairs(l) do if v==n then return end end
-l[#l+1]=n
-SET.users=T:JSONEncode(l)
-U()
-nb.Text=""
-Aq()
-end)
-Aq()
-end
-function AR.guide(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,ClipsDescendants=true,Parent=V})
+function AM.guide(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,ClipsDescendants=true,Parent=T})
 E(r,8) O(r)
-K(r,"How it works",{Position=UF(12,8),Size=UD(1,-120,0,20),TextSize=14})
-K(r,"What every part of the script does",{Position=UF(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
-local t=K(r,BR.guideText,{Position=UF(12,62),Size=UD(1,-24,0,300),Color=C.dim,TextSize=11})
+K(r,"How it works",{Position=Uq(12,8),Size=UD(1,-120,0,20),TextSize=14})
+K(r,"What every part of the script does",{Position=Uq(12,29),Size=UD(1,-120,0,18),Color=C.dim,TextSize=11})
+local t=K(r,BR.guideText,{Position=Uq(12,62),Size=UD(1,-24,0,300),Color=C.dim,TextSize=11})
 t.TextWrapped=true
 t.TextYAlignment=Enum.TextYAlignment.Top
-local BG=false
-btn(r,"Show",{Size=UF(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function(b)
-BG=not BG
-r.Size=UD(1,0,0,BG and 380 or 56)
+local BB=false
+btn(r,"Show",{Size=Uq(78,30),Position=UD(1,-90,0,13)}).MouseButton1Click:Connect(function(b)
+BB=not BB
+r.Size=UD(1,0,0,BB and 380 or 56)
 end)
 end
-function AR.log(N)
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=N,ClipsDescendants=true,Parent=V})
+function AM.log(M)
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=M,ClipsDescendants=true,Parent=T})
 E(r,8) O(r)
-K(r,"Activity Log",{Position=UF(12,8),Size=UD(1,-260,0,20),TextSize=14})
-K(r,"Live list of what the script just did",{Position=UF(12,29),Size=UD(1,-260,0,18),Color=C.dim,TextSize=11})
-local t=K(r,"",{Position=UF(12,62),Size=UD(1,-24,0,230),Color=C.dim,TextSize=11})
+K(r,"Activity Log",{Position=Uq(12,8),Size=UD(1,-260,0,20),TextSize=14})
+K(r,"Live list of what the script just did",{Position=Uq(12,29),Size=UD(1,-260,0,18),Color=C.dim,TextSize=11})
+local t=K(r,"",{Position=Uq(12,62),Size=UD(1,-24,0,230),Color=C.dim,TextSize=11})
 t.TextWrapped=true
 t.TextYAlignment=Enum.TextYAlignment.Top
-local BG=false
-local function Gd()
-local HR=math.max(1,#BR.logs - 15)
-t.Text=table.concat(BR.logs,"\n",HR,#BR.logs)
+local BB=false
+local function Ge()
+local HN=math.max(1,#BR.logs - 15)
+t.Text=table.concat(BR.logs,"\n",HN,#BR.logs)
 end
-btn(r,"Show",{Size=UF(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function()
-BG=not BG
-r.Size=UD(1,0,0,BG and 330 or 56)
-Gd()
+btn(r,"Show",{Size=Uq(60,30),Position=UD(1,-72,0,13)}).MouseButton1Click:Connect(function()
+BB=not BB
+r.Size=UD(1,0,0,BB and 330 or 56)
+Ge()
 end)
-btn(r,"Scan",{Size=UF(60,30),Position=UD(1,-204,0,13)}).MouseButton1Click:Connect(function()
+btn(r,"Scan",{Size=Uq(60,30),Position=UD(1,-204,0,13)}).MouseButton1Click:Connect(function()
 BR.log("--- SCAN ---")
 local AC=H.Character and H.Character:FindFirstChild("HumanoidRootPart")
 local n=0
-local function Fz(Ff,Bp,all)
-for _,d in ipairs(Bp:GetDescendants()) do
+local function GA(Fg,B_,all)
+for _,d in ipairs(B_:GetDescendants()) do
 if d:IsA("MeshPart") and n<14 then
-local HS=not AC or Ff~="World" or (d.Position - AC.Position).Magnitude<12
+local HO=not AC or Fg~="World" or (d.Position - AC.Position).Magnitude<12
 local tex=tostring(d.TextureID):match("%d+") or "-"
 local mid=tostring(d.MeshId):match("%d+") or "-"
-if HS and not (Ff=="World" and d:FindFirstAncestorOfClass("Model") and Bc:GetPlayerFromCharacter(d:FindFirstAncestorOfClass("Model"))==H) and (all or DK[tex] or MM.ids[mid] or d:GetAttribute("FluxScope") or d:GetAttribute("FluxOrigTex")) and not CO[An(d.Name)] then
+if HO and not (Fg=="World" and d:FindFirstAncestorOfClass("Model") and Bd:GetPlayerFromCharacter(d:FindFirstAncestorOfClass("Model"))==H) and (all or DL[tex] or MM.ids[mid] or d:GetAttribute("FluxScope") or d:GetAttribute("FluxOrigTex")) and not CO[An(d.Name)] then
 n+=1
-BR.log(Ff .. ": " .. d.Parent.Name .. "/" .. d.Name .. " mesh=" .. mid:sub(-6) .. " tex=" .. tex:sub(-6) .. " orig=" .. (tostring(d:GetAttribute("FluxOrigTex") or "-"):match("%d+$") or "-") .. " scope=" .. tostring(d:GetAttribute("FluxScope")))
+BR.log(Fg .. ": " .. d.Parent.Name .. "/" .. d.Name .. " mesh=" .. mid:sub(-6) .. " tex=" .. tex:sub(-6) .. " orig=" .. (tostring(d:GetAttribute("FluxOrigTex") or "-"):match("%d+$") or "-") .. " scope=" .. tostring(d:GetAttribute("FluxScope")))
 end
 end
 end
@@ -3264,34 +3154,34 @@ for _,c in ipairs({H.Character or false,H:FindFirstChildOfClass("Backpack") or f
 if c then for _,t in ipairs(c:GetChildren()) do if t:IsA("Tool") then tl[#tl+1]=t.Name end end end
 end
 BR.log("tools: " .. (#tl>0 and table.concat(tl,", ") or "none"))
-local okR,HT=pcall(Ax)
-if not okR then BR.log("REFRESH ERROR: " .. tostring(HT)) end
-pcall(Fz,"Char",H.Character,true)
+local okR,HP=pcall(Aw)
+if not okR then BR.log("REFRESH ERROR: " .. tostring(HP)) end
+pcall(GA,"Char",H.Character,true)
 local bp=H:FindFirstChildOfClass("Backpack")
-if bp then pcall(Fz,"Pack",bp,true) end
-pcall(Fz,"Cam",workspace.CurrentCamera)
-pcall(Fz,"World",workspace)
+if bp then pcall(GA,"Pack",bp,true) end
+pcall(GA,"Cam",workspace.CurrentCamera)
+pcall(GA,"World",workspace)
 if n==0 then BR.log("no scope-like parts found") end
-BR.log("ids known: " .. tostring(next(MM.ids)~=nil) .. "  targets: " .. #CD)
-Gd()
+BR.log("ids known: " .. tostring(next(MM.ids)~=nil) .. "  targets: " .. #CC)
+Ge()
 end)
-btn(r,"Copy",{Size=UF(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function()
+btn(r,"Copy",{Size=Uq(60,30),Position=UD(1,-138,0,13)}).MouseButton1Click:Connect(function()
 pcall(function() setclipboard(table.concat(BR.logs,"\n")) end)
-I.Text="Log copied"
+J.Text="Log copied"
 end)
 task.spawn(function()
 while r.Parent do
-if BG then Gd() end
+if BB then Ge() end
 task.wait(1)
 end
 end)
 end
-local Fg={
+local Fh={
 {custom="search"},
 {group="Weapon"},
 {key="autoSwitch",name="Auto Switch Weapon",desc="Jump to a better known weapon when you equip it"},
 {key="displays",name="Shop Displays",desc="Also change the GunDisplay models in the shop / lobby"},
-{key="allowBombs",name="Allow Bomb Items",desc="Lists bombs / C4",onChange=function() pcall(Ax) end},
+{key="allowBombs",name="Allow Bomb Items",desc="Lists bombs / C4",onChange=function() pcall(Aw) end},
 {key="strict",name="Exact Skin Match",desc="A look only works on the weapon it was made on"},
 {group="Interface"},
 {custom="theme"},
@@ -3309,7 +3199,7 @@ local Fg={
 {custom="gui"},
 {group="Tools  (new)"},
 {key="stats",name="FPS & Ping",desc="Small counter at the top of the screen"},
-{key="fpsBoost",name="FPS Boost",desc="Shadows off and lower quality for smoother play",onChange=function() BT() end},
+{key="fpsBoost",name="FPS Boost",desc="Shadows off and lower quality for smoother play",onChange=function() BS() end},
 {key="antiAfk",name="Anti AFK",desc="Stops the idle kick"},
 {key="crosshair",name="Crosshair",desc="Dot / plus / ring in the centre",onChange=function() Ac() end},
 {custom="crosshair"},
@@ -3331,7 +3221,7 @@ local Fg={
 {custom="recover"},
 {group="Appearance"},
 {key="headless",name="Headless",desc="Hides your head (only you see it)",onChange=function() Ag() end},
-{key="shader",name="Shader",desc="Color grade, bloom, sun rays, depth of field, lighting",onChange=function() AM() end},
+{key="shader",name="Shader",desc="Color grade, bloom, sun rays, depth of field, lighting",onChange=function() AN() end},
 {custom="shader"},
 {group="Display"},
 {custom="menuSize"},
@@ -3339,10 +3229,10 @@ local Fg={
 {custom="guide"},
 {custom="log"},
 {key="snow",name="Snow",desc="Falling snow around you (only you see it)",onChange=function(v) BR.snow(v) end},
+{custom="snowAmt"},
 {key="sakura",name="Sakura Petals",desc="Soft pink petals drifting down (only you see it)",onChange=function(v) BR.sakura(v) end},
+{custom="sakuraAmt"},
 {key="trail",name="Sparkle Trail",desc="Glowing sparkles around your character"},
-{group="Outfit"},
-{custom="outfit"},
 {group="Profiles"},
 {custom="profiles"},
 {group="Fun"},
@@ -3356,41 +3246,41 @@ local Fg={
 {custom="shotTime"},
 }
 W.toggles={}
-for i,f in ipairs(Fg) do
+for i,f in ipairs(Fh) do
 if f.group then
-K(V,f.group:upper(),{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=i})
+K(T,f.group:upper(),{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=i})
 elseif f.custom then
-local GO=AR[f.custom]
-if GO then
-local ok,e=pcall(GO,i)
+local GP=AM[f.custom]
+if GP then
+local ok,e=pcall(GP,i)
 if not ok then warn("Fluxscope: " .. f.custom .. " failed: " .. tostring(e)) end
 end
 else
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=i,Parent=V})
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,56),LayoutOrder=i,Parent=T})
 E(r,8) O(r)
-K(r,f.name,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
-K(r,f.desc,{Position=UF(12,29),Size=UD(1,-84,0,18),Color=C.dim,TextSize=11})
+K(r,f.name,{Position=Uq(12,8),Size=UD(1,-84,0,20),TextSize=14})
+K(r,f.desc,{Position=Uq(12,29),Size=UD(1,-84,0,18),Color=C.dim,TextSize=11})
 W.toggles[f.key]=BC(r,SET[f.key],function(v)
 SET[f.key]=v
-I.Text=f.name .. (v and ": ON" or ": OFF")
-BR.log(I.Text)
+J.Text=f.name .. (v and ": ON" or ": OFF")
+BR.log(J.Text)
 if f.onChange then f.onChange(v) end
 U()
 end,{Position=UD(1,-64,.5,-15)})
 end
 end
 local BZ=game:GetService("TextChatService")
-local function Fh(msg)
+local function Fi(msg)
 local ok=pcall(function()
 assert(BZ.ChatVersion==Enum.ChatVersion.TextChatService,"legacy chat")
-local GP=BZ:WaitForChild("TextChannels",3)
-local ch=GP and GP:WaitForChild("RBXGeneral",3)
+local GQ=BZ:WaitForChild("TextChannels",3)
+local ch=GQ and GQ:WaitForChild("RBXGeneral",3)
 assert(ch,"no channel")
 ch:SendAsync(msg)
 end)
 if ok then return true end
 return (pcall(function()
-local ev=Cm:WaitForChild("DefaultChatSystemChatEvents",3)
+local ev=Cn:WaitForChild("DefaultChatSystemChatEvents",3)
 ev.SayMessageRequest:FireServer(msg,"All")
 end))
 end
@@ -3399,45 +3289,45 @@ local VIP={
 {key="murderer",name="Murderer",cmd="/murderer",needArg=false,hint="Username (optional)"},
 {key="map",name="Map",cmd="/map",needArg=true,hint="Map name (required)"},
 }
-local CK,Bg,Cj={},{},{}
-local function Ck(v)
+local CK,Bh,Ck={},{},{}
+local function Cl(v)
 local arg=(CK[v.key].Text:gsub("^%s+","")):gsub("%s+$","")
 if v.needArg and arg=="" then
-Cj[v.key].Text="Type a name first"
-I.Text=v.name .. ": type a name first"
+Ck[v.key].Text="Type a name first"
+J.Text=v.name .. ": type a name first"
 return false
 end
 local msg=arg~="" and (v.cmd .. " " .. arg) or v.cmd
-local ok=Fh(msg)
-Cj[v.key].Text=ok and ("Sent: " .. msg) or ("Could not send: " .. msg)
-I.Text=Cj[v.key].Text
+local ok=Fi(msg)
+Ck[v.key].Text=ok and ("Sent: " .. msg) or ("Could not send: " .. msg)
+J.Text=Ck[v.key].Text
 return ok
 end
-K(V,"VIP COMMANDS",{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=100})
+K(T,"VIP COMMANDS",{Size=UD(1,0,0,18),Color=C.dim,TextSize=11,LayoutOrder=100})
 for i,v in ipairs(VIP) do
-local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,84),LayoutOrder=100+i,Parent=V})
+local r=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,84),LayoutOrder=100+i,Parent=T})
 E(r,8) O(r)
-K(r,v.name .. "   " .. v.cmd,{Position=UF(12,8),Size=UD(1,-84,0,20),TextSize=14})
-Cj[v.key]=K(r,"Auto send: on switch, on Enter, on every respawn",{Position=UF(12,29),Size=UD(1,-84,0,14),Color=C.dim,TextSize=10})
+K(r,v.name .. "   " .. v.cmd,{Position=Uq(12,8),Size=UD(1,-84,0,20),TextSize=14})
+Ck[v.key]=K(r,"Auto send: on switch, on Enter, on every respawn",{Position=Uq(12,29),Size=UD(1,-84,0,14),Color=C.dim,TextSize=10})
 local pv=type(BR.ps.vip)=="table" and type(BR.ps.vip[v.key])=="table" and BR.ps.vip[v.key] or {}
-Bg[v.key]=pv.a==true or nil
+Bh[v.key]=pv.a==true or nil
 BC(r,pv.a==true,function(on)
-Bg[v.key]=on
-if on then task.spawn(Ck,v) end
+Bh[v.key]=on
+if on then task.spawn(Cl,v) end
 end,{Position=UD(1,-64,0,8)})
-local box=new("TextBox",{Text=type(pv.t)=="string" and pv.t or "",PlaceholderText=v.hint,PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=DH,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=UF(12,50),Size=UD(1,-102,0,28),Parent=r})
+local box=new("TextBox",{Text=type(pv.t)=="string" and pv.t or "",PlaceholderText=v.hint,PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=DR,TextSize=12,TextColor3=C.text,BackgroundColor3=C.bg,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Position=Uq(12,50),Size=UD(1,-102,0,28),Parent=r})
 E(box,5) O(box)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=box})
 CK[v.key]=box
-box.FocusLost:Connect(function(HG)
-if HG and Bg[v.key] then task.spawn(Ck,v) end
+box.FocusLost:Connect(function(HE)
+if HE and Bh[v.key] then task.spawn(Cl,v) end
 end)
-local HU=btn(r,"Send",{Size=UF(72,28),Position=UD(1,-84,0,50)})
-HU.MouseButton1Click:Connect(function() task.spawn(Ck,v) end)
+local HQ=btn(r,"Send",{Size=Uq(72,28),Position=UD(1,-84,0,50)})
+HQ.MouseButton1Click:Connect(function() task.spawn(Cl,v) end)
 end
 local function CL(v)
 for _=1,3 do
-if Ck(v) then return true end
+if Cl(v) then return true end
 if v.needArg and CK[v.key].Text:match("^%s*$") then return false end
 task.wait(1.5)
 end
@@ -3445,26 +3335,26 @@ return false
 end
 task.delay(5,function()
 for _,v in ipairs(VIP) do
-if Bg[v.key] then
+if Bh[v.key] then
 CL(v)
 task.wait(1.2)
 end
 end
 end)
 task.spawn(function()
-local HH=""
+local HF=""
 while not BR.off do
 task.wait(2)
 pcall(function()
 if not writefile then return end
 local sh,vip={},{}
-for k,v in pairs(M) do
+for k,v in pairs(N) do
 if typeof(v)=="Color3" then sh[k]=v:ToHex() elseif type(v)=="number" then sh[k]=v end
 end
-for _,v in ipairs(VIP) do vip[v.key]={t=CK[v.key].Text,a=Bg[v.key]==true} end
-local j=T:JSONEncode({shader=sh,fov=Ar,cross=Am,shot=Bf,menu=BU,vip=vip})
-if j~=HH then
-HH=j
+for _,v in ipairs(VIP) do vip[v.key]={t=CK[v.key].Text,a=Bh[v.key]==true} end
+local j=u:JSONEncode({shader=sh,fov=Aq,cross=Am,shot=Bg,menu=BT,vip=vip})
+if j~=HF then
+HF=j
 writefile("FluxState.json",j)
 end
 end)
@@ -3473,62 +3363,62 @@ end)
 H.CharacterAdded:Connect(function()
 task.wait(2)
 for _,v in ipairs(VIP) do
-if Bg[v.key] then
+if Bh[v.key] then
 CL(v)
 task.wait(1.2)
 end
 end
 end)
 end
-local Da=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),Parent=GJ})
-new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=Da})
-new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Da})
-K(Da,"Drag to rotate",{Size=UD(1,0,0,16),Color=C.dim,TextSize=12,LayoutOrder=1})
-local vp=new("ViewportFrame",{Size=UD(1,0,0,150),BackgroundColor3=Uq(9,9,11),BorderSizePixel=0,Ambient=Uq(170,170,180),LightColor=Color3.new(1,1,1),LightDirection=Vector3.new(-1,-1,-.6),Active=true,LayoutOrder=2,Parent=Da})
+local Dc=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),Parent=GK})
+new("UIPadding",{PaddingTop=UDim.new(0,10),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=Dc})
+new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=Dc})
+K(Dc,"Drag to rotate",{Size=UD(1,0,0,16),Color=C.dim,TextSize=12,LayoutOrder=1})
+local vp=new("ViewportFrame",{Size=UD(1,0,0,150),BackgroundColor3=Ux(9,9,11),BorderSizePixel=0,Ambient=Ux(170,170,180),LightColor=Color3.new(1,1,1),LightDirection=Vector3.new(-1,-1,-.6),Active=true,LayoutOrder=2,Parent=Dc})
 E(vp,6)
-local EM=new("Camera",{FieldOfView=35,Parent=vp})
-vp.CurrentCamera=EM
-local EN=new("WorldModel",{Parent=vp})
-local Eh=btn(vp,"<",{Size=UF(28,40),Position=UD(0,4,.5,-20),bg=Uq(8,8,9),TextSize=16})
-local Ei=btn(vp,">",{Size=UF(28,40),Position=UD(1,-32,.5,-20),bg=Uq(8,8,9),TextSize=16})
-Eh.BackgroundTransparency,Ei.BackgroundTransparency=0.2,0.2
-local GA=K(vp,"",{Position=UD(0,36,1,-20),Size=UD(1,-72,0,16),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
-local Ej=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,30),LayoutOrder=3,Parent=Da})
-local Db=btn(Ej,"Auto Spin",{Size=UD(.48,0,1,0)})
-local Fi=btn(Ej,"Reset Angle",{Size=UD(.48,0,1,0),Position=UDim2.fromScale(.52,0)})
-local Ek=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=4,Parent=Da})
-K(Ek,"Beam",{Size=UD(0,44,1,0),TextSize=14})
-local function Dy(As,Fj,pos,CF)
-local f=new("Frame",{BackgroundColor3=C.field,Position=pos,Size=CF,Parent=As})
+local EP=new("Camera",{FieldOfView=35,Parent=vp})
+vp.CurrentCamera=EP
+local EQ=new("WorldModel",{Parent=vp})
+local Ej=btn(vp,"<",{Size=Uq(28,40),Position=UD(0,4,.5,-20),bg=Ux(8,8,9),TextSize=16})
+local Ek=btn(vp,">",{Size=Uq(28,40),Position=UD(1,-32,.5,-20),bg=Ux(8,8,9),TextSize=16})
+Ej.BackgroundTransparency,Ek.BackgroundTransparency=0.2,0.2
+local GB=K(vp,"",{Position=UD(0,36,1,-20),Size=UD(1,-72,0,16),Align=Enum.TextXAlignment.Center,Color=C.dim,TextSize=11})
+local El=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,30),LayoutOrder=3,Parent=Dc})
+local Dd=btn(El,"Auto Spin",{Size=UD(.48,0,1,0)})
+local Fj=btn(El,"Reset Angle",{Size=UD(.48,0,1,0),Position=UDim2.fromScale(.52,0)})
+local Em=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,32),LayoutOrder=4,Parent=Dc})
+K(Em,"Beam",{Size=UD(0,44,1,0),TextSize=14})
+local function EA(Ar,Fk,pos,CE)
+local f=new("Frame",{BackgroundColor3=C.field,Position=pos,Size=CE,Parent=Ar})
 E(f,5) O(f)
-local l=btn(f,"<",{Size=UD(0,32,1,0),bg=Uq(8,8,9)})
-local r=btn(f,">",{Size=UD(0,32,1,0),Position=UD(1,-32,0,0),bg=Uq(8,8,9)})
+local l=btn(f,"<",{Size=UD(0,32,1,0),bg=Ux(8,8,9)})
+local r=btn(f,">",{Size=UD(0,32,1,0),Position=UD(1,-32,0,0),bg=Ux(8,8,9)})
 local txt=K(f,"",{Position=UD(0,36,0,0),Size=UD(1,-72,1,0),Align=Enum.TextXAlignment.Center,TextSize=14})
-l.MouseButton1Click:Connect(function() Fj(-1) end)
-r.MouseButton1Click:Connect(function() Fj(1) end)
+l.MouseButton1Click:Connect(function() Fk(-1) end)
+r.MouseButton1Click:Connect(function() Fk(1) end)
 return txt
 end
-local function Dz(AE,cur,d)
+local function EB(AE,cur,d)
 local idx=table.find(AE,cur) or 1
 idx=(idx - 1+d)%#AE+1
 return AE[idx]
 end
-W.beam=Dy(Ek,function(d)
-J.beam=Dz(Gj,J.beam,d)
-J.preset=nil
+W.beam=EA(Em,function(d)
+I.beam=EB(Gk,I.beam,d)
+I.preset=nil
 AG()
 end,UD(0,48,0,0),UD(1,-48,1,0))
-local BH=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,12),LayoutOrder=5,Parent=Da})
-E(BH,5) O(BH)
-W.beamBar=new("Frame",{AnchorPoint=Vector2.new(0,.5),Position=UD(0,6,.5,0),Size=UD(1,-12,0,3),BorderSizePixel=0,Parent=BH})
-K(Da,"Color Presets",{Size=UD(1,0,0,20),TextSize=14,LayoutOrder=6})
-local DE=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,92),LayoutOrder=7,Parent=Da})
-new("UIGridLayout",{CellSize=UD(.25,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=DE})
+local BG=new("Frame",{BackgroundColor3=C.field,Size=UD(1,0,0,12),LayoutOrder=5,Parent=Dc})
+E(BG,5) O(BG)
+W.beamBar=new("Frame",{AnchorPoint=Vector2.new(0,.5),Position=UD(0,6,.5,0),Size=UD(1,-12,0,3),BorderSizePixel=0,Parent=BG})
+K(Dc,"Color Presets",{Size=UD(1,0,0,20),TextSize=14,LayoutOrder=6})
+local DG=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,92),LayoutOrder=7,Parent=Dc})
+new("UIGridLayout",{CellSize=UD(.25,-5,0,42),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=DG})
 W.presets={}
-for i,p in ipairs(Fq) do
-local b=btn(DE,"",{LayoutOrder=i})
+for i,p in ipairs(Fr) do
+local b=btn(DG,"",{LayoutOrder=i})
 b.Text=""
-local t=K(b,p.n,{Size=UD(1,-4,0,28),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
+local t=K(b,p.n,{Size=UD(1,-4,0,28),Position=Uq(2,0),Align=Enum.TextXAlignment.Center})
 t.TextScaled=true
 new("UITextSizeConstraint",{MaxTextSize=13,MinTextSize=7,Parent=t})
 local b1=new("Frame",{BackgroundColor3=Color3.fromHex(p.body),BorderSizePixel=0,Position=UD(0,0,1,-4),Size=UD(.5,0,0,4),Parent=b})
@@ -3536,399 +3426,399 @@ local b2=new("Frame",{BackgroundColor3=Color3.fromHex(p.core),BorderSizePixel=0,
 local st=b:FindFirstChildOfClass("UIStroke")
 W.presets[p.n]=st
 b.MouseButton1Click:Connect(function()
-J.body.color,J.body.colorSet=Color3.fromHex(p.body),true
-J.core.color,J.core.colorSet=Color3.fromHex(p.core),true
-J.body.mat,J.core.mat=p.bm or "Default",p.cm or "Default"
-J.body.tex,J.core.tex="",""
-J.scopeColor=""
-J.preset=p.n
+I.body.color,I.body.colorSet=Color3.fromHex(p.body),true
+I.core.color,I.core.colorSet=Color3.fromHex(p.core),true
+I.body.mat,I.core.mat=p.bm or "Default",p.cm or "Default"
+I.body.tex,I.core.tex="",""
+I.scopeColor=""
+I.preset=p.n
 AG()
 end)
 end
-local function Cl(CE,N)
-local sec=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=N,Parent=EI})
+local function Cm(CD,M)
+local sec=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=M,Parent=EK})
 new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=sec})
 new("UIListLayout",{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder,Parent=sec})
 new("Frame",{BackgroundColor3=C.stroke,BorderSizePixel=0,Size=UD(1,0,0,0),Parent=sec})
 local Bq=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=sec})
-K(Bq,CE,{Size=UD(.4,0,1,0),TextSize=15})
-local Dc=K(Bq,"",{Position=UDim2.fromScale(.4,0),Size=UDim2.fromScale(.6,1),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
-return sec,Dc
+K(Bq,CD,{Size=UD(.4,0,1,0),TextSize=15})
+local De=K(Bq,"",{Position=UDim2.fromScale(.4,0),Size=UDim2.fromScale(.6,1),Align=Enum.TextXAlignment.Right,Color=C.dim,TextSize=11})
+return sec,De
 end
-local function row(sec,Bi,N)
-local r=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=N,Parent=sec})
-K(r,Bi,{Size=UD(0,72,1,0),Color=C.dim})
+local function row(sec,Bj,M)
+local r=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=M,Parent=sec})
+K(r,Bj,{Size=UD(0,72,1,0),Color=C.dim})
 return new("Frame",{BackgroundTransparency=1,Position=UD(0,76,0,0),Size=UD(1,-76,1,0),Parent=r})
 end
-local El=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=1,Parent=EI})
-new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=El})
-new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=El})
-local EO=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=El})
-K(EO,"Shot Cooldown",{Size=UD(.4,0,1,0),TextSize=15})
-K(EO,string.format("Server-enforced (%.1fs to %.1fs)",AX.MinCooldown,AX.MaxCooldown),{Position=UDim2.fromScale(.38,0),Size=UDim2.fromScale(.45,1),Color=C.dim,TextSize=11})
-W.cdVal=K(EO,"1.0s",{Position=UDim2.fromScale(.8,0),Size=UDim2.fromScale(.2,1),Align=Enum.TextXAlignment.Right,TextSize=15})
-local Em=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,38),LayoutOrder=2,Parent=El})
-local HI=btn(Em,"-",{Size=UF(36,36),Position=UF(0,1)})
-local HV=btn(Em,"+",{Size=UF(36,36),Position=UD(1,-36,0,1)})
-local BE=new("Frame",{BackgroundColor3=C.field,BorderSizePixel=0,Position=UD(0,46,.5,-3),Size=UD(1,-92,0,6),Parent=Em})
+local En=new("Frame",{BackgroundTransparency=1,AutomaticSize=Enum.AutomaticSize.Y,Size=UD(1,0,0,0),LayoutOrder=1,Parent=EK})
+new("UIPadding",{PaddingTop=UDim.new(0,12),PaddingBottom=UDim.new(0,10),PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12),Parent=En})
+new("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=En})
+local ER=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,22),LayoutOrder=1,Parent=En})
+K(ER,"Shot Cooldown",{Size=UD(.4,0,1,0),TextSize=15})
+K(ER,string.format("Server-enforced (%.1fs to %.1fs)",AW.MinCooldown,AW.MaxCooldown),{Position=UDim2.fromScale(.38,0),Size=UDim2.fromScale(.45,1),Color=C.dim,TextSize=11})
+W.cdVal=K(ER,"1.0s",{Position=UDim2.fromScale(.8,0),Size=UDim2.fromScale(.2,1),Align=Enum.TextXAlignment.Right,TextSize=15})
+local Eo=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,38),LayoutOrder=2,Parent=En})
+local HG=btn(Eo,"-",{Size=Uq(36,36),Position=Uq(0,1)})
+local HR=btn(Eo,"+",{Size=Uq(36,36),Position=UD(1,-36,0,1)})
+local BE=new("Frame",{BackgroundColor3=C.field,BorderSizePixel=0,Position=UD(0,46,.5,-3),Size=UD(1,-92,0,6),Parent=Eo})
 E(BE,3)
 W.cdFill=new("Frame",{BackgroundColor3=C.text,BorderSizePixel=0,Size=UD(0,0,1,0),Parent=BE})
 E(W.cdFill,3)
-W.cdKnob=new("Frame",{BackgroundColor3=C.text,AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=UF(10,22),BorderSizePixel=0,Parent=BE})
+W.cdKnob=new("Frame",{BackgroundColor3=C.text,AnchorPoint=Vector2.new(.5,.5),Position=UD(0,0,.5,0),Size=Uq(10,22),BorderSizePixel=0,Parent=BE})
 E(W.cdKnob,3)
-local HJ=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(0,46,0,0),Size=UD(1,-92,1,0),Parent=Em})
+local HH=new("TextButton",{Text="",BackgroundTransparency=1,Position=UD(0,46,0,0),Size=UD(1,-92,1,0),Parent=Eo})
 local function Aj(v)
-J.cooldown=math.floor(math.clamp(v,AX.MinCooldown,AX.MaxCooldown)*10+0.5)/10
+I.cooldown=math.floor(math.clamp(v,AW.MinCooldown,AW.MaxCooldown)*10+0.5)/10
 AG()
 end
-HI.MouseButton1Click:Connect(function() Aj(J.cooldown - 0.1) end)
-HV.MouseButton1Click:Connect(function() Aj(J.cooldown+0.1) end)
-B_(HJ,function(pos)
+HG.MouseButton1Click:Connect(function() Aj(I.cooldown - 0.1) end)
+HR.MouseButton1Click:Connect(function() Aj(I.cooldown+0.1) end)
+Ba(HH,function(pos)
 local f=math.clamp((pos.X - BE.AbsolutePosition.X)/math.max(BE.AbsoluteSize.X,1),0,1)
-Aj(AX.MinCooldown+(AX.MaxCooldown - AX.MinCooldown)*f)
-end,EI)
-local Al=new("Frame",{Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UF(250,270),BackgroundColor3=Uq(16,16,18),BorderSizePixel=0,ZIndex=50,Parent=gui})
+Aj(AW.MinCooldown+(AW.MaxCooldown - AW.MinCooldown)*f)
+end,EK)
+local Al=new("Frame",{Visible=false,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=Uq(250,270),BackgroundColor3=Ux(16,16,18),BorderSizePixel=0,ZIndex=50,Parent=gui})
 E(Al,8) O(Al)
-K(Al,"Color Picker",{Position=UF(14,8),Size=UD(1,-60,0,24),TextSize=15})
-local Ge=btn(Al,"X",{Size=UF(28,28),Position=UD(1,-38,0,8)})
-local Bl=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,42),Size=UD(1,-28,0,130),BorderSizePixel=0,BackgroundColor3=Color3.new(1,0,0),ClipsDescendants=true,Parent=Al})
-E(Bl,4)
-local wf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Bl})
+K(Al,"Color Picker",{Position=Uq(14,8),Size=UD(1,-60,0,24),TextSize=15})
+local Gf=btn(Al,"X",{Size=Uq(28,28),Position=UD(1,-38,0,8)})
+local Bm=new("TextButton",{Text="",AutoButtonColor=false,Position=Uq(14,42),Size=UD(1,-28,0,130),BorderSizePixel=0,BackgroundColor3=Color3.new(1,0,0),ClipsDescendants=true,Parent=Al})
+E(Bm,4)
+local wf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Bm})
 new("UIGradient",{Transparency=NumberSequence.new(0,1),Parent=wf})
-local bf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(0,0,0),Parent=Bl})
+local bf=new("Frame",{Size=UDim2.fromScale(1,1),BorderSizePixel=0,BackgroundColor3=Color3.new(0,0,0),Parent=Bm})
 new("UIGradient",{Rotation=90,Transparency=NumberSequence.new(1,0),Parent=bf})
-local Fk=new("Frame",{Size=UF(12,12),BackgroundTransparency=1,Parent=Bl})
-E(Fk,6) O(Fk,Color3.new(1,1,1),2)
-local CW=new("TextButton",{Text="",AutoButtonColor=false,Position=UF(14,182),Size=UD(1,-28,0,18),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Al})
+local Fl=new("Frame",{Size=Uq(12,12),BackgroundTransparency=1,Parent=Bm})
+E(Fl,6) O(Fl,Color3.new(1,1,1),2)
+local CW=new("TextButton",{Text="",AutoButtonColor=false,Position=Uq(14,182),Size=UD(1,-28,0,18),BorderSizePixel=0,BackgroundColor3=Color3.new(1,1,1),Parent=Al})
 E(CW,4)
 new("UIGradient",{Color=ColorSequence.new({
 ColorSequenceKeypoint.new(0,Color3.fromHSV(0,1,1)),ColorSequenceKeypoint.new(1/6,Color3.fromHSV(1/6,1,1)),
 ColorSequenceKeypoint.new(2/6,Color3.fromHSV(2/6,1,1)),ColorSequenceKeypoint.new(3/6,Color3.fromHSV(3/6,1,1)),
 ColorSequenceKeypoint.new(4/6,Color3.fromHSV(4/6,1,1)),ColorSequenceKeypoint.new(5/6,Color3.fromHSV(5/6,1,1)),
 ColorSequenceKeypoint.new(1,Color3.fromHSV(0,1,1))}),Parent=CW})
-local EP=new("Frame",{Size=UD(0,4,1,4),Position=UD(0,0,0,-2),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=CW})
-E(EP,2) O(EP,Color3.new(0,0,0),1)
-local EQ=new("Frame",{Position=UF(14,214),Size=UF(40,40),BorderSizePixel=0,Parent=Al})
-E(EQ,6) O(EQ)
-local Gf=K(Al,"#FFFFFF",{Position=UF(64,214),Size=UD(1,-78,0,40),TextSize=16})
+local ES=new("Frame",{Size=UD(0,4,1,4),Position=UD(0,0,0,-2),BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,Parent=CW})
+E(ES,2) O(ES,Color3.new(0,0,0),1)
+local ET=new("Frame",{Position=Uq(14,214),Size=Uq(40,40),BorderSizePixel=0,Parent=Al})
+E(ET,6) O(ET)
+local Gg=K(Al,"#FFFFFF",{Position=Uq(64,214),Size=UD(1,-78,0,40),TextSize=16})
 local CM,ph,ps,pv="body",0,0,1
-local function DF(key,c)
-local d=J[key]
+local function DH(key,c)
+local d=I[key]
 d.color,d.colorSet=c,true
-J.preset=nil
+I.preset=nil
 AG()
 end
-local function Bm()
+local function Bn()
 local c=Color3.fromHSV(ph,ps,pv)
-Bl.BackgroundColor3=Color3.fromHSV(ph,1,1)
-Fk.Position=UD(ps,-6,1 - pv,-6)
-EP.Position=UD(ph,-2,0,-2)
-EQ.BackgroundColor3=c
-Gf.Text="#" .. c:ToHex():upper()
+Bm.BackgroundColor3=Color3.fromHSV(ph,1,1)
+Fl.Position=UD(ps,-6,1 - pv,-6)
+ES.Position=UD(ph,-2,0,-2)
+ET.BackgroundColor3=c
+Gg.Text="#" .. c:ToHex():upper()
 end
-local function DP()
-DF(CM,Color3.fromHSV(ph,ps,pv))
-Bm()
+local function DQ()
+DH(CM,Color3.fromHSV(ph,ps,pv))
+Bn()
 end
-B_(Bl,function(pos)
-ps=math.clamp((pos.X - Bl.AbsolutePosition.X)/Bl.AbsoluteSize.X,0,1)
-pv=1 - math.clamp((pos.Y - Bl.AbsolutePosition.Y)/Bl.AbsoluteSize.Y,0,1)
-DP()
+Ba(Bm,function(pos)
+ps=math.clamp((pos.X - Bm.AbsolutePosition.X)/Bm.AbsoluteSize.X,0,1)
+pv=1 - math.clamp((pos.Y - Bm.AbsolutePosition.Y)/Bm.AbsoluteSize.Y,0,1)
+DQ()
 end)
-B_(CW,function(pos)
+Ba(CW,function(pos)
 ph=math.clamp((pos.X - CW.AbsolutePosition.X)/CW.AbsoluteSize.X,0,.999)
-DP()
+DQ()
 end)
-Ge.MouseButton1Click:Connect(function() Al.Visible=false end)
-local function ER(key)
+Gf.MouseButton1Click:Connect(function() Al.Visible=false end)
+local function EU(key)
 CM=key
-ph,ps,pv=J[key].color:ToHSV()
-Bm()
+ph,ps,pv=I[key].color:ToHSV()
+Bn()
 Al.Visible=true
 end
-local function CN(CE,key,N)
-local sec,Dc=Cl(CE,N)
+local function CN(CD,key,M)
+local sec,De=Cm(CD,M)
 local w=W[key]
-w.note=Dc
+w.note=De
 local r1=row(sec,"Color",2)
 local box=new("Frame",{BackgroundColor3=C.field,Size=UD(0,112,1,0),Parent=r1})
 E(box,5) O(box)
-w.sw=new("TextButton",{Text="",AutoButtonColor=false,Position=UD(0,6,.5,-11),Size=UF(22,22),BorderSizePixel=0,Parent=box})
+w.sw=new("TextButton",{Text="",AutoButtonColor=false,Position=UD(0,6,.5,-11),Size=Uq(22,22),BorderSizePixel=0,Parent=box})
 E(w.sw,4) O(w.sw)
-w.hex=new("TextBox",{Text="",PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=DH,TextSize=13,TextColor3=C.text,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Position=UD(0,34,0,0),Size=UD(1,-38,1,0),Parent=box})
+w.hex=new("TextBox",{Text="",PlaceholderText="#RRGGBB",ClearTextOnFocus=false,Font=DR,TextSize=13,TextColor3=C.text,BackgroundTransparency=1,TextXAlignment=Enum.TextXAlignment.Left,Position=UD(0,34,0,0),Size=UD(1,-38,1,0),Parent=box})
 local sc=new("ScrollingFrame",{BackgroundTransparency=1,BorderSizePixel=0,Position=UD(0,120,0,0),Size=UD(1,-120,1,0),ScrollBarThickness=0,CanvasSize=UD(),AutomaticCanvasSize=Enum.AutomaticSize.X,ScrollingDirection=Enum.ScrollingDirection.X,Parent=r1})
 new("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,Padding=UDim.new(0,5),VerticalAlignment=Enum.VerticalAlignment.Center,Parent=sc})
-for i,hx in ipairs(FD) do
-local s=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.fromHex(hx),Size=UF(24,24),BorderSizePixel=0,LayoutOrder=i,Parent=sc})
+for i,hx in ipairs(FF) do
+local s=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.fromHex(hx),Size=Uq(24,24),BorderSizePixel=0,LayoutOrder=i,Parent=sc})
 E(s,5)
-s.MouseButton1Click:Connect(function() DF(key,Color3.fromHex(hx)) end)
+s.MouseButton1Click:Connect(function() DH(key,Color3.fromHex(hx)) end)
 end
-w.sw.MouseButton1Click:Connect(function() ER(key) end)
+w.sw.MouseButton1Click:Connect(function() EU(key) end)
 w.hex.FocusLost:Connect(function()
 local t=w.hex.Text:gsub("#",""):gsub("%s","")
 local ok,c=pcall(Color3.fromHex,t)
-if ok and #t==6 then DF(key,c) else Bd() end
+if ok and #t==6 then DH(key,c) else Be() end
 end)
 local r2=row(sec,"Texture ID",3)
-w.tex=new("TextBox",{Text="",PlaceholderText="Default mask (Image or Decal ID)",PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=DH,TextSize=12,TextColor3=C.text,BackgroundColor3=C.field,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-68,1,0),Parent=r2})
+w.tex=new("TextBox",{Text="",PlaceholderText="Default mask (Image or Decal ID)",PlaceholderColor3=C.dim,ClearTextOnFocus=false,Font=DR,TextSize=12,TextColor3=C.text,BackgroundColor3=C.field,BorderSizePixel=0,TextXAlignment=Enum.TextXAlignment.Left,Size=UD(1,-68,1,0),Parent=r2})
 E(w.tex,5) O(w.tex)
 new("UIPadding",{PaddingLeft=UDim.new(0,8),Parent=w.tex})
 local clr=btn(r2,"Clear",{Size=UD(0,60,1,0),Position=UD(1,-60,0,0)})
 w.tex.FocusLost:Connect(function()
-J[key].tex=w.tex.Text:match("%d+") or ""
-J.preset=nil
+I[key].tex=w.tex.Text:match("%d+") or ""
+I.preset=nil
 AG()
 end)
-clr.MouseButton1Click:Connect(function() J[key].tex="" AG() end)
+clr.MouseButton1Click:Connect(function() I[key].tex="" AG() end)
 local r3=row(sec,"Material",4)
-w.mat=Dy(r3,function(d)
-J[key].mat=Dz(Eq,J[key].mat,d)
-J.preset=nil
+w.mat=EA(r3,function(d)
+I[key].mat=EB(Es,I[key].mat,d)
+I.preset=nil
 AG()
 end,UD(),UD(1,0,1,0))
 end
 CN("Body","body",2)
 CN("Core","core",3)
 do
-local sec,Dc=Cl("Scope Colors",4)
-W.scope={note=Dc,btns={}}
-local EA=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,144),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(1/6,-5,0,30),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EA})
-local function HK(AN,N,bg,Bi)
-local b=btn(EA,Bi,{LayoutOrder=N,bg=bg,TextSize=11})
-W.scope.btns[AN]=b:FindFirstChildOfClass("UIStroke")
+local sec,De=Cm("Scope Colors",4)
+W.scope={note=De,btns={}}
+local EC=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,144),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(1/6,-5,0,30),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EC})
+local function HI(Aa,M,bg,Bj)
+local b=btn(EC,Bj,{LayoutOrder=M,bg=bg,TextSize=11})
+W.scope.btns[Aa]=b:FindFirstChildOfClass("UIStroke")
 b.MouseButton1Click:Connect(function()
-J.scopeColor=AN=="NONE" and "" or AN
-J.preset=nil
+I.scopeColor=Aa=="NONE" and "" or Aa
+I.preset=nil
 AG()
 end)
 end
-HK("NONE",1,C.field,"OFF")
-for i,n in ipairs(Df) do HK(n,i+1,AI[n].color,"") end
+HI("NONE",1,C.field,"OFF")
+for i,n in ipairs(Dh) do HI(n,i+1,AI[n].color,"") end
 local sr=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=3,Parent=sec})
 W.scope.solidT=BC(sr,true,function(v)
-J.solid=v
+I.solid=v
 AG()
 end,{Position=UD(0,0,.5,-15)})
-K(sr,"Plain colour on the weapon (no pattern)",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
+K(sr,"Plain colour on the weapon (no pattern)",{Position=Uq(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
 local pr=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,34),LayoutOrder=4,Parent=sec})
 W.scope.plasticT=BC(pr,false,function(v)
-J.plastic=v
+I.plastic=v
 AG()
 end,{Position=UD(0,0,.5,-15)})
-K(pr,"Hidden / see-through weapon",{Position=UF(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
+K(pr,"Hidden / see-through weapon",{Position=Uq(62,0),Size=UD(1,-62,1,0),Color=C.dim,TextSize=12})
 end
 do
-local sec,Dc=Cl("Ready Textures",5)
-W.tex={note=Dc,btns={},tiles={}}
-local Gg=math.ceil(#AS/2)
-local EA=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gg*58),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(.5,-4,0,52),CellPadding=UF(8,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EA})
-for i,t in ipairs(AS) do
-local b=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,LayoutOrder=i,Parent=EA})
+local sec,De=Cm("Ready Textures",5)
+W.tex={note=De,btns={},tiles={}}
+local Gh=math.ceil(#AR/2)
+local EC=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gh*58),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(.5,-4,0,52),CellPadding=Uq(8,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EC})
+for i,t in ipairs(AR) do
+local b=new("TextButton",{Text="",AutoButtonColor=false,BackgroundColor3=Color3.new(1,1,1),BorderSizePixel=0,LayoutOrder=i,Parent=EC})
 E(b,7)
 new("UIGradient",{Color=ColorSequence.new(t.c1,t.c2),Rotation=35,Parent=b})
 W.tex.btns[t.id]=O(b)
 W.tex.tiles[t.id]=b
-local nm=K(b,t.n,{Position=UF(8,6),Size=UD(1,-16,0,18),TextSize=13})
+local nm=K(b,t.n,{Position=Uq(8,6),Size=UD(1,-16,0,18),TextSize=13})
 nm.TextStrokeTransparency=0.4
-local HW=K(b,t.id,{Position=UF(8,28),Size=UD(1,-16,0,16),TextSize=10})
-HW.TextStrokeTransparency=0.5
+local HS=K(b,t.id,{Position=Uq(8,28),Size=UD(1,-16,0,16),TextSize=10})
+HS.TextStrokeTransparency=0.5
 b.MouseButton1Click:Connect(function()
-local d=J.body
+local d=I.body
 d.tex,d.mat,d.colorSet=t.id,"Default",false
-J.core.tex=""
-J.scopeColor=""
-J.preset=nil
+I.core.tex=""
+I.scopeColor=""
+I.preset=nil
 AG()
 end)
 end
 end
 do
-local function GQ(CE,N,Gc,Gg,AE)
-local sec,Dc=Cl(CE,N)
-Dc.Text="selected item"
-local EA=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gg*48),LayoutOrder=2,Parent=sec})
-new("UIGridLayout",{CellSize=UD(1/Gc,-5,0,42),CellPadding=UF(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EA})
+local function GR(CD,M,Gd,Gh,AE)
+local sec,De=Cm(CD,M)
+De.Text="selected item"
+local EC=new("Frame",{BackgroundTransparency=1,Size=UD(1,0,0,Gh*48),LayoutOrder=2,Parent=sec})
+new("UIGridLayout",{CellSize=UD(1/Gd,-5,0,42),CellPadding=Uq(6,6),SortOrder=Enum.SortOrder.LayoutOrder,Parent=EC})
 for i,l in ipairs(AE) do
-local b=btn(EA,"",{LayoutOrder=i})
-local t=K(b,l[1],{Size=UD(1,-4,0,34),Position=UF(2,0),Align=Enum.TextXAlignment.Center})
+local b=btn(EC,"",{LayoutOrder=i})
+local t=K(b,l[1],{Size=UD(1,-4,0,34),Position=Uq(2,0),Align=Enum.TextXAlignment.Center})
 t.TextScaled=true
 new("Frame",{BackgroundColor3=Color3.fromHex(l[2]),BorderSizePixel=0,Position=UD(0,0,1,-5),Size=UD(1,0,0,5),Parent=b})
 b.MouseButton1Click:Connect(function()
-if not J then I.Text="Pick an item first" return end
-J.scopeColor,J.preset,J.core.tex="",nil,""
-J.body.tex,J.body.mat,J.body.colorSet=l[3],"Default",false
+if not I then J.Text="Pick an item first" return end
+I.scopeColor,I.preset,I.core.tex="",nil,""
+I.body.tex,I.body.mat,I.body.colorSet=l[3],"Default",false
 AG()
 end)
 end
 end
-GQ("Broom Textures",6,4,2,{
+GR("Broom Textures",6,4,2,{
 {"Lime","3CD02A","104437472764242"},{"Ice Blue","6AB6F0","126412563030728"},
 {"Pink Kitty","FF7FB8","86455199887917"},{"Egypt","E0A92E","136986804955130"},
 {"Candy Blue","2F6FE0","125024384568496"},{"Shiny Gold","F1C75A","101383258539327"},
 {"Starry Gold","1830A8","116904316378100"},{"Snowman","BFE4F7","122628158301623"}})
-GQ("C4 Textures",7,5,2,{
+GR("C4 Textures",7,5,2,{
 {"Starry Gold","1830A8","102292839957728"},{"Lime","5CD535","125742465532490"},
 {"Snowman","BFE4F7","111747285388398"},{"Midas Green","1E8C4A","115785730265919"},
 {"Green Black","0F5A32","91866262913387"},{"Purple Gold","7B4FC8","128349867705217"},
 {"Kitty","FF7FB8","85669436514953"},{"Egypt","E0A92E","134703304774187"},
 {"Red Silver","D02A3A","81352833478713"},{"Candy Pink","F59AB8","94668114517132"}})
 end
-local En=K(gui,"A SELECT    L1 / R1 COOLDOWN    X SPIN    RS ROTATE    B CLOSE",{Visible=false,AnchorPoint=Vector2.new(.5,1),Position=UD(.5,0,1,-8),Size=UF(520,24),Align=Enum.TextXAlignment.Center,TextSize=14})
-En.Visible=false
-En.AnchorPoint=Vector2.new(.5,1)
-local Dd=btn(gui,"FLUX",{Size=UF(50,34),Position=UD(0,8,.5,70),TextSize=12})
-function Bd()
-if not J then return end
+local Ep=K(gui,"A SELECT    L1 / R1 COOLDOWN    X SPIN    RS ROTATE    B CLOSE",{Visible=false,AnchorPoint=Vector2.new(.5,1),Position=UD(.5,0,1,-8),Size=Uq(520,24),Align=Enum.TextXAlignment.Center,TextSize=14})
+Ep.Visible=false
+Ep.AnchorPoint=Vector2.new(.5,1)
+local Df=btn(gui,"FLUX",{Size=Uq(50,34),Position=UD(0,8,.5,70),TextSize=12})
+function Be()
+if not I then return end
 for _,key in ipairs({"body","core"}) do
-local d,w=J[key],W[key]
-local BO=d.mat~="Default"
+local d,w=I[key],W[key]
+local BN=d.mat~="Default"
 w.sw.BackgroundColor3=d.color
 w.hex.Text="#" .. d.color:ToHex():upper()
-w.tex.TextEditable=not BO
-w.tex.Text=BO and "" or d.tex
-w.tex.PlaceholderText=BO and "Hidden while material is active" or "Default mask (Image or Decal ID)"
+w.tex.TextEditable=not BN
+w.tex.Text=BN and "" or d.tex
+w.tex.PlaceholderText=BN and "Hidden while material is active" or "Default mask (Image or Decal ID)"
 w.mat.Text=d.mat
 if key=="body" then
-w.note.Text=BO and ("Texture hidden: " .. d.mat) or ""
+w.note.Text=BN and ("Texture hidden: " .. d.mat) or ""
 else
 w.note.Text="Tinted finish (shared mesh)"
 end
 end
-local f=(J.cooldown - AX.MinCooldown)/(AX.MaxCooldown - AX.MinCooldown)
-W.cdVal.Text=string.format("%.1fs",J.cooldown)
+local f=(I.cooldown - AW.MinCooldown)/(AW.MaxCooldown - AW.MinCooldown)
+W.cdVal.Text=string.format("%.1fs",I.cooldown)
 W.cdFill.Size=UD(f,0,1,0)
 W.cdKnob.Position=UD(f,0,.5,0)
-W.beam.Text=J.beam
-W.beamBar.BackgroundColor3=Es(J)
-W.beamBar.Size=UD(1,-12,0,math.clamp(math.floor(2*(Cn[J.beam] or 1)+0.5),1,7))
+W.beam.Text=I.beam
+W.beamBar.BackgroundColor3=Eu(I)
+W.beamBar.Size=UD(1,-12,0,math.clamp(math.floor(2*(Co[I.beam] or 1)+0.5),1,7))
 for n,st in pairs(W.presets) do
-st.Color=(J.preset==n) and C.text or C.stroke
-st.Thickness=(J.preset==n) and 2 or 1
+st.Color=(I.preset==n) and C.text or C.stroke
+st.Thickness=(I.preset==n) and 2 or 1
 end
 for n,st in pairs(W.scope.btns) do
-local on=(n=="NONE" and J.scopeColor=="") or J.scopeColor==n
+local on=(n=="NONE" and I.scopeColor=="") or I.scopeColor==n
 st.Color=on and C.text or C.stroke
 st.Thickness=on and 2 or 1
 end
-W.scope.plasticT.set(J.plastic)
-W.scope.solidT.set(J.solid~=false)
-local Eo
-for _,t in ipairs(AS) do
-local on=J.body.tex==t.id and J.scopeColor=="" and J.body.mat=="Default" and not J.body.colorSet
+W.scope.plasticT.set(I.plastic)
+W.scope.solidT.set(I.solid~=false)
+local Eq
+for _,t in ipairs(AR) do
+local on=I.body.tex==t.id and I.scopeColor=="" and I.body.mat=="Default" and not I.body.colorSet
 W.tex.btns[t.id].Color=on and C.text or C.stroke
 W.tex.btns[t.id].Thickness=on and 2 or 1
-if on then Eo=t.n end
+if on then Eq=t.n end
 end
-W.tex.note.Text=Eo or "Tap one to apply"
-GA.Text=(u and u.Name or "No item") .. CR
-W.scope.note.Text=J.scopeColor~="" and (J.scopeColor:gsub("_"," ")) or "Scope skin / solid colour on other items"
-local Fl=AK and sig(J)==sig(AK)
-FP.Text=Fl and "SAVED" or "MODIFIED"
-FP.TextColor3=Fl and C.dim or C.text
-CG.Text=Fl and "Applied" or ("Apply to " .. (u and u.Name or "weapon"))
-CG.BackgroundColor3=Fl and C.field or Color3.new(1,1,1)
-CG.TextColor3=Fl and C.dim or Color3.new(0,0,0)
-CE.Text=u and u.Name:upper() or "FLUXSCOPE"
+W.tex.note.Text=Eq or "Tap one to apply"
+GB.Text=(V and V.Name or "No item") .. CR
+W.scope.note.Text=I.scopeColor~="" and (I.scopeColor:gsub("_"," ")) or "Scope skin / solid colour on other items"
+local Fm=AK and sig(I)==sig(AK)
+FR.Text=Fm and "SAVED" or "MODIFIED"
+FR.TextColor3=Fm and C.dim or C.text
+CF.Text=Fm and "Applied" or ("Apply to " .. (V and V.Name or "weapon"))
+CF.BackgroundColor3=Fm and C.field or Color3.new(1,1,1)
+CF.TextColor3=Fm and C.dim or Color3.new(0,0,0)
+CD.Text=V and V.Name:upper() or "FLUXSCOPE"
 end
 function AG()
-Bd()
-if AA.model then pcall(AJ,AA.model,J) end
+Be()
+if AA.model then pcall(AJ,AA.model,I) end
 end
-local function De()
+local function Dg()
 if AA.model then AA.model:Destroy() AA.model=nil end
 end
 local function Ad()
-De()
-if not u then return end
-pcall(Ab,u)
-local BB
-pcall(function() u.Archivable=true BB=u:Clone() end)
-if not BB then return end
-local FB={}
-for _,d in ipairs(BB:GetDescendants()) do
+Dg()
+if not V then return end
+pcall(Ab,V)
+local BA
+pcall(function() V.Archivable=true BA=V:Clone() end)
+if not BA then return end
+local FD={}
+for _,d in ipairs(BA:GetDescendants()) do
 if d:IsA("LuaSourceContainer") or d:IsA("Sound") or d:IsA("Humanoid") or d:IsA("Animator") or d:IsA("AnimationController") then
-table.insert(FB,d)
+table.insert(FD,d)
 end
 end
-for _,d in ipairs(FB) do d:Destroy() end
-local Aa=Instance.new("Model")
-if BB:IsA("BasePart") then
-BB.Parent=Aa
+for _,d in ipairs(FD) do d:Destroy() end
+local A_=Instance.new("Model")
+if BA:IsA("BasePart") then
+BA.Parent=A_
 else
-for _,c in ipairs(BB:GetChildren()) do c.Parent=Aa end
-BB:Destroy()
+for _,c in ipairs(BA:GetChildren()) do c.Parent=A_ end
+BA:Destroy()
 end
-for _,d in ipairs(Aa:GetDescendants()) do
+for _,d in ipairs(A_:GetDescendants()) do
 if d:IsA("BasePart") then d.Anchored=true d.CanCollide=false d.Massless=true end
 end
-Aa.Parent=EN
-local ok,cf,CF=pcall(function() return Aa:GetBoundingBox() end)
-if not ok then Aa:Destroy() return end
-Aa.WorldPivot=cf
-Aa:PivotTo(CFrame.new())
-local EL=math.max(CF.Magnitude/2,0.5)
-local Ew=EL/math.tan(math.rad(EM.FieldOfView/2))*1.1
-EM.CFrame=CFrame.lookAt(Vector3.new(0,0,Ew),Vector3.zero)
-AA.base=CF.Z>CF.X and math.rad(90) or 0
+A_.Parent=EQ
+local ok,cf,CE=pcall(function() return A_:GetBoundingBox() end)
+if not ok then A_:Destroy() return end
+A_.WorldPivot=cf
+A_:PivotTo(CFrame.new())
+local EO=math.max(CE.Magnitude/2,0.5)
+local Ey=EO/math.tan(math.rad(EP.FieldOfView/2))*1.1
+EP.CFrame=CFrame.lookAt(Vector3.new(0,0,Ey),Vector3.zero)
+AA.base=CE.Z>CE.X and math.rad(90) or 0
 AA.yaw,AA.pitch=AA.base,0.1
-AA.model=Aa
+AA.model=A_
 end
-local Bh
-B_(vp,function(pos)
-if Bh then
-AA.yaw+=(pos.X - Bh.X)*0.012
-AA.pitch=math.clamp(AA.pitch+(pos.Y - Bh.Y)*0.012,-1.2,1.2)
+local Bi
+Ba(vp,function(pos)
+if Bi then
+AA.yaw+=(pos.X - Bi.X)*0.012
+AA.pitch=math.clamp(AA.pitch+(pos.Y - Bi.Y)*0.012,-1.2,1.2)
 end
-Bh=Vector2.new(pos.X,pos.Y)
-end,GJ,function() Bh=nil end)
-local DG
-local BM
-local BN=""
-local Fm=0
-local EB=0
-local function HX(dt)
-Fm+=dt
-if Fm>0.5 then
-Fm=0
-if SET.autoSwitch and Cq(u) and u.Parent~=H.Character and not Cq(AP) and AK and sig(J)==sig(AK) then
-local CS=Cs(false,nil)
-if CS and CS~=u and DQ(CS)>DQ(u) then
-BM(false,CS)
+Bi=Vector2.new(pos.X,pos.Y)
+end,GK,function() Bi=nil end)
+local DI
+local BL
+local BM=""
+local Fn=0
+local ED=0
+local function HT(dt)
+Fn+=dt
+if Fn>0.5 then
+Fn=0
+if SET.autoSwitch and Cr(V) and V.Parent~=H.Character and not Cr(AP) and AK and sig(I)==sig(AK) then
+local CS=Ct(false,nil)
+if CS and CS~=V and DS(CS)>DS(V) then
+BL(false,CS)
 Ad()
-I.Text="Weapon found." .. BN
+J.Text="Weapon found." .. BM
 AG()
 end
 end
-if not Cq(u) then
-local Ep=os.clock() - EB>3
-if Ep then EB=os.clock() end
+if not Cr(V) then
+local Er=os.clock() - ED>3
+if Er then ED=os.clock() end
 local t
 if next(MM.last) then
-for _,e in ipairs(Bx(false)) do
+for _,e in ipairs(Bw(false)) do
 for id in pairs(MM.idsOf(e.inst)) do
 if MM.last[id] then t=e.inst break end
 end
 if t then break end
 end
 end
-t=t or Cs(Ep,CC)
+t=t or Ct(Er,CB)
 if t then
 AP=nil
-BM(false,t)
+BL(false,t)
 Ad()
-I.Text="Weapon found." .. BN
+J.Text="Weapon found." .. BM
 AG()
 end
 end
 end
 if not AA.model then return end
-if Aw and not Bh then AA.yaw+=dt*0.9 end
+if Av and not Bi then AA.yaw+=dt*0.9 end
 if UIS.GamepadEnabled then
-local ok,Gh=pcall(function() return UIS:GetGamepadState(Enum.UserInputType.Gamepad1) end)
+local ok,Gi=pcall(function() return UIS:GetGamepadState(Enum.UserInputType.Gamepad1) end)
 if ok then
-for _,s in ipairs(Gh) do
+for _,s in ipairs(Gi) do
 if s.KeyCode==Enum.KeyCode.Thumbstick2 then
 AA.yaw+=s.Position.X*dt*3
 AA.pitch=math.clamp(AA.pitch - s.Position.Y*dt*2,-1.2,1.2)
@@ -3938,45 +3828,45 @@ end
 end
 AA.model:PivotTo(CFrame.Angles(0,AA.yaw,0)*CFrame.Angles(AA.pitch,0,0))
 end
-function BM(CP,Fn)
+function BL(CP,Fo)
 CR=""
-if Fn then
-u=Fn
-elseif Cq(AP) then
-u=AP
+if Fo then
+V=Fo
+elseif Cr(AP) then
+V=AP
 else
 AP=nil
-u=Cs(CP,CC)
+V=Ct(CP,CB)
 end
-BN=""
-if u then
-CC=An(u.Name)
-MM.last=MM.idsOf(u)
-Ab(u)
-local b,c=Ct(u)
-local AT=""
-for _,d in ipairs(AU(u)) do
+BM=""
+if V then
+CB=An(V.Name)
+MM.last=MM.idsOf(V)
+Ab(V)
+local b,c=Cu(V)
+local AS=""
+for _,d in ipairs(AT(V)) do
 if d:IsA("MeshPart") and d:GetAttribute("FluxScope") then
-AT=" [" .. d:GetAttribute("FluxScope") .. "]"
+AS=" [" .. d:GetAttribute("FluxScope") .. "]"
 break
 end
 end
-BN=string.format(" (%d body / %d core parts)%s",#b,#c,AT)
-local def=AO(u)
-AK=Q[CC] and Ca(Q[CC]) or def
+BM=string.format(" (%d body / %d core parts)%s",#b,#c,AS)
+local def=AO(V)
+AK=Q[CB] and Ca(Q[CB]) or def
 else
 AK=AO(nil)
 end
-J=Ca(AK)
+I=Ca(AK)
 end
-local function GR(dir)
-local AE=Bx(true)
+local function GS(dir)
+local AE=Bw(true)
 if #AE==0 then
-I.Text="No items found. Equip something first."
+J.Text="No items found. Equip something first."
 return
 end
 table.sort(AE,function(a,b)
-local ra,rb=Bw[a.src],Bw[b.src]
+local ra,rb=Bv[a.src],Bv[b.src]
 if ra~=rb then return ra>rb end
 local na,nb=a.inst.Name:lower(),b.inst.Name:lower()
 if na~=nb then return na<nb end
@@ -3984,39 +3874,39 @@ return a.ord<b.ord
 end)
 local idx=0
 for i,e in ipairs(AE) do
-if e.inst==u then idx=i break end
+if e.inst==V then idx=i break end
 end
 if idx==0 and dir<0 then idx=1 end
 idx=(idx - 1+dir)%#AE+1
-local Fa=AE[idx]
-AP=Fa.inst
-BM(false,AP)
+local Fc=AE[idx]
+AP=Fc.inst
+BL(false,AP)
 CR=string.format("  %d/%d",idx,#AE)
 Ad()
 AG()
-I.Text=string.format("%s [%s]%s",Fa.inst.Name,Fa.src,BN)
+J.Text=string.format("%s [%s]%s",Fc.inst.Name,Fc.src,BM)
 end
-local function BG()
-BM(true)
+local function BB()
+BL(true)
 Ad()
 Ak.Visible=true
-En.Visible=UIS.GamepadEnabled
-I.Text=u and ("Ready." .. BN) or "Waiting for your weapon... (use the < > arrows)"
+Ep.Visible=UIS.GamepadEnabled
+J.Text=V and ("Ready." .. BM) or "Waiting for your weapon... (use the < > arrows)"
 AG()
-if not DG then DG=AB.RenderStepped:Connect(HX) end
+if not DI then DI=AB.RenderStepped:Connect(HT) end
 end
-local function Fo()
+local function Fp()
 Ak.Visible=false
 AQ.Visible=false
 Al.Visible=false
-En.Visible=false
-if DG then DG:Disconnect() DG=nil end
+Ep.Visible=false
+if DI then DI:Disconnect() DI=nil end
 end
-local function Fp() if Ak.Visible then Fo() else BG() end end
-FO.MouseButton1Click:Connect(Fo)
-Dd.MouseButton1Click:Connect(function()
+local function Fq() if Ak.Visible then Fp() else BB() end end
+FQ.MouseButton1Click:Connect(Fp)
+Df.MouseButton1Click:Connect(function()
 if BR.moved then BR.moved=false return end
-Fp()
+Fq()
 end)
 BR.mid={}
 task.spawn(function()
@@ -4056,122 +3946,122 @@ end
 end
 end
 if not st then return end
-local Bp=sm and d.Parent or d
+local B_=sm and d.Parent or d
 local AC=d:FindFirstAncestorOfClass("Model")
 if d:IsA("Model") then AC=d end
 for _,w in ipairs({0,0.15,0.4,0.8}) do
 if w>0 then task.wait(w) end
 if AC and #AC:GetDescendants()<40 then pcall(AJ,AC,st,true)
-elseif Bp:IsA("BasePart") then pcall(CQ,Bp,st.body,st) end
+elseif B_:IsA("BasePart") then pcall(CQ,B_,st.body,st) end
 end
 end)
 BR.drag(Ak,CT)
-BR.drag(Dd,Dd)
+BR.drag(Df,Df)
 task.defer(function()
 if SET.theme~="Black" then BR.applyTheme(SET.theme) end
 if SET.broom then BR.enable(true) end
 pcall(makefolder,"FluxFonts")
 if SET.sky~="" then task.spawn(BR.skySet,SET.sky) end
-if SET.shader then pcall(AM) end
+if SET.shader then pcall(AN) end
 if SET.snow then BR.snow(true) end
 if SET.sakura then pcall(BR.sakura,true) end
 if SET.xmas then pcall(BR.xmasFx,true) end
 if SET.font~="" then BR.setFont(SET.font) elseif SET.fontScale~=1 then BR.fontAll() end
 end)
-Eh.MouseButton1Click:Connect(function() GR(-1) end)
-Ei.MouseButton1Click:Connect(function() GR(1) end)
-Dq.MouseButton1Click:Connect(function()
+Ej.MouseButton1Click:Connect(function() GS(-1) end)
+Ek.MouseButton1Click:Connect(function() GS(1) end)
+Ds.MouseButton1Click:Connect(function()
 Al.Visible=false
 AQ.Visible=true
 end)
-E_.MouseButton1Click:Connect(function() AQ.Visible=false end)
-Db.MouseButton1Click:Connect(function()
-Aw=not Aw
-Db.Text=Aw and "Auto Spin: ON" or "Auto Spin"
+Ec.MouseButton1Click:Connect(function() AQ.Visible=false end)
+Dd.MouseButton1Click:Connect(function()
+Av=not Av
+Dd.Text=Av and "Auto Spin: ON" or "Auto Spin"
 end)
-Fi.MouseButton1Click:Connect(function() AA.yaw,AA.pitch=AA.base,0.1 end)
-CG.MouseButton1Click:Connect(function()
-if not u or sig(J)==sig(AK) then return end
-AK=Ca(J)
-Q[An(u.Name)]=Ca(AK)
+Fj.MouseButton1Click:Connect(function() AA.yaw,AA.pitch=AA.base,0.1 end)
+CF.MouseButton1Click:Connect(function()
+if not V or sig(I)==sig(AK) then return end
+AK=Ca(I)
+Q[An(V.Name)]=Ca(AK)
 local idl={}
-for id in pairs(MM.idsOf(u)) do
-MM.ids[id]=An(u.Name)
+for id in pairs(MM.idsOf(V)) do
+MM.ids[id]=An(V.Name)
 idl[#idl+1]=id
 end
-Q[An(u.Name)].__ids=idl
-local AT
-for _,d in ipairs(AU(u)) do
-if d:IsA("MeshPart") and AD(d) then AT=d:GetAttribute("FluxScope") break end
+Q[An(V.Name)].__ids=idl
+local AS
+for _,d in ipairs(AT(V)) do
+if d:IsA("MeshPart") and AD(d) then AS=d:GetAttribute("FluxScope") break end
 end
-Q[An(u.Name)].__scope=AT
-if AT then
+Q[An(V.Name)].__scope=AS
+if AS then
 Q["gun"]=Ca(AK)
-Q["gun"].__scope=AT
+Q["gun"].__scope=AS
 Q["gundisplay"]=Ca(AK)
-Q["gundisplay"].__scope=AT
+Q["gundisplay"].__scope=AS
 end
 MM.persist()
-BR.log("Look applied: " .. u.Name .. (AT and (" [" .. AT .. "]") or ""))
-local ok=pcall(AJ,u,AK)
-By(AK.cooldown)
-I.Text=ok and ("Applied to " .. u.Name .. ".") or "Could not apply to the weapon."
-Bd()
+BR.log("Look applied: " .. V.Name .. (AS and (" [" .. AS .. "]") or ""))
+local ok=pcall(AJ,V,AK)
+Bx(AK.cooldown)
+J.Text=ok and ("Applied to " .. V.Name .. ".") or "Could not apply to the weapon."
+Be()
 end)
 function BR.reload()
-BM(false,Cq(AP) and AP or nil)
+BL(false,Cr(AP) and AP or nil)
 Ad()
 AG()
 end
-FR.MouseButton1Click:Connect(function()
-if not u then I.Text="No weapon found." return end
-pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",T:JSONEncode(enc(Q))) end end)
-local key,sc=An(u.Name),nil
-for _,d in ipairs(AU(u)) do
+FT.MouseButton1Click:Connect(function()
+if not V then J.Text="No weapon found." return end
+pcall(function() if writefile then writefile("FluxscopeLooks.backup.json",u:JSONEncode(enc(Q))) end end)
+local key,sc=An(V.Name),nil
+for _,d in ipairs(AT(V)) do
 if d:IsA("MeshPart") and AD(d) then sc=d:GetAttribute("FluxScope") break end
 end
-local Gi={}
-local function HL(k)
+local Gj={}
+local function HJ(k)
 if Q[k] then
-Gi[Q[k]]=true
+Gj[Q[k]]=true
 Q[k]=nil
 for id,kk in pairs(MM.ids) do if kk==k then MM.ids[id]=nil end end
 end
 end
-HL(key)
+HJ(key)
 if sc then
 for k,v in pairs(Q) do
-if type(v)=="table" and v.__scope==sc then HL(k) end
+if type(v)=="table" and v.__scope==sc then HJ(k) end
 end
 end
-for _,e in ipairs(CD) do
-if e.inst.Parent and (Gi[e.st] or (sc and e.st.__scope==sc)) then
+for _,e in ipairs(CC) do
+if e.inst.Parent and (Gj[e.st] or (sc and e.st.__scope==sc)) then
 local ok,d=pcall(AO,e.inst)
 pcall(AJ,e.inst,ok and d or AO(nil))
 end
 end
 for k,v in pairs(BR.mid) do
-if Gi[v] then BR.mid[k]=nil end
+if Gj[v] then BR.mid[k]=nil end
 end
 MM.persist()
-pcall(BR.restoreAll,false,sc,u)
-local def=AO(u)
+pcall(BR.restoreAll,false,sc,V)
+local def=AO(V)
 AK=def
-J=Ca(def)
-pcall(AJ,u,def)
-By(def.cooldown)
-BR.log("Reset to original: " .. u.Name .. (sc and (" [" .. sc .. "]") or "") .. " (saved look deleted)")
-I.Text="Back to the original " .. u.Name .. ". Saved look deleted."
+I=Ca(def)
+pcall(AJ,V,def)
+Bx(def.cooldown)
+BR.log("Reset to original: " .. V.Name .. (sc and (" [" .. sc .. "]") or "") .. " (saved look deleted)")
+J.Text="Back to the original " .. V.Name .. ". Saved look deleted."
 AG()
 end)
 UIS.InputBegan:Connect(function(i,gp)
-if i.KeyCode==AX.OpenKey and not UIS:GetFocusedTextBox() then Fp() return end
+if i.KeyCode==AW.OpenKey and not UIS:GetFocusedTextBox() then Fq() return end
 if not Ak.Visible or UIS:GetFocusedTextBox() then return end
-if i.KeyCode==Enum.KeyCode.ButtonB then Fo()
-elseif i.KeyCode==Enum.KeyCode.ButtonR1 then Aj(J.cooldown+0.5)
-elseif i.KeyCode==Enum.KeyCode.ButtonL1 then Aj(J.cooldown - 0.5)
+if i.KeyCode==Enum.KeyCode.ButtonB then Fp()
+elseif i.KeyCode==Enum.KeyCode.ButtonR1 then Aj(I.cooldown+0.5)
+elseif i.KeyCode==Enum.KeyCode.ButtonL1 then Aj(I.cooldown - 0.5)
 elseif i.KeyCode==Enum.KeyCode.ButtonX then
-Aw=not Aw
-Db.Text=Aw and "Auto Spin: ON" or "Auto Spin"
+Av=not Av
+Dd.Text=Av and "Auto Spin: ON" or "Auto Spin"
 end
 end)

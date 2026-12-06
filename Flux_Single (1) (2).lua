@@ -213,6 +213,7 @@ for _,r in ipairs({
 "Shigure Scope|125273552391729|7a4fc2|1a1230|ff7ad8",
 "Pulse Scope|102825288638476|1a1a1a|7a7a84|b0b8c8",
 "Cherry Blossom|103000789105681|ffb7d0|2a2a30|ff9ec4",
+"Red Melody|70539419878347|e0384a|f4f4f6|e0384a",
 "Black White Silver|109526792070034|e8e8ee|2a2a30|f2f2f8",
 "Blue Silver|122441572419729|5f9df0|c0c4d0|5f9df0",
 "Gold Silver|101335183783205|f1c75a|c0c4d0|f1c75a",
@@ -3275,9 +3276,11 @@ local CL=0
 for _,d in ipairs(U:GetDescendants()) do
 if d:IsA("Script") then
 pcall(function() d.RunContext=Enum.RunContext.Client end)
+pcall(function() d.Enabled=true end)
 pcall(function() d.Disabled=false end)
 CL=CL+1
 elseif d:IsA("LocalScript") then
+pcall(function() d.Enabled=true end)
 pcall(function() d.Disabled=false end)
 CL=CL+1
 end

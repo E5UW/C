@@ -730,6 +730,15 @@ end)
 end
 return id
 end
+BR.tidSeen={}
+function BR.tid(id)
+local r=BR.texCache[id] or BR.texQueue(id)
+if not BR.tidSeen[id] then
+BR.tidSeen[id]=true
+BR.log("Texture " .. tostring(id) .. " -> using " .. tostring(r))
+end
+return r
+end
 function BR.log(msg)
 table.insert(BR.logs,os.date("%H:%M:%S") .. "  " .. tostring(msg))
 if #BR.logs>60 then table.remove(BR.logs,1) end
@@ -908,6 +917,7 @@ local Da=p:GetAttribute("FluxOrigColor") or p.Color
 local Es=Enum.Material[p:GetAttribute("FluxOrigMat") or "Plastic"]
 local GQ=p:GetAttribute("FluxOrigTex") or ""
 local Bv=cfg.colorSet or cfg.tex~="" or cfg.mat~="Default"
+if cfg.tex~="" then pcall(BR.tid,cfg.tex) end
 local BO=st~=nil and p:IsA("MeshPart") and AE(p)
 if st~=nil and st.plastic and p:IsA("BasePart") then
 if p:GetAttribute("FluxOrigTr")==nil then
@@ -965,7 +975,7 @@ end
 p.Material=cfg.mat~="Default" and Enum.Material[cfg.mat] or Es
 if p:IsA("MeshPart") then
 if cfg.mat=="Default" and cfg.tex~="" then
-p.TextureID="rbxassetid://" .. (BR.texCache[cfg.tex] or BR.texQueue(cfg.tex))
+p.TextureID="rbxassetid://" .. BR.tid(cfg.tex)
 elseif Ff then
 p.TextureID=""
 else
@@ -976,7 +986,7 @@ for _,c in ipairs(p:GetChildren()) do
 if c:IsA("SpecialMesh") then
 local o=c:GetAttribute("FluxOrigTex") or c.TextureId
 if cfg.mat=="Default" and cfg.tex~="" then
-c.TextureId="rbxassetid://" .. cfg.tex
+c.TextureId="rbxassetid://" .. BR.tid(cfg.tex)
 elseif Ff then
 c.TextureId=""
 else
@@ -988,7 +998,7 @@ elseif c:IsA("Decal") or c:IsA("Texture") then
 local o=c:GetAttribute("FluxOrigT")
 if c:GetAttribute("FluxOrigDT")==nil then c:SetAttribute("FluxOrigDT",c.Texture) end
 if cfg.mat=="Default" and cfg.tex~="" then
-c.Texture="rbxassetid://" .. cfg.tex
+c.Texture="rbxassetid://" .. BR.tid(cfg.tex)
 if o~=nil then c.Transparency=o end
 else
 c.Texture=c:GetAttribute("FluxOrigDT")
@@ -1006,7 +1016,7 @@ end
 if DF then
 if DF:GetAttribute("FluxOrigCM")==nil then DF:SetAttribute("FluxOrigCM",DF.ColorMap) end
 if Et then
-DF.ColorMap="rbxassetid://" .. cfg.tex
+DF.ColorMap="rbxassetid://" .. BR.tid(cfg.tex)
 else
 DF.ColorMap=DF:GetAttribute("FluxOrigCM")
 if Bv then

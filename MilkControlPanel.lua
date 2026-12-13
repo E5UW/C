@@ -1,21 +1,19 @@
 --[[
   MILK CONTROL PANEL  |  lace · lock · piano edition
   made by nexus  |  .gg/znwCgvzBgu
-  Written from scratch (UI + features). Client-side executor script.
-  Edit the CONFIG table below to rename / change sounds / mascots / remotes.
+  Updated: Mobile Silent Aim support, refined emojis/symbols, and bug fixes.
 ]]
 
 --=========================================================== CONFIG
 local CONFIG = {
-	Title      = "milk control panel",
-	Subtitle   = "♡ lace · lock · piano edition ♡",
-	Credit     = "made by nexus  ·  .gg/znwCgvzBgu",
-	ToggleKey  = Enum.KeyCode.RightShift,           -- show / hide panel
-	-- first argument of the remote the game uses to send your mouse position (silent aim spoofs it)
+	Title        = "milk control panel",
+	Subtitle     = "♡ lace · lock · piano edition ♡",
+	Credit       = "made by nexus  ·  .gg/znwCgvzBgu",
+	ToggleKey    = Enum.KeyCode.RightShift,
 	MouseRemotes = { "UpdateMousePos", "MousePos", "MOUSE", "Aim" },
-	PianoSound = "rbxasset://sounds/electronicpingshort.wav", -- pitched per key
-	MascotA    = "",   -- optional "rbxassetid://123" image for the header avatar
-	MascotB    = "",   -- optional second mascot image (devs tab)
+	PianoSound   = "rbxasset://sounds/electronicpingshort.wav",
+	MascotA      = "",
+	MascotB      = "",
 }
 
 --=========================================================== BOOT
@@ -33,8 +31,8 @@ local function cam() return Workspace.CurrentCamera end
 
 local Panel = { Conns = {}, Objs = {}, Running = true }
 getgenv().MilkPanel = Panel
-local F = {}                         -- every control value lives here (F.SilentAim, F.SpeedValue ...)
-local Setters = {}                   -- id -> setter (used by config load)
+local F = {}
+local Setters = {}
 local themeHooks = {}
 local Cleanups = {}
 
@@ -80,12 +78,12 @@ local function mk(class, props, parent)
 	return o
 end
 local reg, gradReg = {}, {}
-local function T(inst, prop, key)                      -- bind a property to a theme colour
+local function T(inst, prop, key)
 	reg[#reg + 1] = { inst, prop, key }
 	inst[prop] = Cur[key]
 	return inst
 end
-local function TG(grad, k1, k2)                        -- bind a gradient to two theme colours
+local function TG(grad, k1, k2)
 	gradReg[#gradReg + 1] = { grad, k1, k2 }
 	grad.Color = ColorSequence.new(Cur[k1], Cur[k2])
 	return grad
@@ -102,7 +100,7 @@ local function lab(parent, txt, size, font, key, xa)
 	T(l, "TextColor3", key or "text")
 	return l
 end
-local function seg(parent, x1, y1, x2, y2, th, key)    -- thin rotated frame = a line segment
+local function seg(parent, x1, y1, x2, y2, th, key)
 	local dx, dy = x2 - x1, y2 - y1
 	local len = math.sqrt(dx * dx + dy * dy)
 	local f = mk("Frame", { AnchorPoint = Vector2.new(.5, .5), Position = UDim2.fromOffset((x1 + x2) / 2, (y1 + y2) / 2),
@@ -114,8 +112,12 @@ local function makeDraggable(handle, target)
 	handle.InputBegan:Connect(function(i)
 		if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
 			dragging, st.moved, startIn, startPos = true, false, i.Position, target.Position
-			local c; c = i.Changed:Connect(function()
-				if i.UserInputState == Enum.UserInputState.End then dragging = false c:Disconnect() end
+			local c
+			c = i.Changed:Connect(function()
+				if i.UserInputState == Enum.UserInputState.End then
+					dragging = false
+					if c then c:Disconnect() end
+				end
 			end)
 		end
 	end)
@@ -127,6 +129,37 @@ local function makeDraggable(handle, target)
 		end
 	end)
 	return st
+end
+
+--=========================================================== MOBILE TOUCH & AIM POINT
+local lastTouchPos = nil
+bind(UIS.TouchStarted, function(touch)
+	if touch and touch.Position then
+		lastTouchPos = Vector2.new(touch.Position.X, touch.Position.Y)
+	end
+end)
+bind(UIS.TouchMoved, function(touch)
+	if touch and touch.Position then
+		lastTouchPos = Vector2.new(touch.Position.X, touch.Position.Y)
+	end
+end)
+
+local function getAimScreenPoint()
+	local vp = cam().ViewportSize
+	local mode = F.MobileAimMode or "Auto"
+	if mode == "Screen Center" then
+		return Vector2.new(vp.X * 0.5, vp.Y * 0.5)
+	elseif mode == "Last Touch" then
+		if lastTouchPos then return lastTouchPos end
+		return Vector2.new(vp.X * 0.5, vp.Y * 0.5)
+	else
+		-- Auto: if on mobile/touch device, prefer last touch if recent, otherwise screen center
+		if UIS.TouchEnabled then
+			return lastTouchPos or Vector2.new(vp.X * 0.5, vp.Y * 0.5)
+		end
+		local ml = UIS:GetMouseLocation()
+		return Vector2.new(ml.X, ml.Y)
+	end
 end
 
 --=========================================================== GUI ROOT + SPLASH
@@ -143,7 +176,7 @@ local spE = mk("TextLabel", { BackgroundTransparency = 1, Size = UDim2.new(1, 0,
 	TextSize = 36, ZIndex = 501 }, Splash)
 local spT = lab(Splash, CONFIG.Title, 22, Enum.Font.Merriweather, "text", Enum.TextXAlignment.Center)
 spT.Size = UDim2.new(1, 0, 0, 28); spT.Position = UDim2.fromOffset(0, 60); spT.ZIndex = 501
-local spS = lab(Splash, "tuning the piano...", 12, nil, "sub", Enum.TextXAlignment.Center)
+local spS = lab(Splash, "tuning the piano... ♪", 12, nil, "sub", Enum.TextXAlignment.Center)
 spS.Size = UDim2.new(1, 0, 0, 16); spS.Position = UDim2.fromOffset(0, 92); spS.ZIndex = 501
 local spBar = mk("Frame", { Size = UDim2.new(1, -50, 0, 10), Position = UDim2.fromOffset(25, 118), BorderSizePixel = 0, ZIndex = 501 }, Splash)
 T(spBar, "BackgroundColor3", "item"); corner(spBar, 5); stroke(spBar, "line", 1.5)
@@ -255,8 +288,11 @@ for i = 0, 54 do
 	local d = mk("Frame", { Size = UDim2.fromOffset(5, 5), Position = UDim2.fromOffset(i * 12.8 + 2, 1), BackgroundColor3 = Color3.new(1, 1, 1), BorderSizePixel = 0, ZIndex = 8 }, beadRow)
 end
 
-local TABS = { { "COMBAT", "◎" }, { "VISUAL", "👁" }, { "MOVE", "👟" }, { "CLIPBOT", "✕" }, { "LOCK", "🗝" }, { "CHAR", "🎀" },
-	{ "ANIMS", "✦" }, { "SKINS", "🎀" }, { "TWEAKS", "♪" }, { "SYSTEM", "❋" }, { "DEVS", "♥" } }
+local TABS = {
+	{ "COMBAT", "◎" }, { "VISUAL", "👁" }, { "MOVE", "👟" }, { "CLIPBOT", "✕" },
+	{ "LOCK", "🗝" }, { "CHAR", "🎀" }, { "ANIMS", "✦" }, { "SKINS", "🎀" },
+	{ "TWEAKS", "♪" }, { "SYSTEM", "❋" }, { "DEVS", "♥" }
+}
 local WK = 700 / #TABS
 local SEMI = { 0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17 }
 local function pianoNote(semi)
@@ -304,7 +340,7 @@ for i = 1, #TABS - 1 do
 		BackgroundColor3 = Color3.new(1, 1, 1), BorderSizePixel = 0, ZIndex = 10 }, KeysHolder)
 	corner(bk, 6)
 	local g = mk("UIGradient", { Rotation = 90 }, bk); TG(g, "keyB2", "keyB1")
-	mk("TextLabel", { BackgroundTransparency = 1, Size = UDim2.fromScale(1, 1), Text = "★ ♪\n★", TextSize = 9, TextColor3 = Color3.new(1, 1, 1),
+	mk("TextLabel", { BackgroundTransparency = 1, Size = UDim2.fromScale(1, 1), Text = "✦ ♪\n✦", TextSize = 9, TextColor3 = Color3.new(1, 1, 1),
 		TextTransparency = .45, ZIndex = 11 }, bk)
 	bk.MouseButton1Click:Connect(function() pianoNote(SEMI[i] + 1) end)
 end
@@ -415,12 +451,16 @@ function Card:Slider(id, txt, min, max, def, cb, dec)
 		local m = 10 ^ (dec or 0)
 		v = math.floor(v * m + .5) / m
 		F[id] = v
-		local a = (v - min) / (max - min)
+		local span = math.max(max - min, 0.0001)
+		local a = math.clamp((v - min) / span, 0, 1)
 		fill.Size = UDim2.fromScale(a, 1); knob.Position = UDim2.fromScale(a, .5)
 		vl.Text = (dec and dec > 0) and string.format("%." .. dec .. "f", v) or tostring(v)
 		if not silent and cb then task.spawn(pcall, cb, v) end
 	end
-	local function fromX(x) set(min + (max - min) * math.clamp((x - bar.AbsolutePosition.X) / bar.AbsoluteSize.X, 0, 1)) end
+	local function fromX(x)
+		local w = math.max(bar.AbsoluteSize.X, 1)
+		set(min + (max - min) * math.clamp((x - bar.AbsolutePosition.X) / w, 0, 1))
+	end
 	hit.InputBegan:Connect(function(i)
 		if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then drag = true; fromX(i.Position.X) end
 	end)
@@ -565,7 +605,7 @@ local function visible(part)
 end
 local function pickTarget(partName, fov, wall, knock)
 	local c = cam()
-	local ml = UIS:GetMouseLocation()
+	local aimPt = getAimScreenPoint()
 	local best, bd = nil, fov
 	for _, p in ipairs(Players:GetPlayers()) do
 		if p ~= LP then
@@ -574,7 +614,7 @@ local function pickTarget(partName, fov, wall, knock)
 				local part = ch:FindFirstChild(partName) or ch:FindFirstChild("HumanoidRootPart")
 				local sp, on = c:WorldToViewportPoint(part.Position)
 				if on then
-					local d = (Vector2.new(sp.X, sp.Y) - ml).Magnitude
+					local d = (Vector2.new(sp.X, sp.Y) - aimPt).Magnitude
 					if d < bd and not (knock and isKnocked(ch)) and not (wall and not visible(part)) then bd = d; best = part end
 				end
 			end
@@ -860,8 +900,7 @@ local function headless(on)
 	end
 end
 local function korblox(on)
-	local ch = LP.Character; local leg = ch and (ch:FindFirstChild("Right Leg") or ch:FindFirstChild("RightUpperLeg")); if not leg then return end
-	if not ch:FindFirstChild("Right Leg") then return end -- R6 only mesh swap
+	local ch = LP.Character; local leg = ch and ch:FindFirstChild("Right Leg"); if not leg then return end
 	if on then
 		if not leg:FindFirstChild("KorbloxMesh") then
 			for _, v in ipairs(leg:GetChildren()) do if v:IsA("SpecialMesh") then v:Destroy() end end
@@ -892,14 +931,14 @@ bind(LP.CharacterAdded, function()
 	lockTarget = nil
 end)
 
--- Animation packs (R15 Animate script)
+-- Animation packs
 local Packs = {
-	Bubbly   = { idle = 910004836, walk = 910034870, run = 910025107, jump = 910016857, fall = 910001910, climb = 909997997 },
-	Zombie   = { idle = 616158929, walk = 616168032, run = 616163682, jump = 616161997, fall = 616157476, climb = 616156119 },
-	Stylish  = { idle = 616136790, walk = 616146177, run = 616140816, jump = 616139451, fall = 616134815, climb = 616133594 },
-	Toy      = { idle = 782841498, walk = 782843345, run = 782842708, jump = 782847020, fall = 782846423, climb = 782843869 },
-	Mage     = { idle = 707742142, walk = 707897309, run = 707861613, jump = 707853694, fall = 707829716, climb = 707826056 },
-	Pirate   = { idle = 750781874, walk = 750785693, run = 750783738, jump = 750782230, fall = 750780242, climb = 750779899 },
+	Bubbly    = { idle = 910004836, walk = 910034870, run = 910025107, jump = 910016857, fall = 910001910, climb = 909997997 },
+	Zombie    = { idle = 616158929, walk = 616168032, run = 616163682, jump = 616161997, fall = 616157476, climb = 616156119 },
+	Stylish   = { idle = 616136790, walk = 616146177, run = 616140816, jump = 616139451, fall = 616134815, climb = 616133594 },
+	Toy       = { idle = 782841498, walk = 782843345, run = 782842708, jump = 782847020, fall = 782846423, climb = 782843869 },
+	Mage      = { idle = 707742142, walk = 707897309, run = 707861613, jump = 707853694, fall = 707829716, climb = 707826056 },
+	Pirate    = { idle = 750781874, walk = 750785693, run = 750783738, jump = 750782230, fall = 750780242, climb = 750779899 },
 	Astronaut = { idle = 891621366, walk = 891667138, run = 891636393, jump = 891627522, fall = 891617961, climb = 891609353 },
 }
 local PackOrder = { "Bubbly", "Zombie", "Stylish", "Toy", "Mage", "Pirate", "Astronaut" }
@@ -933,7 +972,6 @@ local function reloadAnimate()
 end
 local function applyPack(name)
 	local p = Packs[name]; if not p then return end
-	captureAnims = captureAnims
 	for kind, id in pairs(p) do setAnim(kind, id) end
 	reloadAnimate(); Notify("pack: " .. name)
 end
@@ -947,7 +985,7 @@ end
 bind(LP.CharacterAdded, function() task.wait(1); captureAnims() end)
 captureAnims()
 
--- Skins (best effort: scans ReplicatedStorage for a Skins folder)
+-- Skins (fixed MeshId & TextureID/TextureId handling)
 local SkinWeapons = { "DoubleBarrel", "Revolver", "TacticalShotgun", "SMG", "Shotgun", "Knife" }
 local skinDropdowns = {}
 local skinOrig = setmetatable({}, { __mode = "k" })
@@ -967,6 +1005,15 @@ local function refreshSkins()
 	end
 	Notify(root and "skin list refreshed" or "no skin folder found in this game")
 end
+local function getTexture(inst)
+	if inst:IsA("MeshPart") then return inst.TextureID end
+	if inst:IsA("SpecialMesh") then return inst.TextureId end
+	return ""
+end
+local function setTexture(inst, val)
+	if inst:IsA("MeshPart") then inst.TextureID = val
+	elseif inst:IsA("SpecialMesh") then inst.TextureId = val end
+end
 local function applySkins()
 	local root = skinRoot(); if not root then Notify("no skin folder found"); return end
 	eachTool(function(tool)
@@ -980,10 +1027,9 @@ local function applySkins()
 					local src = sk:FindFirstChildWhichIsA("MeshPart", true) or sk:FindFirstChildWhichIsA("SpecialMesh", true)
 					local dst = handle:IsA("MeshPart") and handle or handle:FindFirstChildWhichIsA("SpecialMesh")
 					if src and dst then
-						skinOrig[dst] = skinOrig[dst] or { dst.MeshId, dst:IsA("MeshPart") and dst.TextureID or dst.TextureId }
+						skinOrig[dst] = skinOrig[dst] or { dst.MeshId, getTexture(dst) }
 						dst.MeshId = src.MeshId
-						if dst:IsA("MeshPart") then dst.TextureID = src:IsA("MeshPart") and src.TextureID or src.TextureId
-						else dst.TextureId = src:IsA("MeshPart") and src.TextureID or src.TextureId end
+						setTexture(dst, getTexture(src))
 					end
 				end
 			end
@@ -992,7 +1038,10 @@ local function applySkins()
 end
 local function removeSkins()
 	for dst, o in pairs(skinOrig) do
-		pcall(function() dst.MeshId = o[1]; if dst:IsA("MeshPart") then dst.TextureID = o[2] else dst.TextureId = o[2] end end)
+		pcall(function()
+			dst.MeshId = o[1]
+			setTexture(dst, o[2])
+		end)
 	end
 	skinOrig = setmetatable({}, { __mode = "k" })
 	Notify("skins removed")
@@ -1006,14 +1055,14 @@ for i = 1, 22 do
 end
 local trailI, trailAcc = 0, 0
 local function trailStep(dt)
-	if F.HeartTrail and not UIS.TouchEnabled then
+	if F.HeartTrail then
 		trailAcc = trailAcc + dt
 		if trailAcc > .035 then
 			trailAcc = 0
 			trailI = trailI % #trail + 1
-			local m = UIS:GetMouseLocation()
+			local pt = getAimScreenPoint()
 			local p = trail[trailI]
-			p.t, p.x, p.y = .7, m.X + math.random(-4, 4), m.Y + math.random(-4, 4)
+			p.t, p.x, p.y = .7, pt.X + math.random(-4, 4), pt.Y + math.random(-4, 4)
 			p.l.TextColor3 = Cur.accent; p.l.Visible = true
 		end
 	end
@@ -1037,6 +1086,7 @@ do
 	local c = P:Card("Silent Aim", 1)
 	c:Toggle("SilentAim", "Silent Aim", false)
 	c:Toggle("ShowFOV", "Show FOV", true)
+	c:Dropdown("MobileAimMode", "Mobile Aim", { "Auto", "Screen Center", "Last Touch" }, "Auto")
 	c:Toggle("RevolverBypass", "Revolver Bypass", false)
 	c:Toggle("WallCheck", "Wall Check", true)
 	c:Toggle("KnockCheck", "Knock Check", false)
@@ -1177,7 +1227,6 @@ end
 do
 	local P = newPage(10)
 	local c = P:Card("Theme Presets", 1)
-	local hearts = { ["Dolly Purple"] = "💜", ["Christmas"] = "❤", ["Aqua"] = "💙", ["Gothic Black"] = "🩷", ["Mint Lace"] = "💚", ["Cherry"] = "🍒" }
 	for _, n in ipairs(ThemeOrder) do c:Button(n, function() applyTheme(n) end) end
 	local c2 = P:Card("Piano", 2)
 	c2:Toggle("KeySounds", "Key Sounds", true)
@@ -1233,7 +1282,7 @@ function Panel.Load()
 end
 
 --=========================================================== MAIN LOOPS
-local anti = pcall(function() return Svc("VirtualUser") end)
+pcall(function() return Svc("VirtualUser") end)
 bind(LP.Idled, function()
 	if F.AntiAFK then pcall(function() local vu = Svc("VirtualUser"); vu:CaptureController(); vu:ClickButton2(Vector2.new()) end) end
 end)
@@ -1243,19 +1292,17 @@ bind(RunService.RenderStepped, function(dt)
 	if not Panel.Running then return end
 	local now = os.clock()
 	local c = cam()
-	-- silent target + FOV circle
-	local ml = UIS:GetMouseLocation()
+	local aimPt = getAimScreenPoint()
 	fovCircle.Visible = (F.SilentAim or F.HCSilentAim) and F.ShowFOV and true or false
 	if fovCircle.Visible then
 		local r = (F.FOVRadius or 320) * 2
-		fovCircle.Size = UDim2.fromOffset(r, r); fovCircle.Position = UDim2.fromOffset(ml.X, ml.Y)
+		fovCircle.Size = UDim2.fromOffset(r, r); fovCircle.Position = UDim2.fromOffset(aimPt.X, aimPt.Y)
 	end
 	if F.SilentAim or F.HCSilentAim or F.ForceHit or F.Flamelock then
 		local wall = (F.SilentAim and F.WallCheck) or (F.HCSilentAim and F.HCWallCheck)
 		local part = pickTarget(F.AimPart or "HumanoidRootPart", F.FOVRadius or 320, wall, F.KnockCheck)
 		SilentTarget = part and { part = part, pos = part.Position + part.AssemblyLinearVelocity * (F.Prediction or 0) } or nil
 	else SilentTarget = nil end
-	-- camlock
 	if F.Camlock and lockTarget then
 		if lockTarget.Parent and lockTarget.Parent:FindFirstChildOfClass("Humanoid") and lockTarget.Parent.Humanoid.Health > 0 then
 			local goal = CFrame.new(c.CFrame.Position, lockTarget.Position)
@@ -1265,7 +1312,6 @@ bind(RunService.RenderStepped, function(dt)
 	if F.FOVOn then c.FieldOfView = F.FOVValue or 90 end
 	updateESP()
 	trailStep(dt)
-	-- UI animation
 	if F.FlowGrad then bgG.Offset = Vector2.new(math.sin((now - t0) * .35) * .3, 0) end
 	if F.Heartbeat then
 		ecgStrip.Position = UDim2.fromOffset(-((now - t0) * 70 % 170), 0)
@@ -1280,7 +1326,6 @@ bind(RunService.Heartbeat, function(dt)
 	pcall(hitboxStep)
 	if now - lastBpm > 2.5 then lastBpm = now; bpm.Text = "♥ " .. math.random(72, 82) .. " BPM" end
 end)
-bind(RunService.Stepped, function() end)
 
 --=========================================================== WINDOW BUTTONS + FAB
 local minimized = false
@@ -1322,3 +1367,4 @@ task.delay(1.7, function()
 	if not hasDrawing then Notify("no Drawing API: ESP uses highlight") end
 end)
 print("[milk control panel] loaded - made by nexus | .gg/znwCgvzBgu")
+

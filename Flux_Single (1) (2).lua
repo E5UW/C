@@ -6061,7 +6061,7 @@ c:Label("RightShift = show / hide")
 end)
 pcall(function() Dm:Destroy() end)
 pcall(function() Au.Parent=nil end)
-pcall(Ai)
+task.spawn(function() pcall(Ai) end)
 task.spawn(function()
 while API.Running do
 task.wait(.6)
